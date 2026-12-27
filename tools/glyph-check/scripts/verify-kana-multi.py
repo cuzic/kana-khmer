@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["fonttools", "brotli", "uharfbuzz"]
+# dependencies = ["fonttools", "brotli", "uharfbuzz", "skia-pathops"]
 # ///
 """Shape-verify kana-multi.woff2 with uharfbuzz (docs/tone-notation.md §6).
 

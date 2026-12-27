@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["fonttools", "brotli"]
+# dependencies = ["fonttools", "brotli", "skia-pathops"]
 # ///
 """Build kana-multi.woff2: katakana + every mark the multi-language notation needs, in ONE font.
 
@@ -20,6 +20,10 @@ Contents
     English carries no tone; ˞ (U+02DE, r-colouring) as a superscript hook; U+032F (inverted breve below, a
     consonant with no vowel: チ̯ ジ̯ ツ̯ ヅ̯) as an arch under the kana; U+3099 (voiced mark) for a voiced coda on
     the small kana (ㇳ゙ ㇰ゙ ㇲ゙ ...), ligated onto each redrawn ㇰ..ㇿ like ㇷ゚.
+    The marks en-kana writes (BIG: ᶦ 𐞃 ᶺ ᵅ ᵓ ᶷ ᵊ ᶿ ᶞ ˡ ʳ ʰ ᵑ and ˞) are drawn bigger and bolder than the other
+    superscripts: at 0.62 they were too thin to read as ruby. 1.4x tall, emboldened by BOLD_R, set lower so the
+    top stays under the tone lines. Those also in SUPERSCRIPTS keep their advance (the tone width classes and
+    kana-multi-tone.json depend on it), so they only widen as far as that advance allows.
   - Tone: the canonical encoding is 1-3 Chao tone bars (U+02E5..U+02E9, high to low), per docs/tone-notation.md.
     A solo bar is a flat line at that level, no arrowhead; a 2- or 3-bar sequence is a polyline through those levels
     with an arrowhead at the end, against a thin reference stem so height reads. Every 1-3 length combination of the
@@ -45,6 +49,7 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont, newTable
+from fontTools.ttLib.removeOverlaps import removeOverlaps
 from fontTools.ttLib.tables._c_m_a_p import cmap_format_12
 from fontTools.varLib import instancer
 
@@ -69,6 +74,9 @@ SUPERSCRIPTS = {
 # English vowel-quality superscripts (en-kana). Not in SUPERSCRIPTS: those set the tone width classes.
 EN_SUPERSCRIPTS = {0x1DA6: "ɪ", 0x10783: "æ", 0x1DBA: "ʌ", 0x1DB7: "ʊ"}
 RHOTIC_CP, NONSYL_CP, MARK_D = 0x02DE, 0x032F, 0x3099
+BIG_SCALE, BIG_RAISE = SUP_SCALE * 1.4, 270   # BIG marks: size and baseline (ascender top ~955, under the tone lines)
+BOLD_R, BIG_MARGIN = 10, 25                    # emboldening radius (strokes ~75-95, >= the small kana's); side gap
+BIG = {*EN_SUPERSCRIPTS, 0x1D45, 0x1D53, 0x1D4A, 0x1DBF, 0x1D9E, 0x02E1, 0x02B3, 0x02B0, 0x1D51}
 HBAR_CP = 0x0127     # ħ, drawn as the superscript for the ʰ + U+0335 ligature
 STROKE_CP, DOT_CP, CREAKY_CP = 0x0335, 0x0323, 0x0330
 TONE_X0, TONE_X1 = -800, -200                          # relative to the cell centre (the mark sits at x=-500)
@@ -292,29 +300,52 @@ def main(jp_path, latin_path, out, keep_names=False):
     d_name = cmap0[MARK_D]
     fu_name, h_name = cmap0[0x31F7], cmap0[MARK_H]
 
-    def sup(letter):
+    bold_names = []   # emboldened glyphs: overlapping copies, merged by removeOverlaps once all are in
+
+    def bold(rec, m):
+        """rec drawn through the affine m, dilated by BOLD_R: the union of copies shifted to 8 points on a circle."""
+        pen = TTGlyphPen(None)
+        for ox, oy in [(0, 0), *((BOLD_R * math.cos(i * math.pi / 4), BOLD_R * math.sin(i * math.pi / 4)) for i in range(8))]:
+            rec.replay(TransformPen(pen, (*m[:4], m[4] + ox, m[5] + oy)))
+        return pen.glyph()
+
+    def sup(letter, cp=None):
         name = lcmap[ord(letter)]
         rec = DecomposingRecordingPen(lgs); lgs[name].draw(rec)
-        pen = TTGlyphPen(None)
-        rec.replay(TransformPen(pen, (SUP_SCALE, 0, 0, SUP_SCALE, 0, SUP_RAISE)))
-        return pen.glyph(), round(lgs[name].width * SUP_SCALE)
+        adv = round(lgs[name].width * SUP_SCALE)
+        if cp not in BIG:
+            pen = TTGlyphPen(None)
+            rec.replay(TransformPen(pen, (SUP_SCALE, 0, 0, SUP_SCALE, 0, SUP_RAISE)))
+            return pen.glyph(), adv
+        bp = BoundsPen(lgs); lgs[name].draw(bp); x0, x1 = bp.bounds[0], bp.bounds[2]
+        pad = 2 * (BIG_MARGIN + BOLD_R)
+        if cp in SUPERSCRIPTS:   # advance fixed (tone width classes): narrow the letter to fit, never below the old width
+            sx = max(SUP_SCALE, min(BIG_SCALE, (adv - pad) / (x1 - x0)))
+        else:
+            sx = BIG_SCALE
+            adv = max(round(lgs[name].width * BIG_SCALE), round((x1 - x0) * sx) + pad)
+        bold_names.append(f"sup_{cp:X}")
+        return bold(rec, (sx, 0, 0, BIG_SCALE, (adv - (x1 - x0) * sx) / 2 - x0 * sx, BIG_RAISE)), adv
 
     sclass = {}    # superscript glyph name -> width class (1..3), used for @S1/@S2/@S3 below
     sadv = {}      # superscript glyph name -> its real advance, used only to average SCLASS_WIDTH per class
     for cp, letter in SUPERSCRIPTS.items():
-        g, adv = sup(letter)
+        g, adv = sup(letter, cp)
         name = f"sup_{cp:X}"
         put(name, g, adv, cp)
         sclass[name] = sclass_of(adv)
         sadv[name] = adv
     for cp, letter in EN_SUPERSCRIPTS.items():
-        g, adv = sup(letter)
+        g, adv = sup(letter, cp)
         put(f"sup_{cp:X}", g, adv, cp)
-    # ˞: Noto's own hook, raised like the superscripts
+    # ˞: Noto's own hook, as big as the BIG marks, centred on their x-height band. Noto hangs it left of its origin
+    # (it hooks onto the letter before); place it by its ink so it clears a superscript
     rec = DecomposingRecordingPen(lgs); lgs[lcmap[RHOTIC_CP]].draw(rec)
-    # Noto hangs it left of its origin (it hooks onto the letter before); shift it right so it clears a superscript
-    pen = TTGlyphPen(None); rec.replay(TransformPen(pen, (0.8, 0, 0, 0.8, 120, SUP_RAISE - 50)))
-    put("uni02DE", pen.glyph(), round(lgs[lcmap[RHOTIC_CP]].width * 0.8) + 150, RHOTIC_CP)
+    bp = BoundsPen(lgs); lgs[lcmap[RHOTIC_CP]].draw(bp); x0, y0, x1, y1 = bp.bounds
+    rs, gap = 0.8 * 1.4, BIG_MARGIN + BOLD_R
+    ymid = BIG_RAISE + 546 * BIG_SCALE / 2     # 546: Noto Sans x-height
+    put("uni02DE", bold(rec, (rs, 0, 0, rs, gap - x0 * rs, ymid - (y0 + y1) / 2 * rs)), round((x1 - x0) * rs) + 2 * gap, RHOTIC_CP)
+    bold_names.append("uni02DE")
     g, adv = sup("ħ")
     put("sup_hbar", g, adv)                         # only reachable through the ʰ + U+0335 ligature
     sclass["sup_hbar"] = sclass_of(adv)
@@ -327,7 +358,8 @@ def main(jp_path, latin_path, out, keep_names=False):
         SCLASS_WIDTH[k] = round(sum(members) / len(members))
     h_adv = hmtx.metrics["sup_2B0"][0]
     # U+0335 as a real mark: a short bar over the preceding ʰ (fallback when the ligature does not fire)
-    put("uni0335", rect_glyph(-h_adv + 10, SUP_RAISE + 250, -10, SUP_RAISE + 250 + 34), 0, STROKE_CP)
+    bar_y = BIG_RAISE + round(250 / SUP_SCALE * BIG_SCALE)   # ʰ is BIG: same spot on its ascender as before
+    put("uni0335", rect_glyph(-h_adv + 10, bar_y, -10, bar_y + 34), 0, STROKE_CP)
     # U+0323: dot under the kana (mark shifted half an em left so it sits under a 1000-wide cell)
     put("uni0323", dot_glyph(-500, -190, 50), 0, DOT_CP)
     # U+0330: creaky voice (Burmese creaky tone), a tilde under the kana
@@ -422,6 +454,7 @@ def main(jp_path, latin_path, out, keep_names=False):
             st.cmap[cp] = name
 
     t.setGlyphOrder(order); glyf.glyphOrder = order
+    removeOverlaps(t, bold_names)
     if keep_names:   # verify-kana-multi.py: keeps glyph names (tone_431 etc.) readable in test failures
         t["post"].formatType = 2.0
         t["post"].extraNames, t["post"].mapping = [], {}
