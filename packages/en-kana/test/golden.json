@@ -4,7 +4,7 @@
 "word": "the",
 "arpa": "DH AH0",
 "full": "ザᶞᵊ",
-"lite": "ザᶞ",
+"lite": "ザ̵",
 "sylls": [
 [
 "ザᶞᵊ",
@@ -64,7 +64,7 @@
 "word": "that",
 "arpa": "DH AE1 T",
 "full": "ザᶞ𐞃ㇳ",
-"lite": "ザᶞㇳ",
+"lite": "ゼ̵ァㇳ",
 "sylls": [
 [
 "ザᶞ𐞃ㇳ",
@@ -172,7 +172,7 @@
 "word": "mary",
 "arpa": "M EH1 R IY0",
 "full": "ˈメリʳ",
-"lite": "ˈメリʳ",
+"lite": "ˈメリ",
 "sylls": [
 [
 "ˈメ",
@@ -200,7 +200,7 @@
 "word": "for",
 "arpa": "F AO1 R",
 "full": "フォᵓ˞ー",
-"lite": "フォ˞ー",
+"lite": "フォ〜",
 "sylls": [
 [
 "フォᵓ˞ー",
@@ -212,7 +212,7 @@
 "word": "have",
 "arpa": "HH AE1 V",
 "full": "ハ𐞃ゥ゙",
-"lite": "ハゥ゙",
+"lite": "ヘァゥ゙",
 "sylls": [
 [
 "ハ𐞃ゥ゙",
@@ -248,7 +248,7 @@
 "word": "this",
 "arpa": "DH IH1 S",
 "full": "ズᶞィᶦㇲ",
-"lite": "ズᶞィㇲ",
+"lite": "ズ̵ィㇲ",
 "sylls": [
 [
 "ズᶞィᶦㇲ",
@@ -284,7 +284,7 @@
 "word": "are",
 "arpa": "AA1 R",
 "full": "アᵅ˞ー",
-"lite": "ア˞ー",
+"lite": "ア〜",
 "sylls": [
 [
 "アᵅ˞ー",
@@ -296,7 +296,7 @@
 "word": "with",
 "arpa": "W IH1 DH",
 "full": "ウィᶦㇲ゙ᶞ",
-"lite": "ウィㇲ゙ᶞ",
+"lite": "ウィㇲ̵゙",
 "sylls": [
 [
 "ウィᶦㇲ゙ᶞ",
@@ -356,7 +356,7 @@
 "word": "they",
 "arpa": "DH EY1",
 "full": "ゼᶞイ",
-"lite": "ゼᶞイ",
+"lite": "ゼ̵イ",
 "sylls": [
 [
 "ゼᶞイ",
@@ -404,7 +404,7 @@
 "word": "her",
 "arpa": "HH ER1",
 "full": "ハᵊ˞ー",
-"lite": "ハ˞ー",
+"lite": "ハ〜",
 "sylls": [
 [
 "ハᵊ˞ー",
@@ -416,7 +416,7 @@
 "word": "at",
 "arpa": "AE1 T",
 "full": "ア𐞃ㇳ",
-"lite": "アㇳ",
+"lite": "エァㇳ",
 "sylls": [
 [
 "ア𐞃ㇳ",
@@ -456,7 +456,7 @@
 "word": "has",
 "arpa": "HH AE1 Z",
 "full": "ハ𐞃ㇲ゙",
-"lite": "ハㇲ゙",
+"lite": "ヘァㇲ゙",
 "sylls": [
 [
 "ハ𐞃ㇲ゙",
@@ -480,7 +480,7 @@
 "word": "think",
 "arpa": "TH IH1 NG K",
 "full": "スᶿィᶦンᵑㇰ",
-"lite": "スᶿィンᵑㇰ",
+"lite": "ス̵ィン゚ㇰ",
 "sylls": [
 [
 "スᶿィᶦンᵑㇰ",
@@ -492,7 +492,7 @@
 "word": "like",
 "arpa": "L AY1 K",
 "full": "ラˡイㇰ",
-"lite": "ラˡイㇰ",
+"lite": "ラ̍イㇰ",
 "sylls": [
 [
 "ラˡイㇰ",
@@ -504,7 +504,7 @@
 "word": "your",
 "arpa": "Y AO1 R",
 "full": "ヨᵓ˞ー",
-"lite": "ヨ˞ー",
+"lite": "ヨ〜",
 "sylls": [
 [
 "ヨᵓ˞ー",
@@ -516,7 +516,7 @@
 "word": "as",
 "arpa": "AE1 Z",
 "full": "ア𐞃ㇲ゙",
-"lite": "アㇲ゙",
+"lite": "エァㇲ゙",
 "sylls": [
 [
 "ア𐞃ㇲ゙",
@@ -528,7 +528,7 @@
 "word": "can",
 "arpa": "K AE1 N",
 "full": "カʰ𐞃ン",
-"lite": "カン",
+"lite": "ケァン",
 "sylls": [
 [
 "カʰ𐞃ン",
@@ -540,7 +540,7 @@
 "word": "sami",
 "arpa": "S AE1 M IY0",
 "full": "ˈサ𐞃ミ",
-"lite": "ˈサミ",
+"lite": "ˈセァミ",
 "sylls": [
 [
 "ˈサ𐞃",
@@ -592,7 +592,7 @@
 "word": "will",
 "arpa": "W IH1 L",
 "full": "ウィᶦゥˡ",
-"lite": "ウィゥˡ",
+"lite": "ウィゥ̍",
 "sylls": [
 [
 "ウィᶦゥˡ",
@@ -604,7 +604,7 @@
 "word": "had",
 "arpa": "HH AE1 D",
 "full": "ハ𐞃ㇳ゙",
-"lite": "ハㇳ゙",
+"lite": "ヘァㇳ゙",
 "sylls": [
 [
 "ハ𐞃ㇳ゙",
@@ -632,7 +632,7 @@
 "word": "all",
 "arpa": "AO1 L",
 "full": "オᵓーゥˡ",
-"lite": "オーゥˡ",
+"lite": "オーゥ̍",
 "sylls": [
 [
 "オᵓーゥˡ",
@@ -656,7 +656,7 @@
 "word": "from",
 "arpa": "F R AH1 M",
 "full": "ㇷラʳᶺㇺ",
-"lite": "ㇷラʳㇺ",
+"lite": "ㇷラㇺ",
 "sylls": [
 [
 "ㇷラʳᶺㇺ",
@@ -668,7 +668,7 @@
 "word": "there",
 "arpa": "DH EH1 R",
 "full": "ゼᶞ˞ー",
-"lite": "ゼᶞ˞ー",
+"lite": "ゼ̵〜",
 "sylls": [
 [
 "ゼᶞ˞ー",
@@ -692,7 +692,7 @@
 "word": "going",
 "arpa": "G OW1 IH0 NG",
 "full": "ˈゴウイᶦンᵑ",
-"lite": "ˈゴウインᵑ",
+"lite": "ˈゴウイン゚",
 "sylls": [
 [
 "ˈゴウ",
@@ -720,7 +720,7 @@
 "word": "were",
 "arpa": "W ER1",
 "full": "ワᵊ˞ー",
-"lite": "ワ˞ー",
+"lite": "ワ〜",
 "sylls": [
 [
 "ワᵊ˞ー",
@@ -780,7 +780,7 @@
 "word": "an",
 "arpa": "AE1 N",
 "full": "ア𐞃ン",
-"lite": "アン",
+"lite": "エァン",
 "sylls": [
 [
 "ア𐞃ン",
@@ -804,7 +804,7 @@
 "word": "very",
 "arpa": "V EH1 R IY0",
 "full": "ˈヴェリʳ",
-"lite": "ˈヴェリʳ",
+"lite": "ˈヴェリ",
 "sylls": [
 [
 "ˈヴェ",
@@ -820,7 +820,7 @@
 "word": "told",
 "arpa": "T OW1 L D",
 "full": "トʰウゥˡㇳ゙",
-"lite": "トウゥˡㇳ゙",
+"lite": "トウゥ̍ㇳ゙",
 "sylls": [
 [
 "トʰウゥˡㇳ゙",
@@ -855,11 +855,11 @@
 {
 "word": "would",
 "arpa": "W UH1 D",
-"full": "ウᶷㇳ゙",
-"lite": "ウㇳ゙",
+"full": "𛄢ᶷㇳ゙",
+"lite": "𛄢ㇳ゙",
 "sylls": [
 [
-"ウᶷㇳ゙",
+"𛄢ᶷㇳ゙",
 1
 ]
 ]
@@ -868,7 +868,7 @@
 "word": "here",
 "arpa": "HH IY1 R",
 "full": "ヒ˞ー",
-"lite": "ヒ˞ー",
+"lite": "ヒ〜",
 "sylls": [
 [
 "ヒ˞ー",
@@ -1020,7 +1020,7 @@
 "word": "really",
 "arpa": "R IH1 L IY0",
 "full": "ˈリʳᶦリˡ",
-"lite": "ˈリʳリˡ",
+"lite": "ˈリリ̍",
 "sylls": [
 [
 "ˈリʳᶦ",
@@ -1036,7 +1036,7 @@
 "word": "never",
 "arpa": "N EH1 V ER0",
 "full": "ˈネヴァᵊ˞",
-"lite": "ˈネヴァ˞",
+"lite": "ˈネヴァ〜",
 "sylls": [
 [
 "ˈネ",
@@ -1088,7 +1088,7 @@
 "word": "thought",
 "arpa": "TH AO1 T",
 "full": "ソᶿᵓーㇳ",
-"lite": "ソᶿーㇳ",
+"lite": "ソ̵ーㇳ",
 "sylls": [
 [
 "ソᶿᵓーㇳ",
@@ -1100,7 +1100,7 @@
 "word": "more",
 "arpa": "M AO1 R",
 "full": "モᵓ˞ー",
-"lite": "モ˞ー",
+"lite": "モ〜",
 "sylls": [
 [
 "モᵓ˞ー",
@@ -1136,7 +1136,7 @@
 "word": "help",
 "arpa": "HH EH1 L P",
 "full": "ヘゥˡㇷ゚",
-"lite": "ヘゥˡㇷ゚",
+"lite": "ヘゥ̍ㇷ゚",
 "sylls": [
 [
 "ヘゥˡㇷ゚",
@@ -1148,7 +1148,7 @@
 "word": "than",
 "arpa": "DH AE1 N",
 "full": "ザᶞ𐞃ン",
-"lite": "ザᶞン",
+"lite": "ゼ̵ァン",
 "sylls": [
 [
 "ザᶞ𐞃ン",
@@ -1160,7 +1160,7 @@
 "word": "can't",
 "arpa": "K AE1 N T",
 "full": "カʰ𐞃ンㇳ",
-"lite": "カンㇳ",
+"lite": "ケァンㇳ",
 "sylls": [
 [
 "カʰ𐞃ンㇳ",
@@ -1172,7 +1172,7 @@
 "word": "doing",
 "arpa": "D UW1 IH0 NG",
 "full": "ˈドゥーイᶦンᵑ",
-"lite": "ˈドゥーインᵑ",
+"lite": "ˈドゥーイン゚",
 "sylls": [
 [
 "ˈドゥー",
@@ -1188,7 +1188,7 @@
 "word": "tell",
 "arpa": "T EH1 L",
 "full": "テʰゥˡ",
-"lite": "テゥˡ",
+"lite": "テゥ̍",
 "sylls": [
 [
 "テʰゥˡ",
@@ -1212,7 +1212,7 @@
 "word": "them",
 "arpa": "DH EH1 M",
 "full": "ゼᶞㇺ",
-"lite": "ゼᶞㇺ",
+"lite": "ゼ̵ㇺ",
 "sylls": [
 [
 "ゼᶞㇺ",
@@ -1224,7 +1224,7 @@
 "word": "people",
 "arpa": "P IY1 P AH0 L",
 "full": "ˈピʰーパᵊゥˡ",
-"lite": "ˈピーパゥˡ",
+"lite": "ˈピーパゥ̍",
 "sylls": [
 [
 "ˈピʰー",
@@ -1252,7 +1252,7 @@
 "word": "their",
 "arpa": "DH EH1 R",
 "full": "ゼᶞ˞ー",
-"lite": "ゼᶞ˞ー",
+"lite": "ゼ̵〜",
 "sylls": [
 [
 "ゼᶞ˞ー",
@@ -1288,7 +1288,7 @@
 "word": "back",
 "arpa": "B AE1 K",
 "full": "バ𐞃ㇰ",
-"lite": "バㇰ",
+"lite": "ベァㇰ",
 "sylls": [
 [
 "バ𐞃ㇰ",
@@ -1300,7 +1300,7 @@
 "word": "yanni",
 "arpa": "Y AE1 N IY0",
 "full": "ˈヤ𐞃ニ",
-"lite": "ˈヤニ",
+"lite": "ˈ𛄡ァニ",
 "sylls": [
 [
 "ˈヤ𐞃",
@@ -1316,7 +1316,7 @@
 "word": "you're",
 "arpa": "Y UH1 R",
 "full": "ユᶷ˞ー",
-"lite": "ユ˞ー",
+"lite": "ユ〜",
 "sylls": [
 [
 "ユᶷ˞ー",
@@ -1328,7 +1328,7 @@
 "word": "still",
 "arpa": "S T IH1 L",
 "full": "ㇲティᶦゥˡ",
-"lite": "ㇲティゥˡ",
+"lite": "ㇲティゥ̍",
 "sylls": [
 [
 "ㇲティᶦゥˡ",
@@ -1352,7 +1352,7 @@
 "word": "our",
 "arpa": "AW1 ER0",
 "full": "ˈアウアᵊ˞",
-"lite": "ˈアウア˞",
+"lite": "ˈアウア〜",
 "sylls": [
 [
 "ˈアウ",
@@ -1368,7 +1368,7 @@
 "word": "only",
 "arpa": "OW1 N L IY0",
 "full": "ˈオウンリˡ",
-"lite": "ˈオウンリˡ",
+"lite": "ˈオウンリ̍",
 "sylls": [
 [
 "ˈオウン",
@@ -1396,7 +1396,7 @@
 "word": "where",
 "arpa": "W EH1 R",
 "full": "ウェ˞ー",
-"lite": "ウェ˞ー",
+"lite": "ウェ〜",
 "sylls": [
 [
 "ウェ˞ー",
@@ -1452,7 +1452,7 @@
 "word": "rima",
 "arpa": "R IY1 M AH0",
 "full": "ˈリʳーマᵊ",
-"lite": "ˈリʳーマ",
+"lite": "ˈリーマ",
 "sylls": [
 [
 "ˈリʳー",
@@ -1492,7 +1492,7 @@
 "word": "or",
 "arpa": "AO1 R",
 "full": "オᵓ˞ー",
-"lite": "オ˞ー",
+"lite": "オ〜",
 "sylls": [
 [
 "オᵓ˞ー",
@@ -1564,7 +1564,7 @@
 "word": "i'll",
 "arpa": "AY1 L",
 "full": "アイゥˡ",
-"lite": "アイゥˡ",
+"lite": "アイゥ̍",
 "sylls": [
 [
 "アイゥˡ",
@@ -1588,7 +1588,7 @@
 "word": "something",
 "arpa": "S AH1 M TH IH0 NG",
 "full": "ˈサᶺㇺスᶿィᶦンᵑ",
-"lite": "ˈサㇺスᶿィンᵑ",
+"lite": "ˈサㇺス̵ィン゚",
 "sylls": [
 [
 "ˈサᶺㇺ",
@@ -1656,7 +1656,7 @@
 "word": "work",
 "arpa": "W ER1 K",
 "full": "ワᵊ˞ーㇰ",
-"lite": "ワ˞ーㇰ",
+"lite": "ワ〜ㇰ",
 "sylls": [
 [
 "ワᵊ˞ーㇰ",
@@ -1704,7 +1704,7 @@
 "word": "layla",
 "arpa": "L EY1 L AA0",
 "full": "ˈレˡイラˡᵅ",
-"lite": "ˈレˡイラˡ",
+"lite": "ˈレ̍イラ̍",
 "sylls": [
 [
 "ˈレˡイ",
@@ -1748,7 +1748,7 @@
 "word": "lot",
 "arpa": "L AA1 T",
 "full": "ラˡᵅーㇳ",
-"lite": "ラˡーㇳ",
+"lite": "ラ̍ーㇳ",
 "sylls": [
 [
 "ラˡᵅーㇳ",
@@ -1760,7 +1760,7 @@
 "word": "always",
 "arpa": "AO1 L W EY2 Z",
 "full": "ˈオᵓーゥˡウェイㇲ゙",
-"lite": "ˈオーゥˡウェイㇲ゙",
+"lite": "ˈオーゥ̍ウェイㇲ゙",
 "sylls": [
 [
 "ˈオᵓーゥˡ",
@@ -1776,7 +1776,7 @@
 "word": "right",
 "arpa": "R AY1 T",
 "full": "ラʳイㇳ",
-"lite": "ラʳイㇳ",
+"lite": "ライㇳ",
 "sylls": [
 [
 "ラʳイㇳ",
@@ -1788,7 +1788,7 @@
 "word": "last",
 "arpa": "L AE1 S T",
 "full": "ラˡ𐞃ㇲㇳ",
-"lite": "ラˡㇲㇳ",
+"lite": "レ̍ァㇲㇳ",
 "sylls": [
 [
 "ラˡ𐞃ㇲㇳ",
@@ -1800,7 +1800,7 @@
 "word": "french",
 "arpa": "F R EH1 N CH",
 "full": "ㇷレʳンチ̯",
-"lite": "ㇷレʳンチ̯",
+"lite": "ㇷレンチ̯",
 "sylls": [
 [
 "ㇷレʳンチ̯",
@@ -1848,7 +1848,7 @@
 "word": "anything",
 "arpa": "EH1 N IY0 TH IH2 NG",
 "full": "ˈエニスᶿィᶦンᵑ",
-"lite": "ˈエニスᶿィンᵑ",
+"lite": "ˈエニス̵ィン゚",
 "sylls": [
 [
 "ˈエ",
@@ -1868,7 +1868,7 @@
 "word": "that's",
 "arpa": "DH AE1 T S",
 "full": "ザᶞ𐞃ツ̯",
-"lite": "ザᶞツ̯",
+"lite": "ゼ̵ァツ̯",
 "sylls": [
 [
 "ザᶞ𐞃ツ̯",
@@ -1896,7 +1896,7 @@
 "word": "life",
 "arpa": "L AY1 F",
 "full": "ラˡイㇷ",
-"lite": "ラˡイㇷ",
+"lite": "ラ̍イㇷ",
 "sylls": [
 [
 "ラˡイㇷ",
@@ -1908,7 +1908,7 @@
 "word": "well",
 "arpa": "W EH1 L",
 "full": "ウェゥˡ",
-"lite": "ウェゥˡ",
+"lite": "ウェゥ̍",
 "sylls": [
 [
 "ウェゥˡ",
@@ -1920,7 +1920,7 @@
 "word": "over",
 "arpa": "OW1 V ER0",
 "full": "ˈオウヴァᵊ˞",
-"lite": "ˈオウヴァ˞",
+"lite": "ˈオウヴァ〜",
 "sylls": [
 [
 "ˈオウ",
@@ -1964,7 +1964,7 @@
 "word": "three",
 "arpa": "TH R IY1",
 "full": "ㇲᶿリʳー",
-"lite": "ㇲᶿリʳー",
+"lite": "ㇲ̵リー",
 "sylls": [
 [
 "ㇲᶿリʳー",
@@ -1976,7 +1976,7 @@
 "word": "let",
 "arpa": "L EH1 T",
 "full": "レˡㇳ",
-"lite": "レˡㇳ",
+"lite": "レ̍ㇳ",
 "sylls": [
 [
 "レˡㇳ",
@@ -1988,7 +1988,7 @@
 "word": "car",
 "arpa": "K AA1 R",
 "full": "カʰᵅ˞ー",
-"lite": "カ˞ー",
+"lite": "カ〜",
 "sylls": [
 [
 "カʰᵅ˞ー",
@@ -2000,7 +2000,7 @@
 "word": "long",
 "arpa": "L AO1 NG",
 "full": "ロˡᵓーンᵑ",
-"lite": "ロˡーンᵑ",
+"lite": "ロ̍ーン゚",
 "sylls": [
 [
 "ロˡᵓーンᵑ",
@@ -2012,7 +2012,7 @@
 "word": "asked",
 "arpa": "AE1 S K T",
 "full": "ア𐞃ㇲㇰㇳ",
-"lite": "アㇲㇰㇳ",
+"lite": "エァㇲㇰㇳ",
 "sylls": [
 [
 "ア𐞃ㇲㇰㇳ",
@@ -2036,7 +2036,7 @@
 "word": "australia",
 "arpa": "AO0 S T R EY1 L Y AH0",
 "full": "オᵓˈㇲㇳレʳイリˡャᵊ",
-"lite": "オˈㇲㇳレʳイリˡャ",
+"lite": "オˈㇲㇳレイリ̍ャ",
 "sylls": [
 [
 "オᵓ",
@@ -2056,7 +2056,7 @@
 "word": "before",
 "arpa": "B IH0 F AO1 R",
 "full": "ビᶦˈフォᵓ˞ー",
-"lite": "ビˈフォ˞ー",
+"lite": "ビˈフォ〜",
 "sylls": [
 [
 "ビᶦ",
@@ -2072,7 +2072,7 @@
 "word": "school",
 "arpa": "S K UW1 L",
 "full": "ㇲクーゥˡ",
-"lite": "ㇲクーゥˡ",
+"lite": "ㇲクーゥ̍",
 "sylls": [
 [
 "ㇲクーゥˡ",
@@ -2084,7 +2084,7 @@
 "word": "algeria",
 "arpa": "AE0 L JH IH1 R IY0 AH0",
 "full": "ア𐞃ゥˡˈジᶦリʳアᵊ",
-"lite": "アゥˡˈジリʳア",
+"lite": "エァゥ̍ˈジリア",
 "sylls": [
 [
 "ア𐞃ゥˡ",
@@ -2108,7 +2108,7 @@
 "word": "other",
 "arpa": "AH1 DH ER0",
 "full": "ˈアᶺザᶞᵊ˞",
-"lite": "ˈアザᶞ˞",
+"lite": "ˈアザ̵〜",
 "sylls": [
 [
 "ˈアᶺ",
@@ -2124,7 +2124,7 @@
 "word": "love",
 "arpa": "L AH1 V",
 "full": "ラˡᶺゥ゙",
-"lite": "ラˡゥ゙",
+"lite": "ラ̍ゥ゙",
 "sylls": [
 [
 "ラˡᶺゥ゙",
@@ -2136,7 +2136,7 @@
 "word": "better",
 "arpa": "B EH1 T ER0",
 "full": "ˈベラᵊ˞",
-"lite": "ˈベラ˞",
+"lite": "ˈベラ〜",
 "sylls": [
 [
 "ˈベ",
@@ -2152,7 +2152,7 @@
 "word": "left",
 "arpa": "L EH1 F T",
 "full": "レˡㇷㇳ",
-"lite": "レˡㇷㇳ",
+"lite": "レ̍ㇷㇳ",
 "sylls": [
 [
 "レˡㇷㇳ",
@@ -2164,7 +2164,7 @@
 "word": "please",
 "arpa": "P L IY1 Z",
 "full": "ㇷ゚ʰリˡーㇲ゙",
-"lite": "ㇷ゚リˡーㇲ゙",
+"lite": "ㇷ゚リ̍ーㇲ゙",
 "sylls": [
 [
 "ㇷ゚ʰリˡーㇲ゙",
@@ -2188,7 +2188,7 @@
 "word": "sure",
 "arpa": "SH UH1 R",
 "full": "シュᶷ˞ー",
-"lite": "シュ˞ー",
+"lite": "シュ〜",
 "sylls": [
 [
 "シュᶷ˞ー",
@@ -2200,7 +2200,7 @@
 "word": "first",
 "arpa": "F ER1 S T",
 "full": "ファᵊ˞ーㇲㇳ",
-"lite": "ファ˞ーㇲㇳ",
+"lite": "ファ〜ㇲㇳ",
 "sylls": [
 [
 "ファᵊ˞ーㇲㇳ",
@@ -2212,7 +2212,7 @@
 "word": "after",
 "arpa": "AE1 F T ER0",
 "full": "ˈア𐞃ㇷタᵊ˞",
-"lite": "ˈアㇷタ˞",
+"lite": "ˈエァㇷタ〜",
 "sylls": [
 [
 "ˈア𐞃ㇷ",
@@ -2228,7 +2228,7 @@
 "word": "everything",
 "arpa": "EH1 V R IY0 TH IH2 NG",
 "full": "ˈエゥ゙リʳスᶿィᶦンᵑ",
-"lite": "ˈエゥ゙リʳスᶿィンᵑ",
+"lite": "ˈエゥ゙リス̵ィン゚",
 "sylls": [
 [
 "ˈエゥ゙",
@@ -2248,7 +2248,7 @@
 "word": "am",
 "arpa": "AE1 M",
 "full": "ア𐞃ㇺ",
-"lite": "アㇺ",
+"lite": "エァㇺ",
 "sylls": [
 [
 "ア𐞃ㇺ",
@@ -2260,7 +2260,7 @@
 "word": "able",
 "arpa": "EY1 B AH0 L",
 "full": "ˈエイバᵊゥˡ",
-"lite": "ˈエイバゥˡ",
+"lite": "ˈエイバゥ̍",
 "sylls": [
 [
 "ˈエイ",
@@ -2336,7 +2336,7 @@
 "word": "look",
 "arpa": "L UH1 K",
 "full": "ルˡᶷㇰ",
-"lite": "ルˡㇰ",
+"lite": "ル̍ㇰ",
 "sylls": [
 [
 "ルˡᶷㇰ",
@@ -2348,7 +2348,7 @@
 "word": "room",
 "arpa": "R UW1 M",
 "full": "ルʳーㇺ",
-"lite": "ルʳーㇺ",
+"lite": "ルーㇺ",
 "sylls": [
 [
 "ルʳーㇺ",
@@ -2360,7 +2360,7 @@
 "word": "we're",
 "arpa": "W IY1 R",
 "full": "ウィ˞ー",
-"lite": "ウィ˞ー",
+"lite": "ウィ〜",
 "sylls": [
 [
 "ウィ˞ー",
@@ -2372,7 +2372,7 @@
 "word": "every",
 "arpa": "EH1 V ER0 IY0",
 "full": "ˈエヴァᵊ˞イ",
-"lite": "ˈエヴァ˞イ",
+"lite": "ˈエヴァ〜イ",
 "sylls": [
 [
 "ˈエ",
@@ -2404,7 +2404,7 @@
 "word": "things",
 "arpa": "TH IH1 NG Z",
 "full": "スᶿィᶦンᵑㇲ゙",
-"lite": "スᶿィンᵑㇲ゙",
+"lite": "ス̵ィン゚ㇲ゙",
 "sylls": [
 [
 "スᶿィᶦンᵑㇲ゙",
@@ -2427,11 +2427,11 @@
 {
 "word": "years",
 "arpa": "Y IH1 R Z",
-"full": "イᶦ˞ーㇲ゙",
-"lite": "イ˞ーㇲ゙",
+"full": "𛄠ᶦ˞ーㇲ゙",
+"lite": "𛄠〜ㇲ゙",
 "sylls": [
 [
-"イᶦ˞ーㇲ゙",
+"𛄠ᶦ˞ーㇲ゙",
 1
 ]
 ]
@@ -2488,7 +2488,7 @@
 "word": "little",
 "arpa": "L IH1 T AH0 L",
 "full": "ˈリˡᶦラᵊゥˡ",
-"lite": "ˈリˡラゥˡ",
+"lite": "ˈリ̍ラゥ̍",
 "sylls": [
 [
 "ˈリˡᶦ",
@@ -2540,7 +2540,7 @@
 "word": "ever",
 "arpa": "EH1 V ER0",
 "full": "ˈエヴァᵊ˞",
-"lite": "ˈエヴァ˞",
+"lite": "ˈエヴァ〜",
 "sylls": [
 [
 "ˈエ",
@@ -2556,7 +2556,7 @@
 "word": "leave",
 "arpa": "L IY1 V",
 "full": "リˡーゥ゙",
-"lite": "リˡーゥ゙",
+"lite": "リ̍ーゥ゙",
 "sylls": [
 [
 "リˡーゥ゙",
@@ -2612,7 +2612,7 @@
 "word": "old",
 "arpa": "OW1 L D",
 "full": "オウゥˡㇳ゙",
-"lite": "オウゥˡㇳ゙",
+"lite": "オウゥ̍ㇳ゙",
 "sylls": [
 [
 "オウゥˡㇳ゙",
@@ -2636,7 +2636,7 @@
 "word": "man",
 "arpa": "M AE1 N",
 "full": "マ𐞃ン",
-"lite": "マン",
+"lite": "メァン",
 "sylls": [
 [
 "マ𐞃ン",
@@ -2660,7 +2660,7 @@
 "word": "himself",
 "arpa": "HH IH0 M S EH1 L F",
 "full": "ヒᶦㇺˈセゥˡㇷ",
-"lite": "ヒㇺˈセゥˡㇷ",
+"lite": "ヒㇺˈセゥ̍ㇷ",
 "sylls": [
 [
 "ヒᶦㇺ",
@@ -2700,7 +2700,7 @@
 "word": "tomorrow",
 "arpa": "T AH0 M AA1 R OW2",
 "full": "タʰᵊˈマᵅーロʳウ",
-"lite": "タˈマーロʳウ",
+"lite": "タˈマーロウ",
 "sylls": [
 [
 "タʰᵊ",
@@ -2719,11 +2719,11 @@
 {
 "word": "wouldn't",
 "arpa": "W UH1 D AH0 N T",
-"full": "ˈウᶷダᵊンㇳ",
-"lite": "ˈウダンㇳ",
+"full": "ˈ𛄢ᶷダᵊンㇳ",
+"lite": "ˈ𛄢ダンㇳ",
 "sylls": [
 [
-"ˈウᶷ",
+"ˈ𛄢ᶷ",
 1
 ],
 [
@@ -2748,7 +2748,7 @@
 "word": "already",
 "arpa": "AO0 L R EH1 D IY0",
 "full": "オᵓゥˡˈレʳリ",
-"lite": "オゥˡˈレʳリ",
+"lite": "オゥ̍ˈレリ",
 "sylls": [
 [
 "オᵓゥˡ",
@@ -2768,7 +2768,7 @@
 "word": "these",
 "arpa": "DH IY1 Z",
 "full": "ズᶞィーㇲ゙",
-"lite": "ズᶞィーㇲ゙",
+"lite": "ズ̵ィーㇲ゙",
 "sylls": [
 [
 "ズᶞィーㇲ゙",
@@ -2860,7 +2860,7 @@
 "word": "being",
 "arpa": "B IY1 IH0 NG",
 "full": "ˈビーイᶦンᵑ",
-"lite": "ˈビーインᵑ",
+"lite": "ˈビーイン゚",
 "sylls": [
 [
 "ˈビー",
@@ -2876,7 +2876,7 @@
 "word": "there's",
 "arpa": "DH EH1 R Z",
 "full": "ゼᶞ˞ーㇲ゙",
-"lite": "ゼᶞ˞ーㇲ゙",
+"lite": "ゼ̵〜ㇲ゙",
 "sylls": [
 [
 "ゼᶞ˞ーㇲ゙",
@@ -2912,7 +2912,7 @@
 "word": "let's",
 "arpa": "L EH1 T S",
 "full": "レˡツ̯",
-"lite": "レˡツ̯",
+"lite": "レ̍ツ̯",
 "sylls": [
 [
 "レˡツ̯",
@@ -2924,7 +2924,7 @@
 "word": "started",
 "arpa": "S T AA1 R T IH0 D",
 "full": "ˈㇲタᵅ˞ーリᶦㇳ゙",
-"lite": "ˈㇲタ˞ーリㇳ゙",
+"lite": "ˈㇲタ〜リㇳ゙",
 "sylls": [
 [
 "ˈㇲタᵅ˞ー",
@@ -2952,7 +2952,7 @@
 "word": "without",
 "arpa": "W IH0 TH AW1 T",
 "full": "ウィᶦˈサᶿウㇳ",
-"lite": "ウィˈサᶿウㇳ",
+"lite": "ウィˈサ̵ウㇳ",
 "sylls": [
 [
 "ウィᶦ",
@@ -2968,7 +2968,7 @@
 "word": "both",
 "arpa": "B OW1 TH",
 "full": "ボウㇲᶿ",
-"lite": "ボウㇲᶿ",
+"lite": "ボウㇲ̵",
 "sylls": [
 [
 "ボウㇲᶿ",
@@ -2980,7 +2980,7 @@
 "word": "around",
 "arpa": "ER0 AW1 N D",
 "full": "アᵊ˞ˈアウンㇳ゙",
-"lite": "ア˞ˈアウンㇳ゙",
+"lite": "ア〜ˈアウンㇳ゙",
 "sylls": [
 [
 "アᵊ˞",
@@ -2996,7 +2996,7 @@
 "word": "children",
 "arpa": "CH IH1 L D R AH0 N",
 "full": "ˈチʰᶦゥˡㇳ゙ラʳᵊン",
-"lite": "ˈチゥˡㇳ゙ラʳン",
+"lite": "ˈチゥ̍ㇳ゙ラン",
 "sylls": [
 [
 "ˈチʰᶦゥˡ",
@@ -3036,7 +3036,7 @@
 "word": "feel",
 "arpa": "F IY1 L",
 "full": "フィーゥˡ",
-"lite": "フィーゥˡ",
+"lite": "フィーゥ̍",
 "sylls": [
 [
 "フィーゥˡ",
@@ -3048,7 +3048,7 @@
 "word": "nothing",
 "arpa": "N AH1 TH IH0 NG",
 "full": "ˈナᶺスᶿィᶦンᵑ",
-"lite": "ˈナスᶿィンᵑ",
+"lite": "ˈナス̵ィン゚",
 "sylls": [
 [
 "ˈナᶺ",
@@ -3076,7 +3076,7 @@
 "word": "heard",
 "arpa": "HH ER1 D",
 "full": "ハᵊ˞ーㇳ゙",
-"lite": "ハ˞ーㇳ゙",
+"lite": "ハ〜ㇳ゙",
 "sylls": [
 [
 "ハᵊ˞ーㇳ゙",
@@ -3100,7 +3100,7 @@
 "word": "aren't",
 "arpa": "AA1 R AH0 N T",
 "full": "ˈアᵅーラʳᵊンㇳ",
-"lite": "ˈアーラʳンㇳ",
+"lite": "ˈアーランㇳ",
 "sylls": [
 [
 "ˈアᵅー",
@@ -3116,7 +3116,7 @@
 "word": "world",
 "arpa": "W ER1 L D",
 "full": "ワᵊ˞ーゥˡㇳ゙",
-"lite": "ワ˞ーゥˡㇳ゙",
+"lite": "ワ〜ゥ̍ㇳ゙",
 "sylls": [
 [
 "ワᵊ˞ーゥˡㇳ゙",
@@ -3140,7 +3140,7 @@
 "word": "friends",
 "arpa": "F R EH1 N D Z",
 "full": "ㇷレʳンヅ̯",
-"lite": "ㇷレʳンヅ̯",
+"lite": "ㇷレンヅ̯",
 "sylls": [
 [
 "ㇷレʳンヅ̯",
@@ -3152,7 +3152,7 @@
 "word": "everyone",
 "arpa": "EH1 V R IY0 W AH2 N",
 "full": "ˈエゥ゙リʳワᶺン",
-"lite": "ˈエゥ゙リʳワン",
+"lite": "ˈエゥ゙リワン",
 "sylls": [
 [
 "ˈエゥ゙",
@@ -3172,7 +3172,7 @@
 "word": "probably",
 "arpa": "P R AA1 B AH0 B L IY2",
 "full": "ˈㇷ゚ʰラʳᵅーバᵊㇷ゙リˡー",
-"lite": "ˈㇷ゚ラʳーバㇷ゙リˡー",
+"lite": "ˈㇷ゚ラーバㇷ゙リ̍ー",
 "sylls": [
 [
 "ˈㇷ゚ʰラʳᵅー",
@@ -3192,7 +3192,7 @@
 "word": "believe",
 "arpa": "B IH0 L IY1 V",
 "full": "ビᶦˈリˡーゥ゙",
-"lite": "ビˈリˡーゥ゙",
+"lite": "ビˈリ̍ーゥ゙",
 "sylls": [
 [
 "ビᶦ",
@@ -3207,11 +3207,11 @@
 {
 "word": "year",
 "arpa": "Y IH1 R",
-"full": "イᶦ˞ー",
-"lite": "イ˞ー",
+"full": "𛄠ᶦ˞ー",
+"lite": "𛄠〜",
 "sylls": [
 [
-"イᶦ˞ー",
+"𛄠ᶦ˞ー",
 1
 ]
 ]
@@ -3232,7 +3232,7 @@
 "word": "tried",
 "arpa": "T R AY1 D",
 "full": "ㇳʰラʳイㇳ゙",
-"lite": "ㇳラʳイㇳ゙",
+"lite": "ㇳライㇳ゙",
 "sylls": [
 [
 "ㇳʰラʳイㇳ゙",
@@ -3243,11 +3243,11 @@
 {
 "word": "yet",
 "arpa": "Y EH1 T",
-"full": "イェㇳ",
-"lite": "イェㇳ",
+"full": "𛄡ㇳ",
+"lite": "𛄡ㇳ",
 "sylls": [
 [
-"イェㇳ",
+"𛄡ㇳ",
 1
 ]
 ]
@@ -3268,7 +3268,7 @@
 "word": "ask",
 "arpa": "AE1 S K",
 "full": "ア𐞃ㇲㇰ",
-"lite": "アㇲㇰ",
+"lite": "エァㇲㇰ",
 "sylls": [
 [
 "ア𐞃ㇲㇰ",
@@ -3296,7 +3296,7 @@
 "word": "happy",
 "arpa": "HH AE1 P IY0",
 "full": "ˈハ𐞃ピ",
-"lite": "ˈハピ",
+"lite": "ˈヘァピ",
 "sylls": [
 [
 "ˈハ𐞃",
@@ -3312,7 +3312,7 @@
 "word": "they're",
 "arpa": "DH EH1 R",
 "full": "ゼᶞ˞ー",
-"lite": "ゼᶞ˞ー",
+"lite": "ゼ̵〜",
 "sylls": [
 [
 "ゼᶞ˞ー",
@@ -3348,7 +3348,7 @@
 "word": "hard",
 "arpa": "HH AA1 R D",
 "full": "ハᵅ˞ーㇳ゙",
-"lite": "ハ˞ーㇳ゙",
+"lite": "ハ〜ㇳ゙",
 "sylls": [
 [
 "ハᵅ˞ーㇳ゙",
@@ -3360,7 +3360,7 @@
 "word": "door",
 "arpa": "D AO1 R",
 "full": "ドᵓ˞ー",
-"lite": "ド˞ー",
+"lite": "ド〜",
 "sylls": [
 [
 "ドᵓ˞ー",
@@ -3372,7 +3372,7 @@
 "word": "water",
 "arpa": "W AO1 T ER0",
 "full": "ˈウォᵓーラᵊ˞",
-"lite": "ˈウォーラ˞",
+"lite": "ˈウォーラ〜",
 "sylls": [
 [
 "ˈウォᵓー",
@@ -3388,7 +3388,7 @@
 "word": "looked",
 "arpa": "L UH1 K T",
 "full": "ルˡᶷㇰㇳ",
-"lite": "ルˡㇰㇳ",
+"lite": "ル̍ㇰㇳ",
 "sylls": [
 [
 "ルˡᶷㇰㇳ",
@@ -3400,7 +3400,7 @@
 "word": "try",
 "arpa": "T R AY1",
 "full": "ㇳʰラʳイ",
-"lite": "ㇳラʳイ",
+"lite": "ㇳライ",
 "sylls": [
 [
 "ㇳʰラʳイ",
@@ -3412,7 +3412,7 @@
 "word": "those",
 "arpa": "DH OW1 Z",
 "full": "ゾᶞウㇲ゙",
-"lite": "ゾᶞウㇲ゙",
+"lite": "ゾ̵ウㇲ゙",
 "sylls": [
 [
 "ゾᶞウㇲ゙",
@@ -3436,7 +3436,7 @@
 "word": "happened",
 "arpa": "HH AE1 P AH0 N D",
 "full": "ˈハ𐞃パᵊンㇳ゙",
-"lite": "ˈハパンㇳ゙",
+"lite": "ˈヘァパンㇳ゙",
 "sylls": [
 [
 "ˈハ𐞃",
@@ -3468,7 +3468,7 @@
 "word": "thing",
 "arpa": "TH IH1 NG",
 "full": "スᶿィᶦンᵑ",
-"lite": "スᶿィンᵑ",
+"lite": "ス̵ィン゚",
 "sylls": [
 [
 "スᶿィᶦンᵑ",
@@ -3492,7 +3492,7 @@
 "word": "looking",
 "arpa": "L UH1 K IH0 NG",
 "full": "ˈルˡᶷキᶦンᵑ",
-"lite": "ˈルˡキンᵑ",
+"lite": "ˈル̍キン゚",
 "sylls": [
 [
 "ˈルˡᶷ",
@@ -3508,7 +3508,7 @@
 "word": "understand",
 "arpa": "AH2 N D ER0 S T AE1 N D",
 "full": "アᶺンダᵊ˞ˈㇲタ𐞃ンㇳ゙",
-"lite": "アンダ˞ˈㇲタンㇳ゙",
+"lite": "アンダ〜ˈㇲテァンㇳ゙",
 "sylls": [
 [
 "アᶺン",
@@ -3528,7 +3528,7 @@
 "word": "father",
 "arpa": "F AA1 DH ER0",
 "full": "ˈファᵅーザᶞᵊ˞",
-"lite": "ˈファーザᶞ˞",
+"lite": "ˈファーザ̵〜",
 "sylls": [
 [
 "ˈファᵅー",
@@ -3556,7 +3556,7 @@
 "word": "skura",
 "arpa": "S K UH1 R AA0",
 "full": "ˈㇲクᶷラʳᵅ",
-"lite": "ˈㇲクラʳ",
+"lite": "ˈㇲクラ",
 "sylls": [
 [
 "ˈㇲクᶷ",
@@ -3584,7 +3584,7 @@
 "word": "person",
 "arpa": "P ER1 S AH0 N",
 "full": "ˈパʰᵊ˞ーサᵊン",
-"lite": "ˈパ˞ーサン",
+"lite": "ˈパ〜サン",
 "sylls": [
 [
 "ˈパʰᵊ˞ー",
@@ -3600,7 +3600,7 @@
 "word": "together",
 "arpa": "T AH0 G EH1 DH ER0",
 "full": "タʰᵊˈゲザᶞᵊ˞",
-"lite": "タˈゲザᶞ˞",
+"lite": "タˈゲザ̵〜",
 "sylls": [
 [
 "タʰᵊ",
@@ -3620,7 +3620,7 @@
 "word": "call",
 "arpa": "K AO1 L",
 "full": "コʰᵓーゥˡ",
-"lite": "コーゥˡ",
+"lite": "コーゥ̍",
 "sylls": [
 [
 "コʰᵓーゥˡ",
@@ -3631,11 +3631,11 @@
 {
 "word": "yesterday",
 "arpa": "Y EH1 S T ER0 D EY2",
-"full": "ˈイェㇲタᵊ˞デイ",
-"lite": "ˈイェㇲタ˞デイ",
+"full": "ˈ𛄡ㇲタᵊ˞デイ",
+"lite": "ˈ𛄡ㇲタ〜デイ",
 "sylls": [
 [
-"ˈイェ",
+"ˈ𛄡",
 1
 ],
 [
@@ -3652,7 +3652,7 @@
 "word": "through",
 "arpa": "TH R UW1",
 "full": "ㇲᶿルʳー",
-"lite": "ㇲᶿルʳー",
+"lite": "ㇲ̵ルー",
 "sylls": [
 [
 "ㇲᶿルʳー",
@@ -3688,7 +3688,7 @@
 "word": "bad",
 "arpa": "B AE1 D",
 "full": "バ𐞃ㇳ゙",
-"lite": "バㇳ゙",
+"lite": "ベァㇳ゙",
 "sylls": [
 [
 "バ𐞃ㇳ゙",
@@ -3700,7 +3700,7 @@
 "word": "while",
 "arpa": "W AY1 L",
 "full": "ワイゥˡ",
-"lite": "ワイゥˡ",
+"lite": "ワイゥ̍",
 "sylls": [
 [
 "ワイゥˡ",
@@ -3736,7 +3736,7 @@
 "word": "anymore",
 "arpa": "EH2 N IY0 M AO1 R",
 "full": "エニˈモᵓ˞ー",
-"lite": "エニˈモ˞ー",
+"lite": "エニˈモ〜",
 "sylls": [
 [
 "エ",
@@ -3756,7 +3756,7 @@
 "word": "called",
 "arpa": "K AO1 L D",
 "full": "コʰᵓーゥˡㇳ゙",
-"lite": "コーゥˡㇳ゙",
+"lite": "コーゥ̍ㇳ゙",
 "sylls": [
 [
 "コʰᵓーゥˡㇳ゙",
@@ -3768,7 +3768,7 @@
 "word": "wonder",
 "arpa": "W AH1 N D ER0",
 "full": "ˈワᶺンダᵊ˞",
-"lite": "ˈワンダ˞",
+"lite": "ˈワンダ〜",
 "sylls": [
 [
 "ˈワᶺン",
@@ -3784,7 +3784,7 @@
 "word": "play",
 "arpa": "P L EY1",
 "full": "ㇷ゚ʰレˡイ",
-"lite": "ㇷ゚レˡイ",
+"lite": "ㇷ゚レ̍イ",
 "sylls": [
 [
 "ㇷ゚ʰレˡイ",
@@ -3796,7 +3796,7 @@
 "word": "place",
 "arpa": "P L EY1 S",
 "full": "ㇷ゚ʰレˡイㇲ",
-"lite": "ㇷ゚レˡイㇲ",
+"lite": "ㇷ゚レ̍イㇲ",
 "sylls": [
 [
 "ㇷ゚ʰレˡイㇲ",
@@ -3820,7 +3820,7 @@
 "word": "morning",
 "arpa": "M AO1 R N IH0 NG",
 "full": "ˈモᵓ˞ーニᶦンᵑ",
-"lite": "ˈモ˞ーニンᵑ",
+"lite": "ˈモ〜ニン゚",
 "sylls": [
 [
 "ˈモᵓ˞ー",
@@ -3836,7 +3836,7 @@
 "word": "alone",
 "arpa": "AH0 L OW1 N",
 "full": "アᵊˈロˡウン",
-"lite": "アˈロˡウン",
+"lite": "アˈロ̍ウン",
 "sylls": [
 [
 "アᵊ",
@@ -3852,7 +3852,7 @@
 "word": "language",
 "arpa": "L AE1 NG G W AH0 JH",
 "full": "ˈラˡ𐞃ンᵑㇰ゙ワᵊジ̯",
-"lite": "ˈラˡンᵑㇰ゙ワジ̯",
+"lite": "ˈレ̍ァン゚ㇰ゙ワジ̯",
 "sylls": [
 [
 "ˈラˡ𐞃ンᵑ",
@@ -3868,7 +3868,7 @@
 "word": "late",
 "arpa": "L EY1 T",
 "full": "レˡイㇳ",
-"lite": "レˡイㇳ",
+"lite": "レ̍イㇳ",
 "sylls": [
 [
 "レˡイㇳ",
@@ -3912,7 +3912,7 @@
 "word": "wrong",
 "arpa": "R AO1 NG",
 "full": "ロʳᵓーンᵑ",
-"lite": "ロʳーンᵑ",
+"lite": "ローン゚",
 "sylls": [
 [
 "ロʳᵓーンᵑ",
@@ -3940,7 +3940,7 @@
 "word": "party",
 "arpa": "P AA1 R T IY0",
 "full": "ˈパʰᵅ˞ーリ",
-"lite": "ˈパ˞ーリ",
+"lite": "ˈパ〜リ",
 "sylls": [
 [
 "ˈパʰᵅ˞ー",
@@ -3956,7 +3956,7 @@
 "word": "problem",
 "arpa": "P R AA1 B L AH0 M",
 "full": "ˈㇷ゚ʰラʳᵅーㇷ゙ラˡᵊㇺ",
-"lite": "ˈㇷ゚ラʳーㇷ゙ラˡㇺ",
+"lite": "ˈㇷ゚ラーㇷ゙ラ̍ㇺ",
 "sylls": [
 [
 "ˈㇷ゚ʰラʳᵅー",
@@ -3972,7 +3972,7 @@
 "word": "lost",
 "arpa": "L AO1 S T",
 "full": "ロˡᵓーㇲㇳ",
-"lite": "ロˡーㇲㇳ",
+"lite": "ロ̍ーㇲㇳ",
 "sylls": [
 [
 "ロˡᵓーㇲㇳ",
@@ -3984,7 +3984,7 @@
 "word": "great",
 "arpa": "G R EY1 T",
 "full": "ㇰ゙レʳイㇳ",
-"lite": "ㇰ゙レʳイㇳ",
+"lite": "ㇰ゙レイㇳ",
 "sylls": [
 [
 "ㇰ゙レʳイㇳ",
@@ -3996,7 +3996,7 @@
 "word": "felt",
 "arpa": "F EH1 L T",
 "full": "フェゥˡㇳ",
-"lite": "フェゥˡㇳ",
+"lite": "フェゥ̍ㇳ",
 "sylls": [
 [
 "フェゥˡㇳ",
@@ -4024,7 +4024,7 @@
 "word": "another",
 "arpa": "AH0 N AH1 DH ER0",
 "full": "アᵊˈナᶺザᶞᵊ˞",
-"lite": "アˈナザᶞ˞",
+"lite": "アˈナザ̵〜",
 "sylls": [
 [
 "アᵊ",
@@ -4044,7 +4044,7 @@
 "word": "mother",
 "arpa": "M AH1 DH ER0",
 "full": "ˈマᶺザᶞᵊ˞",
-"lite": "ˈマザᶞ˞",
+"lite": "ˈマザ̵〜",
 "sylls": [
 [
 "ˈマᶺ",
@@ -4060,7 +4060,7 @@
 "word": "care",
 "arpa": "K EH1 R",
 "full": "ケʰ˞ー",
-"lite": "ケ˞ー",
+"lite": "ケ〜",
 "sylls": [
 [
 "ケʰ˞ー",
@@ -4072,7 +4072,7 @@
 "word": "berber",
 "arpa": "B ER1 B ER0",
 "full": "ˈバᵊ˞ーバᵊ˞",
-"lite": "ˈバ˞ーバ˞",
+"lite": "ˈバ〜バ〜",
 "sylls": [
 [
 "ˈバᵊ˞ー",
@@ -4100,7 +4100,7 @@
 "word": "english",
 "arpa": "IH1 NG G L IH0 SH",
 "full": "ˈイᶦンᵑㇰ゙リˡᶦㇱ",
-"lite": "ˈインᵑㇰ゙リˡㇱ",
+"lite": "ˈイン゚ㇰ゙リ̍ㇱ",
 "sylls": [
 [
 "ˈイᶦンᵑ",
@@ -4116,7 +4116,7 @@
 "word": "haven't",
 "arpa": "HH AE1 V AH0 N T",
 "full": "ˈハ𐞃ヴァᵊンㇳ",
-"lite": "ˈハヴァンㇳ",
+"lite": "ˈヘァヴァンㇳ",
 "sylls": [
 [
 "ˈハ𐞃",
@@ -4144,7 +4144,7 @@
 "word": "happen",
 "arpa": "HH AE1 P AH0 N",
 "full": "ˈハ𐞃パᵊン",
-"lite": "ˈハパン",
+"lite": "ˈヘァパン",
 "sylls": [
 [
 "ˈハ𐞃",
@@ -4160,7 +4160,7 @@
 "word": "parents",
 "arpa": "P EH1 R AH0 N T S",
 "full": "ˈペʰラʳᵊンツ̯",
-"lite": "ˈペラʳンツ̯",
+"lite": "ˈペランツ̯",
 "sylls": [
 [
 "ˈペʰ",
@@ -4176,7 +4176,7 @@
 "word": "afraid",
 "arpa": "AH0 F R EY1 D",
 "full": "アᵊˈㇷレʳイㇳ゙",
-"lite": "アˈㇷレʳイㇳ゙",
+"lite": "アˈㇷレイㇳ゙",
 "sylls": [
 [
 "アᵊ",
@@ -4192,7 +4192,7 @@
 "word": "getting",
 "arpa": "G EH1 T IH0 NG",
 "full": "ˈゲリᶦンᵑ",
-"lite": "ˈゲリンᵑ",
+"lite": "ˈゲリン゚",
 "sylls": [
 [
 "ˈゲ",
@@ -4208,7 +4208,7 @@
 "word": "trying",
 "arpa": "T R AY1 IH0 NG",
 "full": "ˈㇳʰラʳイイᶦンᵑ",
-"lite": "ˈㇳラʳイインᵑ",
+"lite": "ˈㇳライイン゚",
 "sylls": [
 [
 "ˈㇳʰラʳイ",
@@ -4224,7 +4224,7 @@
 "word": "looks",
 "arpa": "L UH1 K S",
 "full": "ルˡᶷㇰㇲ",
-"lite": "ルˡㇰㇲ",
+"lite": "ル̍ㇰㇲ",
 "sylls": [
 [
 "ルˡᶷㇰㇲ",
@@ -4248,7 +4248,7 @@
 "word": "until",
 "arpa": "AH0 N T IH1 L",
 "full": "アᵊンˈテʰィᶦゥˡ",
-"lite": "アンˈティゥˡ",
+"lite": "アンˈティゥ̍",
 "sylls": [
 [
 "アᵊン",
@@ -4264,7 +4264,7 @@
 "word": "family",
 "arpa": "F AE1 M AH0 L IY0",
 "full": "ˈファ𐞃マᵊリˡ",
-"lite": "ˈファマリˡ",
+"lite": "ˈフェァマリ̍",
 "sylls": [
 [
 "ˈファ𐞃",
@@ -4328,7 +4328,7 @@
 "word": "mary's",
 "arpa": "M EH1 R IY0 Z",
 "full": "ˈメリʳㇲ゙",
-"lite": "ˈメリʳㇲ゙",
+"lite": "ˈメリㇲ゙",
 "sylls": [
 [
 "ˈメ",
@@ -4344,7 +4344,7 @@
 "word": "pretty",
 "arpa": "P R IH1 T IY0",
 "full": "ˈㇷ゚ʰリʳᶦリ",
-"lite": "ˈㇷ゚リʳリ",
+"lite": "ˈㇷ゚リリ",
 "sylls": [
 [
 "ˈㇷ゚ʰリʳᶦ",
@@ -4360,7 +4360,7 @@
 "word": "then",
 "arpa": "DH EH1 N",
 "full": "ゼᶞン",
-"lite": "ゼᶞン",
+"lite": "ゼ̵ン",
 "sylls": [
 [
 "ゼᶞン",
@@ -4384,7 +4384,7 @@
 "word": "else",
 "arpa": "EH1 L S",
 "full": "エゥˡㇲ",
-"lite": "エゥˡㇲ",
+"lite": "エゥ̍ㇲ",
 "sylls": [
 [
 "エゥˡㇲ",
@@ -4396,7 +4396,7 @@
 "word": "learn",
 "arpa": "L ER1 N",
 "full": "ラˡᵊ˞ーン",
-"lite": "ラˡ˞ーン",
+"lite": "ラ̍〜ン",
 "sylls": [
 [
 "ラˡᵊ˞ーン",
@@ -4408,7 +4408,7 @@
 "word": "talking",
 "arpa": "T AO1 K IH0 NG",
 "full": "ˈトʰᵓーキᶦンᵑ",
-"lite": "ˈトーキンᵑ",
+"lite": "ˈトーキン゚",
 "sylls": [
 [
 "ˈトʰᵓー",
@@ -4424,7 +4424,7 @@
 "word": "remember",
 "arpa": "R IH0 M EH1 M B ER0",
 "full": "リʳᶦˈメㇺバᵊ˞",
-"lite": "リʳˈメㇺバ˞",
+"lite": "リˈメㇺバ〜",
 "sylls": [
 [
 "リʳᶦ",
@@ -4456,7 +4456,7 @@
 "word": "herself",
 "arpa": "HH ER0 S EH1 L F",
 "full": "ハᵊ˞ˈセゥˡㇷ",
-"lite": "ハ˞ˈセゥˡㇷ",
+"lite": "ハ〜ˈセゥ̍ㇷ",
 "sylls": [
 [
 "ハᵊ˞",
@@ -4472,7 +4472,7 @@
 "word": "friend",
 "arpa": "F R EH1 N D",
 "full": "ㇷレʳンㇳ゙",
-"lite": "ㇷレʳンㇳ゙",
+"lite": "ㇷレンㇳ゙",
 "sylls": [
 [
 "ㇷレʳンㇳ゙",
@@ -4496,7 +4496,7 @@
 "word": "plan",
 "arpa": "P L AE1 N",
 "full": "ㇷ゚ʰラˡ𐞃ン",
-"lite": "ㇷ゚ラˡン",
+"lite": "ㇷ゚レ̍ァン",
 "sylls": [
 [
 "ㇷ゚ʰラˡ𐞃ン",
@@ -4544,7 +4544,7 @@
 "word": "teacher",
 "arpa": "T IY1 CH ER0",
 "full": "ˈテʰィーチャᵊ˞",
-"lite": "ˈティーチャ˞",
+"lite": "ˈティーチャ〜",
 "sylls": [
 [
 "ˈテʰィー",
@@ -4560,7 +4560,7 @@
 "word": "coming",
 "arpa": "K AH1 M IH0 NG",
 "full": "ˈカʰᶺミᶦンᵑ",
-"lite": "ˈカミンᵑ",
+"lite": "ˈカミン゚",
 "sylls": [
 [
 "ˈカʰᶺ",
@@ -4592,7 +4592,7 @@
 "word": "having",
 "arpa": "HH AE1 V IH0 NG",
 "full": "ˈハ𐞃ヴィᶦンᵑ",
-"lite": "ˈハヴィンᵑ",
+"lite": "ˈヘァヴィン゚",
 "sylls": [
 [
 "ˈハ𐞃",
@@ -4608,7 +4608,7 @@
 "word": "hear",
 "arpa": "HH IY1 R",
 "full": "ヒ˞ー",
-"lite": "ヒ˞ー",
+"lite": "ヒ〜",
 "sylls": [
 [
 "ヒ˞ー",
@@ -4620,7 +4620,7 @@
 "word": "country",
 "arpa": "K AH1 N T R IY0",
 "full": "ˈカʰᶺンㇳリʳ",
-"lite": "ˈカンㇳリʳ",
+"lite": "ˈカンㇳリ",
 "sylls": [
 [
 "ˈカʰᶺン",
@@ -4652,7 +4652,7 @@
 "word": "beautiful",
 "arpa": "B Y UW1 T AH0 F AH0 L",
 "full": "ˈビューラᵊファᵊゥˡ",
-"lite": "ˈビューラファゥˡ",
+"lite": "ˈビューラファゥ̍",
 "sylls": [
 [
 "ˈビュー",
@@ -4672,7 +4672,7 @@
 "word": "almost",
 "arpa": "AO1 L M OW2 S T",
 "full": "ˈオᵓーゥˡモウㇲㇳ",
-"lite": "ˈオーゥˡモウㇲㇳ",
+"lite": "ˈオーゥ̍モウㇲㇳ",
 "sylls": [
 [
 "ˈオᵓーゥˡ",
@@ -4688,7 +4688,7 @@
 "word": "ready",
 "arpa": "R EH1 D IY0",
 "full": "ˈレʳリ",
-"lite": "ˈレʳリ",
+"lite": "ˈレリ",
 "sylls": [
 [
 "ˈレʳ",
@@ -4704,7 +4704,7 @@
 "word": "working",
 "arpa": "W ER1 K IH0 NG",
 "full": "ˈワᵊ˞ーキᶦンᵑ",
-"lite": "ˈワ˞ーキンᵑ",
+"lite": "ˈワ〜キン゚",
 "sylls": [
 [
 "ˈワᵊ˞ー",
@@ -4744,7 +4744,7 @@
 "word": "likes",
 "arpa": "L AY1 K S",
 "full": "ラˡイㇰㇲ",
-"lite": "ラˡイㇰㇲ",
+"lite": "ラ̍イㇰㇲ",
 "sylls": [
 [
 "ラˡイㇰㇲ",
@@ -4808,7 +4808,7 @@
 "word": "drink",
 "arpa": "D R IH1 NG K",
 "full": "ㇳ゙リʳᶦンᵑㇰ",
-"lite": "ㇳ゙リʳンᵑㇰ",
+"lite": "ㇳ゙リン゚ㇰ",
 "sylls": [
 [
 "ㇳ゙リʳᶦンᵑㇰ",
@@ -4832,7 +4832,7 @@
 "word": "early",
 "arpa": "ER1 L IY0",
 "full": "ˈアᵊ˞ーリˡ",
-"lite": "ˈア˞ーリˡ",
+"lite": "ˈア〜リ̍",
 "sylls": [
 [
 "ˈアᵊ˞ー",
@@ -4860,7 +4860,7 @@
 "word": "you'll",
 "arpa": "Y UW1 L",
 "full": "ユーゥˡ",
-"lite": "ユーゥˡ",
+"lite": "ユーゥ̍",
 "sylls": [
 [
 "ユーゥˡ",
@@ -4896,7 +4896,7 @@
 "word": "married",
 "arpa": "M EH1 R IY0 D",
 "full": "ˈメリʳㇳ゙",
-"lite": "ˈメリʳㇳ゙",
+"lite": "ˈメリㇳ゙",
 "sylls": [
 [
 "ˈメ",
@@ -4912,7 +4912,7 @@
 "word": "planning",
 "arpa": "P L AE1 N IH0 NG",
 "full": "ˈㇷ゚ʰラˡ𐞃ニᶦンᵑ",
-"lite": "ˈㇷ゚ラˡニンᵑ",
+"lite": "ˈㇷ゚レ̍ァニン゚",
 "sylls": [
 [
 "ˈㇷ゚ʰラˡ𐞃",
@@ -4928,7 +4928,7 @@
 "word": "whether",
 "arpa": "W EH1 DH ER0",
 "full": "ˈウェザᶞᵊ˞",
-"lite": "ˈウェザᶞ˞",
+"lite": "ˈウェザ̵〜",
 "sylls": [
 [
 "ˈウェ",
@@ -4944,7 +4944,7 @@
 "word": "likely",
 "arpa": "L AY1 K L IY0",
 "full": "ˈラˡイㇰリˡ",
-"lite": "ˈラˡイㇰリˡ",
+"lite": "ˈラ̍イㇰリ̍",
 "sylls": [
 [
 "ˈラˡイ",
@@ -4960,7 +4960,7 @@
 "word": "cold",
 "arpa": "K OW1 L D",
 "full": "コʰウゥˡㇳ゙",
-"lite": "コウゥˡㇳ゙",
+"lite": "コウゥ̍ㇳ゙",
 "sylls": [
 [
 "コʰウゥˡㇳ゙",
@@ -4972,7 +4972,7 @@
 "word": "also",
 "arpa": "AO1 L S OW0",
 "full": "ˈオᵓーゥˡソウ",
-"lite": "ˈオーゥˡソウ",
+"lite": "ˈオーゥ̍ソウ",
 "sylls": [
 [
 "ˈオᵓーゥˡ",
@@ -5000,7 +5000,7 @@
 "word": "myself",
 "arpa": "M AY2 S EH1 L F",
 "full": "マイˈセゥˡㇷ",
-"lite": "マイˈセゥˡㇷ",
+"lite": "マイˈセゥ̍ㇷ",
 "sylls": [
 [
 "マイ",
@@ -5028,7 +5028,7 @@
 "word": "we'll",
 "arpa": "W IY1 L",
 "full": "ウィーゥˡ",
-"lite": "ウィーゥˡ",
+"lite": "ウィーゥ̍",
 "sylls": [
 [
 "ウィーゥˡ",
@@ -5040,7 +5040,7 @@
 "word": "living",
 "arpa": "L IH1 V IH0 NG",
 "full": "ˈリˡᶦヴィᶦンᵑ",
-"lite": "ˈリˡヴィンᵑ",
+"lite": "ˈリ̍ヴィン゚",
 "sylls": [
 [
 "ˈリˡᶦ",
@@ -5056,7 +5056,7 @@
 "word": "young",
 "arpa": "Y AH1 NG",
 "full": "ヤᶺンᵑ",
-"lite": "ヤンᵑ",
+"lite": "ヤン゚",
 "sylls": [
 [
 "ヤᶺンᵑ",
@@ -5080,7 +5080,7 @@
 "word": "tired",
 "arpa": "T AY1 ER0 D",
 "full": "ˈタʰイアᵊ˞ㇳ゙",
-"lite": "ˈタイア˞ㇳ゙",
+"lite": "ˈタイア〜ㇳ゙",
 "sylls": [
 [
 "ˈタʰイ",
@@ -5132,7 +5132,7 @@
 "word": "sleep",
 "arpa": "S L IY1 P",
 "full": "ㇲリˡーㇷ゚",
-"lite": "ㇲリˡーㇷ゚",
+"lite": "ㇲリ̍ーㇷ゚",
 "sylls": [
 [
 "ㇲリˡーㇷ゚",
@@ -5144,7 +5144,7 @@
 "word": "police",
 "arpa": "P AH0 L IY1 S",
 "full": "パʰᵊˈリˡーㇲ",
-"lite": "パˈリˡーㇲ",
+"lite": "パˈリ̍ーㇲ",
 "sylls": [
 [
 "パʰᵊ",
@@ -5176,7 +5176,7 @@
 "word": "waiting",
 "arpa": "W EY1 T IH0 NG",
 "full": "ˈウェイリᶦンᵑ",
-"lite": "ˈウェイリンᵑ",
+"lite": "ˈウェイリン゚",
 "sylls": [
 [
 "ˈウェイ",
@@ -5220,7 +5220,7 @@
 "word": "hand",
 "arpa": "HH AE1 N D",
 "full": "ハ𐞃ンㇳ゙",
-"lite": "ハンㇳ゙",
+"lite": "ヘァンㇳ゙",
 "sylls": [
 [
 "ハ𐞃ンㇳ゙",
@@ -5232,7 +5232,7 @@
 "word": "girl",
 "arpa": "G ER1 L",
 "full": "ガᵊ˞ーゥˡ",
-"lite": "ガ˞ーゥˡ",
+"lite": "ガ〜ゥ̍",
 "sylls": [
 [
 "ガᵊ˞ーゥˡ",
@@ -5244,7 +5244,7 @@
 "word": "yourself",
 "arpa": "Y ER0 S EH1 L F",
 "full": "ヤᵊ˞ˈセゥˡㇷ",
-"lite": "ヤ˞ˈセゥˡㇷ",
+"lite": "ヤ〜ˈセゥ̍ㇷ",
 "sylls": [
 [
 "ヤᵊ˞",
@@ -5272,7 +5272,7 @@
 "word": "important",
 "arpa": "IH2 M P AO1 R T AH0 N T",
 "full": "イᶦㇺˈポʰᵓ˞ータᵊンㇳ",
-"lite": "イㇺˈポ˞ータンㇳ",
+"lite": "イㇺˈポ〜タンㇳ",
 "sylls": [
 [
 "イᶦㇺ",
@@ -5304,7 +5304,7 @@
 "word": "truth",
 "arpa": "T R UW1 TH",
 "full": "ㇳʰルʳーㇲᶿ",
-"lite": "ㇳルʳーㇲᶿ",
+"lite": "ㇳルーㇲ̵",
 "sylls": [
 [
 "ㇳʰルʳーㇲᶿ",
@@ -5340,7 +5340,7 @@
 "word": "hasn't",
 "arpa": "HH AE1 Z AH0 N T",
 "full": "ˈハ𐞃ザᵊンㇳ",
-"lite": "ˈハザンㇳ",
+"lite": "ˈヘァザンㇳ",
 "sylls": [
 [
 "ˈハ𐞃",
@@ -5356,7 +5356,7 @@
 "word": "different",
 "arpa": "D IH1 F ER0 AH0 N T",
 "full": "ˈディᶦファᵊ˞アᵊンㇳ",
-"lite": "ˈディファ˞アンㇳ",
+"lite": "ˈディファ〜アンㇳ",
 "sylls": [
 [
 "ˈディᶦ",
@@ -5388,7 +5388,7 @@
 "word": "far",
 "arpa": "F AA1 R",
 "full": "ファᵅ˞ー",
-"lite": "ファ˞ー",
+"lite": "ファ〜",
 "sylls": [
 [
 "ファᵅ˞ー",
@@ -5440,7 +5440,7 @@
 "word": "true",
 "arpa": "T R UW1",
 "full": "ㇳʰルʳー",
-"lite": "ㇳルʳー",
+"lite": "ㇳルー",
 "sylls": [
 [
 "ㇳʰルʳー",
@@ -5452,7 +5452,7 @@
 "word": "small",
 "arpa": "S M AO1 L",
 "full": "ㇲモᵓーゥˡ",
-"lite": "ㇲモーゥˡ",
+"lite": "ㇲモーゥ̍",
 "sylls": [
 [
 "ㇲモᵓーゥˡ",
@@ -5480,7 +5480,7 @@
 "word": "thinks",
 "arpa": "TH IH1 NG K S",
 "full": "スᶿィᶦンᵑㇰㇲ",
-"lite": "スᶿィンᵑㇰㇲ",
+"lite": "ス̵ィン゚ㇰㇲ",
 "sylls": [
 [
 "スᶿィᶦンᵑㇰㇲ",
@@ -5507,11 +5507,11 @@
 {
 "word": "woman",
 "arpa": "W UH1 M AH0 N",
-"full": "ˈウᶷマᵊン",
-"lite": "ˈウマン",
+"full": "ˈ𛄢ᶷマᵊン",
+"lite": "ˈ𛄢マン",
 "sylls": [
 [
-"ˈウᶷ",
+"ˈ𛄢ᶷ",
 1
 ],
 [
@@ -5536,7 +5536,7 @@
 "word": "sorry",
 "arpa": "S AA1 R IY0",
 "full": "ˈサᵅーリʳ",
-"lite": "ˈサーリʳ",
+"lite": "ˈサーリ",
 "sylls": [
 [
 "ˈサᵅー",
@@ -5552,7 +5552,7 @@
 "word": "under",
 "arpa": "AH1 N D ER0",
 "full": "ˈアᶺンダᵊ˞",
-"lite": "ˈアンダ˞",
+"lite": "ˈアンダ〜",
 "sylls": [
 [
 "ˈアᶺン",
@@ -5632,7 +5632,7 @@
 "word": "difficult",
 "arpa": "D IH1 F AH0 K AH0 L T",
 "full": "ˈディᶦファᵊカᵊゥˡㇳ",
-"lite": "ˈディファカゥˡㇳ",
+"lite": "ˈディファカゥ̍ㇳ",
 "sylls": [
 [
 "ˈディᶦ",
@@ -5668,7 +5668,7 @@
 "word": "turned",
 "arpa": "T ER1 N D",
 "full": "タʰᵊ˞ーンㇳ゙",
-"lite": "タ˞ーンㇳ゙",
+"lite": "タ〜ンㇳ゙",
 "sylls": [
 [
 "タʰᵊ˞ーンㇳ゙",
@@ -5680,7 +5680,7 @@
 "word": "hours",
 "arpa": "AW1 ER0 Z",
 "full": "ˈアウアᵊ˞ㇲ゙",
-"lite": "ˈアウア˞ㇲ゙",
+"lite": "ˈアウア〜ㇲ゙",
 "sylls": [
 [
 "ˈアウ",
@@ -5724,7 +5724,7 @@
 "word": "longer",
 "arpa": "L AO1 NG G ER0",
 "full": "ˈロˡᵓーンᵑガᵊ˞",
-"lite": "ˈロˡーンᵑガ˞",
+"lite": "ˈロ̍ーン゚ガ〜",
 "sylls": [
 [
 "ˈロˡᵓーンᵑ",
@@ -5756,7 +5756,7 @@
 "word": "chance",
 "arpa": "CH AE1 N S",
 "full": "チʰャ𐞃ンㇲ",
-"lite": "チャンㇲ",
+"lite": "チェァンㇲ",
 "sylls": [
 [
 "チʰャ𐞃ンㇲ",
@@ -5792,7 +5792,7 @@
 "word": "brother",
 "arpa": "B R AH1 DH ER0",
 "full": "ˈㇷ゙ラʳᶺザᶞᵊ˞",
-"lite": "ˈㇷ゙ラʳザᶞ˞",
+"lite": "ˈㇷ゙ラザ̵〜",
 "sylls": [
 [
 "ˈㇷ゙ラʳᶺ",
@@ -5824,7 +5824,7 @@
 "word": "word",
 "arpa": "W ER1 D",
 "full": "ワᵊ˞ーㇳ゙",
-"lite": "ワ˞ーㇳ゙",
+"lite": "ワ〜ㇳ゙",
 "sylls": [
 [
 "ワᵊ˞ーㇳ゙",
@@ -5860,7 +5860,7 @@
 "word": "answer",
 "arpa": "AE1 N S ER0",
 "full": "ˈア𐞃ンサᵊ˞",
-"lite": "ˈアンサ˞",
+"lite": "ˈエァンサ〜",
 "sylls": [
 [
 "ˈア𐞃ン",
@@ -5876,7 +5876,7 @@
 "word": "start",
 "arpa": "S T AA1 R T",
 "full": "ㇲタᵅ˞ーㇳ",
-"lite": "ㇲタ˞ーㇳ",
+"lite": "ㇲタ〜ㇳ",
 "sylls": [
 [
 "ㇲタᵅ˞ーㇳ",
@@ -5888,7 +5888,7 @@
 "word": "ran",
 "arpa": "R AE1 N",
 "full": "ラʳ𐞃ン",
-"lite": "ラʳン",
+"lite": "レァン",
 "sylls": [
 [
 "ラʳ𐞃ン",
@@ -5928,7 +5928,7 @@
 "word": "meeting",
 "arpa": "M IY1 T IH0 NG",
 "full": "ˈミーリᶦンᵑ",
-"lite": "ˈミーリンᵑ",
+"lite": "ˈミーリン゚",
 "sylls": [
 [
 "ˈミー",
@@ -5944,7 +5944,7 @@
 "word": "hurt",
 "arpa": "HH ER1 T",
 "full": "ハᵊ˞ーㇳ",
-"lite": "ハ˞ーㇳ",
+"lite": "ハ〜ㇳ",
 "sylls": [
 [
 "ハᵊ˞ーㇳ",
@@ -5956,7 +5956,7 @@
 "word": "train",
 "arpa": "T R EY1 N",
 "full": "ㇳʰレʳイン",
-"lite": "ㇳレʳイン",
+"lite": "ㇳレイン",
 "sylls": [
 [
 "ㇳʰレʳイン",
@@ -5988,7 +5988,7 @@
 "word": "weren't",
 "arpa": "W ER1 AH0 N T",
 "full": "ˈワᵊ˞ーアᵊンㇳ",
-"lite": "ˈワ˞ーアンㇳ",
+"lite": "ˈワ〜アンㇳ",
 "sylls": [
 [
 "ˈワᵊ˞ー",
@@ -6032,7 +6032,7 @@
 "word": "usually",
 "arpa": "Y UW1 ZH AH0 W AH0 L IY0",
 "full": "ˈユージャᵊワᵊリˡ",
-"lite": "ˈユージャワリˡ",
+"lite": "ˈユージャワリ̍",
 "sylls": [
 [
 "ˈユー",
@@ -6088,7 +6088,7 @@
 "word": "making",
 "arpa": "M EY1 K IH0 NG",
 "full": "ˈメイキᶦンᵑ",
-"lite": "ˈメイキンᵑ",
+"lite": "ˈメイキン゚",
 "sylls": [
 [
 "ˈメイ",
@@ -6128,7 +6128,7 @@
 "word": "lived",
 "arpa": "L IH1 V D",
 "full": "リˡᶦゥ゙ㇳ゙",
-"lite": "リˡゥ゙ㇳ゙",
+"lite": "リ̍ゥ゙ㇳ゙",
 "sylls": [
 [
 "リˡᶦゥ゙ㇳ゙",
@@ -6140,7 +6140,7 @@
 "word": "themselves",
 "arpa": "DH EH0 M S EH1 L V Z",
 "full": "ゼᶞㇺˈセゥˡゥ゙ㇲ゙",
-"lite": "ゼᶞㇺˈセゥˡゥ゙ㇲ゙",
+"lite": "ゼ̵ㇺˈセゥ̍ゥ゙ㇲ゙",
 "sylls": [
 [
 "ゼᶞㇺ",
@@ -6156,7 +6156,7 @@
 "word": "dinner",
 "arpa": "D IH1 N ER0",
 "full": "ˈディᶦナᵊ˞",
-"lite": "ˈディナ˞",
+"lite": "ˈディナ〜",
 "sylls": [
 [
 "ˈディᶦ",
@@ -6172,7 +6172,7 @@
 "word": "cat",
 "arpa": "K AE1 T",
 "full": "カʰ𐞃ㇳ",
-"lite": "カㇳ",
+"lite": "ケァㇳ",
 "sylls": [
 [
 "カʰ𐞃ㇳ",
@@ -6184,7 +6184,7 @@
 "word": "surprised",
 "arpa": "S ER0 P R AY1 Z D",
 "full": "サᵊ˞ˈㇷ゚ʰラʳイㇲ゙ㇳ゙",
-"lite": "サ˞ˈㇷ゚ラʳイㇲ゙ㇳ゙",
+"lite": "サ〜ˈㇷ゚ライㇲ゙ㇳ゙",
 "sylls": [
 [
 "サᵊ˞",
@@ -6200,7 +6200,7 @@
 "word": "whole",
 "arpa": "HH OW1 L",
 "full": "ホウゥˡ",
-"lite": "ホウゥˡ",
+"lite": "ホウゥ̍",
 "sylls": [
 [
 "ホウゥˡ",
@@ -6240,7 +6240,7 @@
 "word": "everybody",
 "arpa": "EH1 V R IY0 B AA2 D IY0",
 "full": "ˈエゥ゙リʳバᵅーリ",
-"lite": "ˈエゥ゙リʳバーリ",
+"lite": "ˈエゥ゙リバーリ",
 "sylls": [
 [
 "ˈエゥ゙",
@@ -6264,7 +6264,7 @@
 "word": "class",
 "arpa": "K L AE1 S",
 "full": "ㇰʰラˡ𐞃ㇲ",
-"lite": "ㇰラˡㇲ",
+"lite": "ㇰレ̍ァㇲ",
 "sylls": [
 [
 "ㇰʰラˡ𐞃ㇲ",
@@ -6276,7 +6276,7 @@
 "word": "turn",
 "arpa": "T ER1 N",
 "full": "タʰᵊ˞ーン",
-"lite": "タ˞ーン",
+"lite": "タ〜ン",
 "sylls": [
 [
 "タʰᵊ˞ーン",
@@ -6320,7 +6320,7 @@
 "word": "wearing",
 "arpa": "W EH1 R IH0 NG",
 "full": "ˈウェリʳᶦンᵑ",
-"lite": "ˈウェリʳンᵑ",
+"lite": "ˈウェリン゚",
 "sylls": [
 [
 "ˈウェ",
@@ -6352,7 +6352,7 @@
 "word": "part",
 "arpa": "P AA1 R T",
 "full": "パʰᵅ˞ーㇳ",
-"lite": "パ˞ーㇳ",
+"lite": "パ〜ㇳ",
 "sylls": [
 [
 "パʰᵅ˞ーㇳ",
@@ -6364,7 +6364,7 @@
 "word": "hair",
 "arpa": "HH EH1 R",
 "full": "ヘ˞ー",
-"lite": "ヘ˞ー",
+"lite": "ヘ〜",
 "sylls": [
 [
 "ヘ˞ー",
@@ -6388,7 +6388,7 @@
 "word": "playing",
 "arpa": "P L EY1 IH0 NG",
 "full": "ˈㇷ゚ʰレˡイイᶦンᵑ",
-"lite": "ˈㇷ゚レˡイインᵑ",
+"lite": "ˈㇷ゚レ̍イイン゚",
 "sylls": [
 [
 "ˈㇷ゚ʰレˡイ",
@@ -6404,7 +6404,7 @@
 "word": "matter",
 "arpa": "M AE1 T ER0",
 "full": "ˈマ𐞃ラᵊ˞",
-"lite": "ˈマラ˞",
+"lite": "ˈメァラ〜",
 "sylls": [
 [
 "ˈマ𐞃",
@@ -6420,7 +6420,7 @@
 "word": "child",
 "arpa": "CH AY1 L D",
 "full": "チʰャイゥˡㇳ゙",
-"lite": "チャイゥˡㇳ゙",
+"lite": "チャイゥ̍ㇳ゙",
 "sylls": [
 [
 "チʰャイゥˡㇳ゙",
@@ -6432,7 +6432,7 @@
 "word": "write",
 "arpa": "R AY1 T",
 "full": "ラʳイㇳ",
-"lite": "ラʳイㇳ",
+"lite": "ライㇳ",
 "sylls": [
 [
 "ラʳイㇳ",
@@ -6444,7 +6444,7 @@
 "word": "words",
 "arpa": "W ER1 D Z",
 "full": "ワᵊ˞ーヅ̯",
-"lite": "ワ˞ーヅ̯",
+"lite": "ワ〜ヅ̯",
 "sylls": [
 [
 "ワᵊ˞ーヅ̯",
@@ -6492,7 +6492,7 @@
 "word": "light",
 "arpa": "L AY1 T",
 "full": "ラˡイㇳ",
-"lite": "ラˡイㇳ",
+"lite": "ラ̍イㇳ",
 "sylls": [
 [
 "ラˡイㇳ",
@@ -6504,7 +6504,7 @@
 "word": "table",
 "arpa": "T EY1 B AH0 L",
 "full": "ˈテʰイバᵊゥˡ",
-"lite": "ˈテイバゥˡ",
+"lite": "ˈテイバゥ̍",
 "sylls": [
 [
 "ˈテʰイ",
@@ -6520,7 +6520,7 @@
 "word": "eating",
 "arpa": "IY1 T IH0 NG",
 "full": "ˈイーリᶦンᵑ",
-"lite": "ˈイーリンᵑ",
+"lite": "ˈイーリン゚",
 "sylls": [
 [
 "ˈイー",
@@ -6548,7 +6548,7 @@
 "word": "fell",
 "arpa": "F EH1 L",
 "full": "フェゥˡ",
-"lite": "フェゥˡ",
+"lite": "フェゥ̍",
 "sylls": [
 [
 "フェゥˡ",
@@ -6560,7 +6560,7 @@
 "word": "free",
 "arpa": "F R IY1",
 "full": "ㇷリʳー",
-"lite": "ㇷリʳー",
+"lite": "ㇷリー",
 "sylls": [
 [
 "ㇷリʳー",
@@ -6572,7 +6572,7 @@
 "word": "four",
 "arpa": "F AO1 R",
 "full": "フォᵓ˞ー",
-"lite": "フォ˞ー",
+"lite": "フォ〜",
 "sylls": [
 [
 "フォᵓ˞ー",
@@ -6584,7 +6584,7 @@
 "word": "story",
 "arpa": "S T AO1 R IY0",
 "full": "ˈㇲトᵓーリʳ",
-"lite": "ˈㇲトーリʳ",
+"lite": "ˈㇲトーリ",
 "sylls": [
 [
 "ˈㇲトᵓー",
@@ -6632,7 +6632,7 @@
 "word": "interested",
 "arpa": "IH1 N T R AH0 S T IH0 D",
 "full": "ˈイᶦンㇳラʳᵊㇲティᶦㇳ゙",
-"lite": "ˈインㇳラʳㇲティㇳ゙",
+"lite": "ˈインㇳラㇲティㇳ゙",
 "sylls": [
 [
 "ˈイᶦン",
@@ -6652,7 +6652,7 @@
 "word": "drive",
 "arpa": "D R AY1 V",
 "full": "ㇳ゙ラʳイゥ゙",
-"lite": "ㇳ゙ラʳイゥ゙",
+"lite": "ㇳ゙ライゥ゙",
 "sylls": [
 [
 "ㇳ゙ラʳイゥ゙",
@@ -6664,7 +6664,7 @@
 "word": "number",
 "arpa": "N AH1 M B ER0",
 "full": "ˈナᶺㇺバᵊ˞",
-"lite": "ˈナㇺバ˞",
+"lite": "ˈナㇺバ〜",
 "sylls": [
 [
 "ˈナᶺㇺ",
@@ -6680,7 +6680,7 @@
 "word": "death",
 "arpa": "D EH1 TH",
 "full": "デㇲᶿ",
-"lite": "デㇲᶿ",
+"lite": "デㇲ̵",
 "sylls": [
 [
 "デㇲᶿ",
@@ -6704,7 +6704,7 @@
 "word": "doctor",
 "arpa": "D AA1 K T ER0",
 "full": "ˈダᵅーㇰタᵊ˞",
-"lite": "ˈダーㇰタ˞",
+"lite": "ˈダーㇰタ〜",
 "sylls": [
 [
 "ˈダᵅーㇰ",
@@ -6720,7 +6720,7 @@
 "word": "cannot",
 "arpa": "K AE1 N AA0 T",
 "full": "ˈカʰ𐞃ナᵅㇳ",
-"lite": "ˈカナㇳ",
+"lite": "ˈケァナㇳ",
 "sylls": [
 [
 "ˈカʰ𐞃",
@@ -6748,7 +6748,7 @@
 "word": "forget",
 "arpa": "F ER0 G EH1 T",
 "full": "ファᵊ˞ˈゲㇳ",
-"lite": "ファ˞ˈゲㇳ",
+"lite": "ファ〜ˈゲㇳ",
 "sylls": [
 [
 "ファᵊ˞",
@@ -6764,7 +6764,7 @@
 "word": "sami's",
 "arpa": "S AE1 M IY0 Z",
 "full": "ˈサ𐞃ミㇲ゙",
-"lite": "ˈサミㇲ゙",
+"lite": "ˈセァミㇲ゙",
 "sylls": [
 [
 "ˈサ𐞃",
@@ -6780,7 +6780,7 @@
 "word": "park",
 "arpa": "P AA1 R K",
 "full": "パʰᵅ˞ーㇰ",
-"lite": "パ˞ーㇰ",
+"lite": "パ〜ㇰ",
 "sylls": [
 [
 "パʰᵅ˞ーㇰ",
@@ -6804,7 +6804,7 @@
 "word": "front",
 "arpa": "F R AH1 N T",
 "full": "ㇷラʳᶺンㇳ",
-"lite": "ㇷラʳンㇳ",
+"lite": "ㇷランㇳ",
 "sylls": [
 [
 "ㇷラʳᶺンㇳ",
@@ -6816,7 +6816,7 @@
 "word": "reason",
 "arpa": "R IY1 Z AH0 N",
 "full": "ˈリʳーザᵊン",
-"lite": "ˈリʳーザン",
+"lite": "ˈリーザン",
 "sylls": [
 [
 "ˈリʳー",
@@ -6832,7 +6832,7 @@
 "word": "later",
 "arpa": "L EY1 T ER0",
 "full": "ˈレˡイラᵊ˞",
-"lite": "ˈレˡイラ˞",
+"lite": "ˈレ̍イラ〜",
 "sylls": [
 [
 "ˈレˡイ",
@@ -6848,7 +6848,7 @@
 "word": "glad",
 "arpa": "G L AE1 D",
 "full": "ㇰ゙ラˡ𐞃ㇳ゙",
-"lite": "ㇰ゙ラˡㇳ゙",
+"lite": "ㇰ゙レ̍ァㇳ゙",
 "sylls": [
 [
 "ㇰ゙ラˡ𐞃ㇳ゙",
@@ -6860,7 +6860,7 @@
 "word": "angry",
 "arpa": "AE1 NG G R IY0",
 "full": "ˈア𐞃ンᵑㇰ゙リʳ",
-"lite": "ˈアンᵑㇰ゙リʳ",
+"lite": "ˈエァン゚ㇰ゙リ",
 "sylls": [
 [
 "ˈア𐞃ンᵑ",
@@ -6876,7 +6876,7 @@
 "word": "during",
 "arpa": "D UH1 R IH0 NG",
 "full": "ˈドゥᶷリʳᶦンᵑ",
-"lite": "ˈドゥリʳンᵑ",
+"lite": "ˈドゥリン゚",
 "sylls": [
 [
 "ˈドゥᶷ",
@@ -6892,7 +6892,7 @@
 "word": "heart",
 "arpa": "HH AA1 R T",
 "full": "ハᵅ˞ーㇳ",
-"lite": "ハ˞ーㇳ",
+"lite": "ハ〜ㇳ",
 "sylls": [
 [
 "ハᵅ˞ーㇳ",
@@ -6916,7 +6916,7 @@
 "word": "summer",
 "arpa": "S AH1 M ER0",
 "full": "ˈサᶺマᵊ˞",
-"lite": "ˈサマ˞",
+"lite": "ˈサマ〜",
 "sylls": [
 [
 "ˈサᶺ",
@@ -6932,7 +6932,7 @@
 "word": "hands",
 "arpa": "HH AE1 N D Z",
 "full": "ハ𐞃ンヅ̯",
-"lite": "ハンヅ̯",
+"lite": "ヘァンヅ̯",
 "sylls": [
 [
 "ハ𐞃ンヅ̯",
@@ -6968,7 +6968,7 @@
 "word": "taking",
 "arpa": "T EY1 K IH0 NG",
 "full": "ˈテʰイキᶦンᵑ",
-"lite": "ˈテイキンᵑ",
+"lite": "ˈテイキン゚",
 "sylls": [
 [
 "ˈテʰイ",
@@ -6984,7 +6984,7 @@
 "word": "fire",
 "arpa": "F AY1 ER0",
 "full": "ˈファイアᵊ˞",
-"lite": "ˈファイア˞",
+"lite": "ˈファイア〜",
 "sylls": [
 [
 "ˈファイ",
@@ -7016,7 +7016,7 @@
 "word": "run",
 "arpa": "R AH1 N",
 "full": "ラʳᶺン",
-"lite": "ラʳン",
+"lite": "ラン",
 "sylls": [
 [
 "ラʳᶺン",
@@ -7028,7 +7028,7 @@
 "word": "full",
 "arpa": "F UH1 L",
 "full": "フᶷゥˡ",
-"lite": "フゥˡ",
+"lite": "フゥ̍",
 "sylls": [
 [
 "フᶷゥˡ",
@@ -7040,7 +7040,7 @@
 "word": "reading",
 "arpa": "R IY1 D IH0 NG",
 "full": "ˈリʳーリᶦンᵑ",
-"lite": "ˈリʳーリンᵑ",
+"lite": "ˈリーリン゚",
 "sylls": [
 [
 "ˈリʳー",
@@ -7056,7 +7056,7 @@
 "word": "lunch",
 "arpa": "L AH1 N CH",
 "full": "ラˡᶺンチ̯",
-"lite": "ラˡンチ̯",
+"lite": "ラ̍ンチ̯",
 "sylls": [
 [
 "ラˡᶺンチ̯",
@@ -7068,7 +7068,7 @@
 "word": "actually",
 "arpa": "AE1 K CH UW2 AH0 L IY0",
 "full": "ˈア𐞃ㇰチューアᵊリˡ",
-"lite": "ˈアㇰチューアリˡ",
+"lite": "ˈエァㇰチューアリ̍",
 "sylls": [
 [
 "ˈア𐞃ㇰ",
@@ -7092,7 +7092,7 @@
 "word": "sister",
 "arpa": "S IH1 S T ER0",
 "full": "ˈスィᶦㇲタᵊ˞",
-"lite": "ˈスィㇲタ˞",
+"lite": "ˈスィㇲタ〜",
 "sylls": [
 [
 "ˈスィᶦ",
@@ -7192,7 +7192,7 @@
 "word": "letter",
 "arpa": "L EH1 T ER0",
 "full": "ˈレˡラᵊ˞",
-"lite": "ˈレˡラ˞",
+"lite": "ˈレ̍ラ〜",
 "sylls": [
 [
 "ˈレˡ",
@@ -7224,7 +7224,7 @@
 "word": "month",
 "arpa": "M AH1 N TH",
 "full": "マᶺンㇲᶿ",
-"lite": "マンㇲᶿ",
+"lite": "マンㇲ̵",
 "sylls": [
 [
 "マᶺンㇲᶿ",
@@ -7236,7 +7236,7 @@
 "word": "rain",
 "arpa": "R EY1 N",
 "full": "レʳイン",
-"lite": "レʳイン",
+"lite": "レイン",
 "sylls": [
 [
 "レʳイン",
@@ -7248,7 +7248,7 @@
 "word": "street",
 "arpa": "S T R IY1 T",
 "full": "ㇲㇳリʳーㇳ",
-"lite": "ㇲㇳリʳーㇳ",
+"lite": "ㇲㇳリーㇳ",
 "sylls": [
 [
 "ㇲㇳリʳーㇳ",
@@ -7260,7 +7260,7 @@
 "word": "broke",
 "arpa": "B R OW1 K",
 "full": "ㇷ゙ロʳウㇰ",
-"lite": "ㇷ゙ロʳウㇰ",
+"lite": "ㇷ゙ロウㇰ",
 "sylls": [
 [
 "ㇷ゙ロʳウㇰ",
@@ -7272,7 +7272,7 @@
 "word": "others",
 "arpa": "AH1 DH ER0 Z",
 "full": "ˈアᶺザᶞᵊ˞ㇲ゙",
-"lite": "ˈアザᶞ˞ㇲ゙",
+"lite": "ˈアザ̵〜ㇲ゙",
 "sylls": [
 [
 "ˈアᶺ",
@@ -7288,7 +7288,7 @@
 "word": "afternoon",
 "arpa": "AE2 F T ER0 N UW1 N",
 "full": "ア𐞃ㇷタᵊ˞ˈヌーン",
-"lite": "アㇷタ˞ˈヌーン",
+"lite": "エァㇷタ〜ˈヌーン",
 "sylls": [
 [
 "ア𐞃ㇷ",
@@ -7308,7 +7308,7 @@
 "word": "began",
 "arpa": "B IH0 G AE1 N",
 "full": "ビᶦˈガ𐞃ン",
-"lite": "ビˈガン",
+"lite": "ビˈゲァン",
 "sylls": [
 [
 "ビᶦ",
@@ -7324,7 +7324,7 @@
 "word": "helped",
 "arpa": "HH EH1 L P T",
 "full": "ヘゥˡㇷ゚ㇳ",
-"lite": "ヘゥˡㇷ゚ㇳ",
+"lite": "ヘゥ̍ㇷ゚ㇳ",
 "sylls": [
 [
 "ヘゥˡㇷ゚ㇳ",
@@ -7336,7 +7336,7 @@
 "word": "born",
 "arpa": "B AO1 R N",
 "full": "ボᵓ˞ーン",
-"lite": "ボ˞ーン",
+"lite": "ボ〜ン",
 "sylls": [
 [
 "ボᵓ˞ーン",
@@ -7348,7 +7348,7 @@
 "word": "trouble",
 "arpa": "T R AH1 B AH0 L",
 "full": "ˈㇳʰラʳᶺバᵊゥˡ",
-"lite": "ˈㇳラʳバゥˡ",
+"lite": "ˈㇳラバゥ̍",
 "sylls": [
 [
 "ˈㇳʰラʳᶺ",
@@ -7364,7 +7364,7 @@
 "word": "tree",
 "arpa": "T R IY1",
 "full": "ㇳʰリʳー",
-"lite": "ㇳリʳー",
+"lite": "ㇳリー",
 "sylls": [
 [
 "ㇳʰリʳー",
@@ -7392,7 +7392,7 @@
 "word": "black",
 "arpa": "B L AE1 K",
 "full": "ㇷ゙ラˡ𐞃ㇰ",
-"lite": "ㇷ゙ラˡㇰ",
+"lite": "ㇷ゙レ̍ァㇰ",
 "sylls": [
 [
 "ㇷ゙ラˡ𐞃ㇰ",
@@ -7416,7 +7416,7 @@
 "word": "possible",
 "arpa": "P AA1 S AH0 B AH0 L",
 "full": "ˈパʰᵅーサᵊバᵊゥˡ",
-"lite": "ˈパーサバゥˡ",
+"lite": "ˈパーサバゥ̍",
 "sylls": [
 [
 "ˈパʰᵅー",
@@ -7452,7 +7452,7 @@
 "word": "red",
 "arpa": "R EH1 D",
 "full": "レʳㇳ゙",
-"lite": "レʳㇳ゙",
+"lite": "レㇳ゙",
 "sylls": [
 [
 "レʳㇳ゙",
@@ -7476,7 +7476,7 @@
 "word": "killed",
 "arpa": "K IH1 L D",
 "full": "キʰᶦゥˡㇳ゙",
-"lite": "キゥˡㇳ゙",
+"lite": "キゥ̍ㇳ゙",
 "sylls": [
 [
 "キʰᶦゥˡㇳ゙",
@@ -7488,7 +7488,7 @@
 "word": "quickly",
 "arpa": "K W IH1 K L IY0",
 "full": "ˈㇰʰウィᶦㇰリˡ",
-"lite": "ˈㇰウィㇰリˡ",
+"lite": "ˈㇰウィㇰリ̍",
 "sylls": [
 [
 "ˈㇰʰウィᶦ",
@@ -7516,7 +7516,7 @@
 "word": "real",
 "arpa": "R IY1 L",
 "full": "リʳーゥˡ",
-"lite": "リʳーゥˡ",
+"lite": "リーゥ̍",
 "sylls": [
 [
 "リʳーゥˡ",
@@ -7552,7 +7552,7 @@
 "word": "liked",
 "arpa": "L AY1 K T",
 "full": "ラˡイㇰㇳ",
-"lite": "ラˡイㇰㇳ",
+"lite": "ラ̍イㇰㇳ",
 "sylls": [
 [
 "ラˡイㇰㇳ",
@@ -7564,7 +7564,7 @@
 "word": "exactly",
 "arpa": "IH0 G Z AE1 K T L IY0",
 "full": "イᶦㇰ゙ˈザ𐞃ㇰㇳリˡ",
-"lite": "イㇰ゙ˈザㇰㇳリˡ",
+"lite": "イㇰ゙ˈゼァㇰㇳリ̍",
 "sylls": [
 [
 "イᶦㇰ゙",
@@ -7584,7 +7584,7 @@
 "word": "sat",
 "arpa": "S AE1 T",
 "full": "サ𐞃ㇳ",
-"lite": "サㇳ",
+"lite": "セァㇳ",
 "sylls": [
 [
 "サ𐞃ㇳ",
@@ -7608,7 +7608,7 @@
 "word": "war",
 "arpa": "W AO1 R",
 "full": "ウォᵓ˞ー",
-"lite": "ウォ˞ー",
+"lite": "ウォ〜",
 "sylls": [
 [
 "ウォᵓ˞ー",
@@ -7620,7 +7620,7 @@
 "word": "brought",
 "arpa": "B R AO1 T",
 "full": "ㇷ゙ロʳᵓーㇳ",
-"lite": "ㇷ゙ロʳーㇳ",
+"lite": "ㇷ゙ローㇳ",
 "sylls": [
 [
 "ㇷ゙ロʳᵓーㇳ",
@@ -7660,7 +7660,7 @@
 "word": "fast",
 "arpa": "F AE1 S T",
 "full": "ファ𐞃ㇲㇳ",
-"lite": "ファㇲㇳ",
+"lite": "フェァㇲㇳ",
 "sylls": [
 [
 "ファ𐞃ㇲㇳ",
@@ -7688,7 +7688,7 @@
 "word": "arrived",
 "arpa": "ER0 AY1 V D",
 "full": "アᵊ˞ˈアイゥ゙ㇳ゙",
-"lite": "ア˞ˈアイゥ゙ㇳ゙",
+"lite": "ア〜ˈアイゥ゙ㇳ゙",
 "sylls": [
 [
 "アᵊ˞",
@@ -7736,7 +7736,7 @@
 "word": "bring",
 "arpa": "B R IH1 NG",
 "full": "ㇷ゙リʳᶦンᵑ",
-"lite": "ㇷ゙リʳンᵑ",
+"lite": "ㇷ゙リン゚",
 "sylls": [
 [
 "ㇷ゙リʳᶦンᵑ",
@@ -7788,7 +7788,7 @@
 "word": "feeling",
 "arpa": "F IY1 L IH0 NG",
 "full": "ˈフィーリˡᶦンᵑ",
-"lite": "ˈフィーリˡンᵑ",
+"lite": "ˈフィーリ̍ン゚",
 "sylls": [
 [
 "ˈフィー",
@@ -7828,7 +7828,7 @@
 "word": "problems",
 "arpa": "P R AA1 B L AH0 M Z",
 "full": "ˈㇷ゚ʰラʳᵅーㇷ゙ラˡᵊㇺㇲ゙",
-"lite": "ˈㇷ゚ラʳーㇷ゙ラˡㇺㇲ゙",
+"lite": "ˈㇷ゚ラーㇷ゙ラ̍ㇺㇲ゙",
 "sylls": [
 [
 "ˈㇷ゚ʰラʳᵅー",
@@ -7844,7 +7844,7 @@
 "word": "they'd",
 "arpa": "DH EY1 D",
 "full": "ゼᶞイㇳ゙",
-"lite": "ゼᶞイㇳ゙",
+"lite": "ゼ̵イㇳ゙",
 "sylls": [
 [
 "ゼᶞイㇳ゙",
@@ -7856,7 +7856,7 @@
 "word": "algiers",
 "arpa": "AE0 L JH IH1 R Z",
 "full": "ア𐞃ゥˡˈジᶦ˞ーㇲ゙",
-"lite": "アゥˡˈジ˞ーㇲ゙",
+"lite": "エァゥ̍ˈジ〜ㇲ゙",
 "sylls": [
 [
 "ア𐞃ゥˡ",
@@ -7872,7 +7872,7 @@
 "word": "works",
 "arpa": "W ER1 K S",
 "full": "ワᵊ˞ーㇰㇲ",
-"lite": "ワ˞ーㇰㇲ",
+"lite": "ワ〜ㇰㇲ",
 "sylls": [
 [
 "ワᵊ˞ーㇰㇲ",
@@ -7884,7 +7884,7 @@
 "word": "trust",
 "arpa": "T R AH1 S T",
 "full": "ㇳʰラʳᶺㇲㇳ",
-"lite": "ㇳラʳㇲㇳ",
+"lite": "ㇳラㇲㇳ",
 "sylls": [
 [
 "ㇳʰラʳᶺㇲㇳ",
@@ -7896,7 +7896,7 @@
 "word": "half",
 "arpa": "HH AE1 F",
 "full": "ハ𐞃ㇷ",
-"lite": "ハㇷ",
+"lite": "ヘァㇷ",
 "sylls": [
 [
 "ハ𐞃ㇷ",
@@ -7920,7 +7920,7 @@
 "word": "earth",
 "arpa": "ER1 TH",
 "full": "アᵊ˞ーㇲᶿ",
-"lite": "ア˞ーㇲᶿ",
+"lite": "ア〜ㇲ̵",
 "sylls": [
 [
 "アᵊ˞ーㇲᶿ",
@@ -7932,7 +7932,7 @@
 "word": "thirty",
 "arpa": "TH ER1 D IY2",
 "full": "ˈサᶿᵊ˞ーディー",
-"lite": "ˈサᶿ˞ーディー",
+"lite": "ˈサ̵〜ディー",
 "sylls": [
 [
 "ˈサᶿᵊ˞ー",
@@ -7948,7 +7948,7 @@
 "word": "promised",
 "arpa": "P R AA1 M AH0 S T",
 "full": "ˈㇷ゚ʰラʳᵅーマᵊㇲㇳ",
-"lite": "ˈㇷ゚ラʳーマㇲㇳ",
+"lite": "ˈㇷ゚ラーマㇲㇳ",
 "sylls": [
 [
 "ˈㇷ゚ʰラʳᵅー",
@@ -7988,7 +7988,7 @@
 "word": "large",
 "arpa": "L AA1 R JH",
 "full": "ラˡᵅ˞ージ̯",
-"lite": "ラˡ˞ージ̯",
+"lite": "ラ̍〜ジ̯",
 "sylls": [
 [
 "ラˡᵅ˞ージ̯",
@@ -8024,7 +8024,7 @@
 "word": "computer",
 "arpa": "K AH0 M P Y UW1 T ER0",
 "full": "カʰᵊㇺˈピʰューラᵊ˞",
-"lite": "カㇺˈピューラ˞",
+"lite": "カㇺˈピューラ〜",
 "sylls": [
 [
 "カʰᵊㇺ",
@@ -8044,7 +8044,7 @@
 "word": "he'll",
 "arpa": "HH IY1 L",
 "full": "ヒーゥˡ",
-"lite": "ヒーゥˡ",
+"lite": "ヒーゥ̍",
 "sylls": [
 [
 "ヒーゥˡ",
@@ -8072,7 +8072,7 @@
 "word": "several",
 "arpa": "S EH1 V R AH0 L",
 "full": "ˈセゥ゙ラʳᵊゥˡ",
-"lite": "ˈセゥ゙ラʳゥˡ",
+"lite": "ˈセゥ゙ラゥ̍",
 "sylls": [
 [
 "ˈセゥ゙",
@@ -8116,7 +8116,7 @@
 "word": "picture",
 "arpa": "P IH1 K CH ER0",
 "full": "ˈピʰᶦㇰチャᵊ˞",
-"lite": "ˈピㇰチャ˞",
+"lite": "ˈピㇰチャ〜",
 "sylls": [
 [
 "ˈピʰᶦㇰ",
@@ -8144,7 +8144,7 @@
 "word": "sitting",
 "arpa": "S IH1 T IH0 NG",
 "full": "ˈスィᶦリᶦンᵑ",
-"lite": "ˈスィリンᵑ",
+"lite": "ˈスィリン゚",
 "sylls": [
 [
 "ˈスィᶦ",
@@ -8160,7 +8160,7 @@
 "word": "near",
 "arpa": "N IH1 R",
 "full": "ニᶦ˞ー",
-"lite": "ニ˞ー",
+"lite": "ニ〜",
 "sylls": [
 [
 "ニᶦ˞ー",
@@ -8172,7 +8172,7 @@
 "word": "worked",
 "arpa": "W ER1 K T",
 "full": "ワᵊ˞ーㇰㇳ",
-"lite": "ワ˞ーㇰㇳ",
+"lite": "ワ〜ㇰㇳ",
 "sylls": [
 [
 "ワᵊ˞ーㇰㇳ",
@@ -8184,7 +8184,7 @@
 "word": "hospital",
 "arpa": "HH AA1 S P IH2 T AH0 L",
 "full": "ˈハᵅーㇲピᶦラᵊゥˡ",
-"lite": "ˈハーㇲピラゥˡ",
+"lite": "ˈハーㇲピラゥ̍",
 "sylls": [
 [
 "ˈハᵅー",
@@ -8204,7 +8204,7 @@
 "word": "rich",
 "arpa": "R IH1 CH",
 "full": "リʳᶦチ̯",
-"lite": "リʳチ̯",
+"lite": "リチ̯",
 "sylls": [
 [
 "リʳᶦチ̯",
@@ -8228,7 +8228,7 @@
 "word": "along",
 "arpa": "AH0 L AO1 NG",
 "full": "アᵊˈロˡᵓーンᵑ",
-"lite": "アˈロˡーンᵑ",
+"lite": "アˈロ̍ーン゚",
 "sylls": [
 [
 "アᵊ",
@@ -9803,7 +9803,7 @@
 "prep": "",
 "syllables": [
 [
-"ウᶷ",
+"𛄢ᶷ",
 2
 ],
 [
@@ -11201,7 +11201,7 @@
 "prep": "",
 "syllables": [
 [
-"ウᶷ",
+"𛄢ᶷ",
 2
 ],
 [
@@ -12974,7 +12974,7 @@
 "prep": "",
 "syllables": [
 [
-"イェㇲ",
+"𛄡ㇲ",
 3
 ]
 ]

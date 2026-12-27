@@ -1,4 +1,5 @@
-// golden.json was produced by the Python prototype the rules were designed with.
+// golden.json was produced by the Python prototype the rules were designed with, then regenerated
+// for the 2026-12 lite notation and archaic yi/ye/wu (the detailed notation otherwise unchanged).
 // Sentences: Tatoeba (CC BY 2.0 FR) plus a few written for the design doc; none contains a homograph.
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";

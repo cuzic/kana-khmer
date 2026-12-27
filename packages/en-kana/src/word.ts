@@ -11,6 +11,12 @@ const VMOD: Record<string, string> = { ɪ: "\u1DA6", æ: "\u{10783}", ʌ: "\u1DB
 const CMOD: Record<string, string> = { θ: "\u1DBF", ð: "\u1D9E", l: "\u02E1", r: "\u02B3" };
 /** Marks the lite notation drops: vowel quality and aspiration. */
 export const LITE_DROP = new Set([...Object.values(VMOD), ASP]);
+// Lite notation: marks drawn on the kana itself instead of superscripts (kana-multi places them).
+const OVER = "\u0335"; // th: a bar across サ行/ザ行
+const VBAR = "\u030D"; // l: a vertical bar over ラ行
+const HANDAK = "\u309A"; // ng: ン゚
+const LITE_CMOD: Record<string, string> = { θ: OVER, ð: OVER, l: VBAR };
+const LITE_SMALL: Record<string, string> = { θ: "ㇲ" + OVER, ð: "ㇲ" + DAK + OVER, ŋ: "ン" + HANDAK, l: "ゥ" + VBAR };
 
 type Row = "a" | "i" | "u" | "e" | "o";
 const ROWS = "aiueo";
@@ -31,7 +37,7 @@ const ONSET: Record<string, string[]> = Object.fromEntries(
     f: "ファ フィ フ フェ フォ", v: "ヴァ ヴィ ヴ ヴェ ヴォ", θ: "サ スィ ス セ ソ", ð: "ザ ズィ ズ ゼ ゾ", s: "サ スィ ス セ ソ",
     z: "ザ ズィ ズ ゼ ゾ", ʃ: "シャ シ シュ シェ ショ", ʒ: "ジャ ジ ジュ ジェ ジョ", tʃ: "チャ チ チュ チェ チョ",
     dʒ: "ジャ ジ ジュ ジェ ジョ", h: "ハ ヒ フ ヘ ホ", m: "マ ミ ム メ モ", n: "ナ ニ ヌ ネ ノ", l: "ラ リ ル レ ロ",
-    r: "ラ リ ル レ ロ", w: "ワ ウィ ウ ウェ ウォ", j: "ヤ イ ユ イェ ヨ",
+    r: "ラ リ ル レ ロ", w: "ワ ウィ \u{1B122} ウェ ウォ", j: "ヤ \u{1B120} ユ \u{1B121} ヨ", // 𛄢 wu, 𛄠 yi, 𛄡 ye
     ɾ: "ラ リ ル レ ロ", // unmarked ラ row = flap; l and r are always marked, so it is free
     "": "ア イ ウ エ オ",
   }).map(([k, v]) => [k, v.split(" ")]),
@@ -91,10 +97,11 @@ function fail(p: string): never {
 export interface WordKana {
   full: string;
   lite: string;
-  /** Detailed kana per syllable (ˈ included) with the dictionary stress 0/1/2. */
-  syllables: { kana: string; stress: number }[];
+  /** Kana per syllable, detailed (ˈ included) and lite, with the dictionary stress 0/1/2. */
+  syllables: { kana: string; lite: string; stress: number }[];
 }
 
+/** The old lite: the detailed kana without vowel quality and aspiration. Kept for callers with only a detailed string. */
 export const toLite = (s: string) => [...s].filter((c) => !LITE_DROP.has(c)).join("");
 
 export function wordKana(arpa: string[]): WordKana {
@@ -112,8 +119,13 @@ export function wordKana(arpa: string[]): WordKana {
     // flap: a lone t/d after a vowel, before an unstressed vowel; not before syllabic n (button)
     const flap = onset.length === 1 && (onset[0] === "t" || onset[0] === "d") && prevOpen && st === 0 && !(vowel === "AH" && coda[0] === "n");
     if (flap) onset = ["ɾ"];
-    let asp = onset.length > 0 && ["p", "t", "k", "tʃ"].includes(onset[0] ?? "") && (idx === 0 || st === 1);
+    const asp0 = onset.length > 0 && ["p", "t", "k", "tʃ"].includes(onset[0] ?? "") && (idx === 0 || st === 1);
     prevOpen = coda.length === 0;
+    // lite: th / l marked on the kana, r and vowel quality unmarked except æ (ケァ) and r-colour (〜), no aspiration
+    const make = (lite: boolean) => {
+    let asp = asp0 && !lite;
+    const small = (c: string) => (lite ? LITE_SMALL[c] : undefined) ?? SMALL[c] ?? fail(c);
+    const r = lite && q === "æ" ? "e" : row;
     let s = multi && st === 1 ? STRESS : "";
     let main = onset.at(-1) ?? "";
     let pre = onset.slice(0, -1);
@@ -123,25 +135,28 @@ export function wordKana(arpa: string[]): WordKana {
       pre = pre.slice(0, -1);
       yoon = true;
     }
-    s += pre.map((c, i) => SMALL[c] + (asp && i === 0 ? ASP : "")).join("");
+    s += pre.map((c, i) => small(c) + (asp && i === 0 ? ASP : "")).join("");
     if (pre.length) asp = false;
     const kana = ONSET[main] ?? fail(main);
-    let cv = yoon ? (kana[1] ?? "") + YOON[row] : kana[ROWS.indexOf(row)] ?? "";
-    const cmod = (CMOD[main] ?? "") + (asp ? ASP : "");
+    let cv = yoon ? (kana[1] ?? "") + YOON[r] : kana[ROWS.indexOf(r)] ?? "";
+    const cmod = ((lite ? LITE_CMOD[main] : CMOD[main]) ?? "") + (asp ? ASP : "");
     const chars = [...cv];
     cv = cmod && chars.length === 2 && "ァィゥェォャュョ".includes(chars[1] ?? "") ? chars[0] + cmod + chars[1] : cv + cmod; // チʰャ
-    s += cv + (VMOD[q] ?? "") + (rhotic ? RHOTIC : "");
-    if ((tense || rhotic) && (st === 1 || st === 2) && !second) s += "ー";
+    if (lite) s += cv + (q === "æ" ? "ァ" : "") + (rhotic ? "〜" : "");
+    else s += cv + (VMOD[q] ?? "") + (rhotic ? RHOTIC : "");
+    if ((tense || rhotic) && (st === 1 || st === 2) && !second && !(lite && rhotic)) s += "ー";
     s += second;
     s += coda
-      .map((c) => SMALL[c] ?? fail(c))
+      .map(small)
       .join("")
       .replaceAll("ㇳ" + DAK + "ㇲ" + DAK, "ヅ" + NONSYL)
       .replaceAll("ㇳㇲ", "ツ" + NONSYL);
-    syllables.push({ kana: s, stress: st });
+    return s;
+    };
+    syllables.push({ kana: make(false), lite: make(true), stress: st });
   });
   const full = syllables.map((x) => x.kana).join("");
-  return { full, lite: toLite(full), syllables };
+  return { full, lite: syllables.map((x) => x.lite).join(""), syllables };
 }
 
 /** Row (a i u e o) of the first vowel: used for the silent ナ-row cue before l. */

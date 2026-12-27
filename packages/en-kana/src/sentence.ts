@@ -2,7 +2,7 @@
 // 1 = weak (unstressed syllable, weak-form function word), 2 = stressed, 3 = focus of the phrase.
 import { chooseSense } from "./disambiguate.ts";
 import { HOMOGRAPHS, OVERRIDES } from "./homographs.ts";
-import { STRESS, firstVowelRow, toLite, wordKana } from "./word.ts";
+import { STRESS, firstVowelRow, wordKana } from "./word.ts";
 
 export type Dict = Map<string, string[]>;
 
@@ -92,8 +92,9 @@ export function annotate(line: string, dict: Dict): Word[] {
         arpa = (senses.find((s) => s.id === id) ?? senses[0])?.arpa.split(" ");
       } else arpa = dict.get(lw);
       if (!arpa) return { text, sy: null, strong, prep: "" };
-      let sy = wordKana(arpa).syllables.map(({ kana, stress }) => ({
+      let sy = wordKana(arpa).syllables.map(({ kana, lite, stress }) => ({
         kana: strong ? kana.replace(STRESS, "") : kana.replace(STRESS, "").replace("\u02B0", ""),
+        lite: lite.replace(STRESS, ""),
         stress,
       }));
       if (strong && !sy.some((s) => s.stress === 1)) sy = sy.map((s) => ({ ...s, stress: sy.length === 1 ? 1 : s.stress })); // dictionary may give 0
@@ -110,7 +111,7 @@ export function annotate(line: string, dict: Dict): Word[] {
         text: it.text,
         prep: it.prep,
         syllables:
-          it.sy?.map(({ kana, stress }) => ({ kana, lite: toLite(kana), level: it.strong && stress === 1 ? (i === focus ? 3 : 2) : 1 })) ?? null,
+          it.sy?.map(({ kana, lite, stress }) => ({ kana, lite, level: it.strong && stress === 1 ? (i === focus ? 3 : 2) : 1 })) ?? null,
       }),
     );
   }
