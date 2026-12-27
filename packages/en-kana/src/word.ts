@@ -105,7 +105,13 @@ export interface WordKana {
 /** The old lite: the detailed kana without vowel quality and aspiration. Kept for callers with only a detailed string. */
 export const toLite = (s: string) => [...s].filter((c) => !LITE_DROP.has(c)).join("");
 
-export function wordKana(arpa: string[]): WordKana {
+/** linked: the word's first consonant came from the previous word (liaison); open: that word now ends in a vowel. */
+export interface LinkOpts {
+  linked?: boolean;
+  open?: boolean;
+}
+
+export function wordKana(arpa: string[], opts: LinkOpts = {}): WordKana {
   const sylls = syllabify(arpa);
   // ng then a vowel (sing-er) is heard as the nasal ga row: move it to the next syllable
   sylls.forEach((sy, i) => {
@@ -117,7 +123,7 @@ export function wordKana(arpa: string[]): WordKana {
   });
   const multi = sylls.length > 1;
   const syllables: WordKana["syllables"] = [];
-  let prevOpen = false; // previous syllable ends in a vowel (r-colouring counts)
+  let prevOpen = !!opts.open; // previous syllable ends in a vowel (r-colouring counts)
   sylls.forEach(({ onset: on, vowel, stress: st, coda: cd }, idx) => {
     let onset = on;
     let coda = cd;
@@ -126,9 +132,10 @@ export function wordKana(arpa: string[]): WordKana {
     const rhotic = vowel === "ER" || coda[0] === "r"; // post-vocalic r colours the vowel
     if (coda[0] === "r") coda = coda.slice(1);
     // flap: a lone t/d after a vowel, before an unstressed vowel; not before syllabic n (button)
-    const flap = onset.length === 1 && (onset[0] === "t" || onset[0] === "d") && prevOpen && st === 0 && !(vowel === "AH" && coda[0] === "n");
+    const linked = idx === 0 && !!opts.linked; // across words a t / d flaps before any vowel: get up, a lot of
+    const flap = onset.length === 1 && (onset[0] === "t" || onset[0] === "d") && prevOpen && (st === 0 || linked) && !(vowel === "AH" && coda[0] === "n");
     if (flap) onset = ["ɾ"];
-    const asp0 = onset.length > 0 && ["p", "t", "k", "tʃ"].includes(onset[0] ?? "") && (idx === 0 || st === 1);
+    const asp0 = !linked && onset.length > 0 && ["p", "t", "k", "tʃ"].includes(onset[0] ?? "") && (idx === 0 || st === 1);
     prevOpen = coda.length === 0;
     // lite: th / l marked on the kana, r and vowel quality unmarked except æ (ケァ) and r-colour (〜), no aspiration
     const make = (lite: boolean) => {

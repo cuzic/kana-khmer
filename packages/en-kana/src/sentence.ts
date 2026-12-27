@@ -2,7 +2,7 @@
 // 1 = weak (unstressed syllable, weak-form function word), 2 = stressed, 3 = focus of the phrase.
 import { chooseSense } from "./disambiguate.ts";
 import { HOMOGRAPHS, OVERRIDES } from "./homographs.ts";
-import { STRESS, firstVowelRow, wordKana } from "./word.ts";
+import { STRESS, type LinkOpts, firstVowelRow, wordKana } from "./word.ts";
 
 export type Dict = Map<string, string[]>;
 
@@ -18,6 +18,37 @@ export interface Word {
   syllables: Syllable[] | null;
   /** silent mouth set-up before a word-initial l (ナ row by vowel) or r (ウ); "" if none */
   prep: string;
+  /** with { link: true }: this word runs into the next one (liaison), whose kana starts with the linked sound */
+  link?: boolean;
+}
+
+export interface AnnotateOpts {
+  /** connected speech across words in a phrase: consonant + vowel, t flap, linking r, y / w glides, t d s z + y */
+  link?: boolean;
+}
+
+const isVowel = (p: string | undefined) => !!p && /\d$/.test(p);
+const YIELD: Record<string, string> = { T: "CH", D: "JH", S: "SH", Z: "ZH" }; // got you -> gotcha
+
+/** Liaison between two words' phones: the new phones of both and the next word's LinkOpts, or null if none. */
+export function linkPair(a: string[], b: string[], aText: string): { a: string[]; b: string[]; opts: LinkOpts } | null {
+  const last = a.at(-1);
+  const first = b[0];
+  if (!last || !first) return null;
+  if (first === "Y" && last in YIELD) return { a: a.slice(0, -1), b: [YIELD[last] ?? "", ...b.slice(1)], opts: { linked: true } };
+  if (!isVowel(first)) return null;
+  if (aText.toLowerCase() === "the" && a.join(" ") === "DH AH0") a = ["DH", "IY0"]; // "the" before a vowel
+  const end = a.at(-1) ?? "";
+  if (end === "R" || /^ER\d$/.test(end)) return { a, b: ["R", ...b], opts: { linked: true } }; // linking r: the vowel stays r-coloured
+  if (!isVowel(end)) {
+    const rest = a.slice(0, -1);
+    const tail = rest.at(-1);
+    return { a: rest, b: [end, ...b], opts: { linked: true, open: isVowel(tail) || tail === "R" } };
+  }
+  const v = end.replace(/\d$/, "");
+  if (["IY", "EY", "AY", "OY"].includes(v)) return { a, b: ["Y", ...b], opts: { linked: true } };
+  if (["UW", "OW", "AW"].includes(v)) return { a, b: ["W", ...b], opts: { linked: true } };
+  return null;
 }
 
 type Cls = "art" | "prep" | "conj" | "aux" | "pron";
@@ -70,13 +101,13 @@ function phrases(line: string): string[][] {
   return out;
 }
 
-export function annotate(line: string, dict: Dict): Word[] {
+export function annotate(line: string, dict: Dict, opts: AnnotateOpts = {}): Word[] {
   const ps = phrases(line);
   const all = ps.flat();
   const out: Word[] = [];
   let g = 0; // index into all, for homograph context across phrases
   for (const phrase of ps) {
-    const items = phrase.map((text, i) => {
+    const pre = phrase.map((text, i) => {
       const lw = text.toLowerCase();
       const last = i === phrase.length - 1;
       const next = last ? "" : (phrase[i + 1] ?? "").toLowerCase();
@@ -91,17 +122,33 @@ export function annotate(line: string, dict: Dict): Word[] {
         const id = chooseSense(all, g + i);
         arpa = (senses.find((s) => s.id === id) ?? senses[0])?.arpa.split(" ");
       } else arpa = dict.get(lw);
-      if (!arpa) return { text, sy: null, strong, prep: "" };
-      let sy = wordKana(arpa).syllables.map(({ kana, lite, stress }) => ({
+      if (!arpa) return { text, arpa: null, strong, prep: "" };
+      let prep = "";
+      if (arpa[0] === "R") prep = "ウ";
+      else if (arpa[0] === "L") prep = "ナニヌネノ"["aiueo".indexOf(firstVowelRow(arpa) ?? "a")] ?? "";
+      return { text, arpa, strong, prep, kopts: {} as LinkOpts, link: false };
+    });
+    if (opts.link)
+      for (let i = 0; i + 1 < pre.length; i++) {
+        const x = pre[i], y = pre[i + 1];
+        if (!x?.arpa || !y?.arpa) continue;
+        const l = linkPair(x.arpa, y.arpa, x.text);
+        if (!l) continue;
+        x.arpa = l.a;
+        y.arpa = l.b;
+        y.kopts = l.opts;
+        x.link = true;
+      }
+    const items = pre.map((it) => {
+      const { text, arpa, strong, prep } = it;
+      if (!arpa) return { text, sy: null, strong, prep, link: false };
+      let sy = wordKana(arpa, it.kopts).syllables.map(({ kana, lite, stress }) => ({
         kana: strong ? kana.replace(STRESS, "") : kana.replace(STRESS, "").replace("\u02B0", ""),
         lite: lite.replace(STRESS, ""),
         stress,
       }));
       if (strong && !sy.some((s) => s.stress === 1)) sy = sy.map((s) => ({ ...s, stress: sy.length === 1 ? 1 : s.stress })); // dictionary may give 0
-      let prep = "";
-      if (arpa[0] === "R") prep = "ウ";
-      else if (arpa[0] === "L") prep = "ナニヌネノ"["aiueo".indexOf(firstVowelRow(arpa) ?? "a")] ?? "";
-      return { text, sy, strong, prep };
+      return { text, sy, strong, prep: it.kopts?.linked ? "" : prep, link: !!it.link };
     });
     g += phrase.length;
     let focus = -1; // the last strong word of the phrase
@@ -110,6 +157,7 @@ export function annotate(line: string, dict: Dict): Word[] {
       out.push({
         text: it.text,
         prep: it.prep,
+        ...(opts.link ? { link: it.link } : {}),
         syllables:
           it.sy?.map(({ kana, lite, stress }) => ({ kana, lite, level: it.strong && stress === 1 ? (i === focus ? 3 : 2) : 1 })) ?? null,
       }),
