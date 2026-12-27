@@ -21,3 +21,10 @@ it("archaic yi / ye / wu in both notations", () => {
   expect(wordKana("W UH1 D".split(" ")).lite).toBe("\u{1B122}ㇳ\u3099");
   expect(wordKana("Y IH1 R".split(" ")).lite).toBe("\u{1B120}〜");
 });
+
+it("ng before a vowel is the カ゚ row in both notations; ng + g keeps ン", () => {
+  const k = (a: string) => wordKana(a.split(" "));
+  expect([k("S IH1 NG ER0").full, k("S IH1 NG ER0").lite]).toEqual(["ˈスィᶦカ\u309Aᵊ˞", "ˈスィカ\u309A〜"]); // singer
+  expect(k("S IH1 NG IH0 NG").lite).toBe("ˈスィキ\u309Aン\u309A"); // singing
+  expect(k("F IH1 NG G ER0").lite).toBe("ˈフィン\u309Aガ〜"); // finger
+});

@@ -39,6 +39,7 @@ const ONSET: Record<string, string[]> = Object.fromEntries(
     dʒ: "ジャ ジ ジュ ジェ ジョ", h: "ハ ヒ フ ヘ ホ", m: "マ ミ ム メ モ", n: "ナ ニ ヌ ネ ノ", l: "ラ リ ル レ ロ",
     r: "ラ リ ル レ ロ", w: "ワ ウィ \u{1B122} ウェ ウォ", j: "ヤ \u{1B120} ユ \u{1B121} ヨ", // 𛄢 wu, 𛄠 yi, 𛄡 ye
     ɾ: "ラ リ ル レ ロ", // unmarked ラ row = flap; l and r are always marked, so it is free
+    ŋ: "カ\u309A キ\u309A ク\u309A ケ\u309A コ\u309A", // ng before a vowel: singer スィカ゚〜, like Japanese 鼻濁音
     "": "ア イ ウ エ オ",
   }).map(([k, v]) => [k, v.split(" ")]),
 );
@@ -106,6 +107,14 @@ export const toLite = (s: string) => [...s].filter((c) => !LITE_DROP.has(c)).joi
 
 export function wordKana(arpa: string[]): WordKana {
   const sylls = syllabify(arpa);
+  // ng then a vowel (sing-er) is heard as the nasal ga row: move it to the next syllable
+  sylls.forEach((sy, i) => {
+    const next = sylls[i + 1];
+    if (next && next.onset.length === 0 && sy.coda.at(-1) === "ŋ") {
+      sy.coda = sy.coda.slice(0, -1);
+      next.onset = ["ŋ"];
+    }
+  });
   const multi = sylls.length > 1;
   const syllables: WordKana["syllables"] = [];
   let prevOpen = false; // previous syllable ends in a vowel (r-colouring counts)
