@@ -20,6 +20,13 @@ Contents
     English carries no tone; ˞ (U+02DE, r-colouring) as a superscript hook; U+032F (inverted breve below, a
     consonant with no vowel: チ̯ ジ̯ ツ̯ ヅ̯) as an arch under the kana; U+3099 (voiced mark) for a voiced coda on
     the small kana (ㇳ゙ ㇰ゙ ㇲ゙ ...), ligated onto each redrawn ㇰ..ㇿ like ㇷ゚.
+    The en-kana short forms, each ligated in ccmp onto the kana it marks (see en_kana_marks()):
+      l:  U+030D (vertical line above) on ラ リ ル レ ロ ゥ, a bar centred above the kana.
+      th: U+0335 (short stroke overlay) across サ ス セ ソ ザ ズ ゼ ゾ ㇲ ㇲ゙, at the height where it crosses the
+          fewest of the kana's own strokes. ʰ + U+0335 still ligates to ħ.
+      ng: ン + U+309A, and the nasal g カ゚ キ゚ ク゚ ケ゚ コ゚ ㇰ゚: the ring set on the top right like パ / ㇷ゚.
+    Plus 〜 (U+301C, from Noto Sans JP) and the archaic katakana 𛄠 𛄡 𛄢 (U+1B120-1B122), drawn here from strokes
+    after the Unicode chart's reference shapes (not copied from any font), at the kana's stroke width.
     The marks en-kana writes (BIG: ᶦ 𐞃 ᶺ ᵅ ᵓ ᶷ ᵊ ᶿ ᶞ ˡ ʳ ʰ ᵑ and ˞) are drawn bigger and bolder than the other
     superscripts: at 0.62 they were too thin to read as ruby. 1.4x tall, emboldened by BOLD_R, set lower so the
     top stays under the tone lines. Those also in SUPERSCRIPTS keep their advance (the tone width classes and
@@ -42,6 +49,7 @@ usage: uv run scripts/build-kana-multi-font.py NotoSansJP-VF.ttf NotoSans-Regula
 Both source fonts are OFL-licensed; keep the license notice when shipping.
 """
 import itertools, json, math, os, sys, tempfile
+import pathops
 from fontTools import subset
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from fontTools.pens.boundsPen import BoundsPen
@@ -79,6 +87,22 @@ BOLD_R, BIG_MARGIN = 10, 25                    # emboldening radius (strokes ~75
 BIG = {*EN_SUPERSCRIPTS, 0x1D45, 0x1D53, 0x1D4A, 0x1DBF, 0x1D9E, 0x02E1, 0x02B3, 0x02B0, 0x1D51}
 HBAR_CP = 0x0127     # ħ, drawn as the superscript for the ʰ + U+0335 ligature
 STROKE_CP, DOT_CP, CREAKY_CP = 0x0335, 0x0323, 0x0330
+# en-kana short forms (docstring). Kana strokes in Noto Sans JP 400 are ~84 units; the marks are drawn heavier
+L_CP, L_BASES = 0x030D, [0x30E9, 0x30EA, 0x30EB, 0x30EC, 0x30ED, 0x30A5]          # ラ リ ル レ ロ ゥ
+TH_BASES = [0x30B5, 0x30B9, 0x30BB, 0x30BD, 0x30B6, 0x30BA, 0x30BC, 0x30BE]       # サ ス セ ソ ザ ズ ゼ ゾ
+SMALL_SU, WAVE_DASH = 0x31F2, 0x301C
+RING_BASES = [0x30F3, 0x30AB, 0x30AD, 0x30AF, 0x30B1, 0x30B3]                    # ン カ キ ク ケ コ
+L_W, L_H, L_GAP = 100, 200, 80          # the l bar: width, height, gap above the kana's ink
+TH_W, TH_OVER = 100, 45                 # the th bar: thickness, overhang past the kana's ink on each side
+KANA_STROKE = 84
+ARCHAIC = {   # code point -> strokes ("M", x, y) / ("L", x, y) / ("Q", cx, cy, x, y); shapes after the Unicode chart
+    0x1B120: [[("M", 450, 790), ("L", 450, 150)],                                           # 𛄠 YI
+              [("M", 150, 45), ("L", 225, -20), ("Q", 560, 175, 890, 470)]],
+    0x1B121: [[("M", 115, 300), ("Q", 420, 545, 770, 745)],                                # 𛄡 YE
+              [("M", 440, None), ("L", 440, 85)], [("M", 84, 85), ("L", 916, 85)]],
+    0x1B122: [[("M", 165, 700), ("L", 835, 700)], [("M", 84, 410), ("L", 916, 410)],      # 𛄢 WU
+              [("M", 480, 700), ("L", 480, 20), ("L", 375, 115)]],
+}
 TONE_X0, TONE_X1 = -800, -200                          # relative to the cell centre (the mark sits at x=-500)
 TONE_Y = {1: 1010, 2: 1130, 3: 1250, 4: 1370, 5: 1490}  # level -> height above the kana
 TONE_BAR_CP = {5: 0x02E5, 4: 0x02E6, 3: 0x02E7, 2: 0x02E8, 1: 0x02E9}   # Chao tone bars ˥˦˧˨˩, canonical encoding
@@ -190,6 +214,36 @@ def rect_glyph(x0, y0, x1, y1):
     return pen.glyph()
 
 
+def stroke_glyph(strokes, w=KANA_STROKE):
+    """Strokes (see ARCHAIC) stroked w wide with flat ends, merged into one clockwise outline. A ("M", x, None)
+    start lands on the first stroke's centreline at that x, so a stroke can start exactly where it joins another."""
+    out = pathops.Path()
+    first = None
+    for st in strokes:
+        p = pathops.Path()
+        for cmd, *a in st:
+            if cmd == "M" and a[1] is None:
+                ys = [y for x, y in first if abs(x - a[0]) < 8]
+                a = [a[0], sum(ys) / len(ys)]
+            getattr(p, {"M": "moveTo", "L": "lineTo", "Q": "quadTo"}[cmd])(*a)
+        if first is None:   # centreline samples of the first stroke, for a later ("M", x, None)
+            q = st[1] if st[1][0] == "Q" else None
+            (x0, y0), (cx, cy, x1, y1) = st[0][1:], (q[1:] if q else (*st[1][1:], *st[1][1:]))
+            first = [((1-t)**2*x0 + 2*(1-t)*t*cx + t*t*x1, (1-t)**2*y0 + 2*(1-t)*t*cy + t*t*y1)
+                     for t in (i / 400 for i in range(401))]
+        p.stroke(w, pathops.LineCap.BUTT_CAP, pathops.LineJoin.ROUND_JOIN, 4)
+        p.convertConicsToQuads()
+        out = pathops.op(out, p, pathops.PathOp.UNION, clockwise=True)
+    pen = TTGlyphPen(None); out.draw(pen)
+    return pen.glyph()
+
+
+def sk_path(gs, name):
+    r = DecomposingRecordingPen(gs); gs[name].draw(r)
+    p = pathops.Path(); r.replay(p.getPen())
+    return p
+
+
 def scaled(gs, name, sx, cx=ANCHOR_X):
     rec = DecomposingRecordingPen(gs); gs[name].draw(rec)
     pen = TTGlyphPen(None)
@@ -244,6 +298,76 @@ def sequences():
     return out
 
 
+def en_kana_marks(t, put, cmap0, bold_names):
+    """The en-kana short forms (module docstring): ligature glyphs for l / th / ng, the fallback U+030D mark, and the
+    archaic kana. Returns the ccmp ligature rules and the full-width glyphs made (for @F). Call after the small kana and ㇲ゙ are in place."""
+    gs = t.getGlyphSet()   # fresh: sees the redrawn small kana and the ㇲ゙ ligature
+
+    def ink(name):
+        bp = BoundsPen(gs); gs[name].draw(bp); return bp.bounds
+
+    def with_rect(name, out_name, x0, y0, x1, y1):
+        pen = TTGlyphPen(None)
+        r = DecomposingRecordingPen(gs); gs[name].draw(r); r.replay(pen)
+        poly(pen, cw([(x0, y0), (x0, y1), (x1, y1), (x1, y0)]))
+        put(out_name, pen.glyph(), 1000); bold_names.append(out_name)   # bar over strokes: merged by removeOverlaps
+        return out_name
+
+    ligs = []
+    # l: a bar centred above the kana's ink
+    for cp in L_BASES:
+        x0, _, x1, y1 = ink(cmap0[cp]); cx = (x0 + x1) / 2
+        lig = with_rect(cmap0[cp], f"uni{cp:04X}_030D", round(cx - L_W / 2), y1 + L_GAP, round(cx + L_W / 2), y1 + L_GAP + L_H)
+        ligs.append(f"  sub {cmap0[cp]} uni030D by {lig};")
+    put("uni030D", rect_glyph(-500 - L_W // 2, 800, -500 + L_W // 2, 800 + L_H), 0, L_CP)   # on any other kana
+
+    # th: a bar across the kana. Measured on the unvoiced kana (ザ -> サ), so the overhang ignores the dakuten
+    def th_bar(base, ink_name, out_name, w, over):
+        x0, y0, x1, y1 = ink(ink_name)
+        shape = sk_path(gs, ink_name)
+
+        def overlap(y):   # ink the bar would cover: lowest where it crosses no horizontal stroke of the kana
+            r = pathops.Path(); poly(r.getPen(), cw([(x0, y), (x0, y + w), (x1, y + w), (x1, y)]))
+            return pathops.op(shape, r, pathops.PathOp.INTERSECTION).area
+        h = y1 - y0
+        y = min(range(round(y0 + 0.3 * h), round(y0 + 0.62 * h - w) + 1, 5), key=lambda y: (overlap(y), abs(y + w / 2 - (y0 + y1) / 2)))
+        return with_rect(base, out_name, max(10, round(x0 - over)), y, min(990, round(x1 + over)), y + w)
+    for cp in TH_BASES:
+        unvoiced = cmap0[cp - 1] if cp in (0x30B6, 0x30BA, 0x30BC, 0x30BE) else cmap0[cp]
+        ligs.append(f"  sub {cmap0[cp]} uni0335 by {th_bar(cmap0[cp], unvoiced, f'uni{cp:04X}_0335', TH_W, TH_OVER)};")
+    su, d = cmap0[SMALL_SU], cmap0[MARK_D]
+    lig = th_bar(su, su, "uni31F2_0335", round(TH_W * 0.8), TH_OVER * 0.6)
+    ligs.append(f"  sub {su} uni0335 by {lig};")
+    lig = th_bar("uni31F2_3099", su, "uni31F2_3099_0335", round(TH_W * 0.8), TH_OVER * 0.6)
+    # both orders: HarfBuzz/CoreText sort the marks by combining class (U+0335 is 1, U+3099 is 8) before GSUB
+    ligs[:0] = [f"  sub {su} {d} uni0335 by {lig};", f"  sub {su} uni0335 {d} by {lig};"]
+
+    # ng / nasal g: ン カ キ ク ケ コ + ゚, the ring where パ has it, raised until it clears the kana's strokes
+    h = cmap0[MARK_H]
+    pa = sk_path(gs, cmap0[0x30D1])
+    ring = pathops.Path(); pen_r = ring.getPen()   # パ's own ring: the contours (outer + hole) in its top right
+    for c in pa.contours:
+        if c.bounds[0] > 650 and c.bounds[1] > 450: c.draw(pen_r)
+    for cp in RING_BASES:
+        n = cmap0[cp]; n_shape = sk_path(gs, n)
+        dy = 0
+        while True:
+            moved = pathops.Path(); ring.draw(TransformPen(moved.getPen(), (1, 0, 0, 1, 0, dy)))
+            grown = pathops.Path(); moved.draw(grown.getPen())
+            grown.stroke(2 * HANDAKUTEN_GAP, pathops.LineCap.ROUND_CAP, pathops.LineJoin.ROUND_JOIN, 4); grown.convertConicsToQuads()
+            if pathops.op(n_shape, pathops.op(moved, grown, pathops.PathOp.UNION), pathops.PathOp.INTERSECTION).area < 1: break
+            dy += 10
+        pen = TTGlyphPen(None)
+        r = DecomposingRecordingPen(gs); gs[n].draw(r); r.replay(pen)
+        moved.draw(pen)
+        put(f"uni{cp:04X}_309A", pen.glyph(), 1000)
+        ligs.append(f"  sub {n} {h} by uni{cp:04X}_309A;")
+
+    for cp, strokes in ARCHAIC.items():
+        put(f"u{cp:X}", stroke_glyph(strokes), 1000, cp)
+    return ligs, [r.split(" by ")[1].rstrip(";") for r in ligs] + [f"u{cp:X}" for cp in ARCHAIC]
+
+
 def main(jp_path, latin_path, out, keep_names=False):
     tmp = tempfile.mkdtemp()
     jp = TTFont(jp_path)
@@ -253,7 +377,7 @@ def main(jp_path, latin_path, out, keep_names=False):
 
     o = subset.Options(); o.layout_features = []; o.notdef_outline = True; o.name_IDs = ["*"]
     f = subset.load_font(f"{tmp}/jp400.ttf", o); s = subset.Subsetter(o)
-    s.populate(unicodes=[*range(0x30A0, 0x3100), *SMALL, MARK_H, MARK_D]); s.subset(f)
+    s.populate(unicodes=[*range(0x30A0, 0x3100), *SMALL, MARK_H, MARK_D, WAVE_DASH]); s.subset(f)
     f.save(f"{tmp}/base.ttf")
     t = TTFont(f"{tmp}/base.ttf")
     for tag in ("GSUB", "GPOS", "GDEF", "BASE", "vmtx", "vhea", "STAT"):   # OTS rejects vmtx lacking new glyphs
@@ -287,6 +411,11 @@ def main(jp_path, latin_path, out, keep_names=False):
     r2 = DecomposingRecordingPen(gs); gs[cmap0[MARK_H]].draw(r2)
     r2.replay(TransformPen(pen, (hs, 0, 0, hs, 1000 + mx1 - mx1 * hs, small_top[0x31F7] + HANDAKUTEN_GAP - my0 * hs)))
     put("uni31F7_309A", pen.glyph(), 1000)
+    pen = TTGlyphPen(None)   # ㇰ゚ (nasal g coda), the same way
+    r1 = DecomposingRecordingPen(fgs); fgs[cmap0[0x31F0]].draw(r1); r1.replay(pen)
+    r2 = DecomposingRecordingPen(gs); gs[cmap0[MARK_H]].draw(r2)
+    r2.replay(TransformPen(pen, (hs, 0, 0, hs, 1000 + mx1 - mx1 * hs, small_top[0x31F0] + HANDAKUTEN_GAP - my0 * hs)))
+    put("uni31F0_309A", pen.glyph(), 1000)
     # voiced coda: ゙ shrunk onto the top right of each small kana, the same way
     bp = BoundsPen(gs); gs[cmap0[MARK_D]].draw(bp); dx0, dy0, dx1, dy1 = bp.bounds
     dak_ligs = []
@@ -326,6 +455,8 @@ def main(jp_path, latin_path, out, keep_names=False):
             adv = max(round(lgs[name].width * BIG_SCALE), round((x1 - x0) * sx) + pad)
         bold_names.append(f"sup_{cp:X}")
         return bold(rec, (sx, 0, 0, BIG_SCALE, (adv - (x1 - x0) * sx) / 2 - x0 * sx, BIG_RAISE)), adv
+
+    en_ligs, en_full = en_kana_marks(t, put, cmap0, bold_names)
 
     sclass = {}    # superscript glyph name -> width class (1..3), used for @S1/@S2/@S3 below
     sadv = {}      # superscript glyph name -> its real advance, used only to average SCLASS_WIDTH per class
@@ -402,6 +533,7 @@ def main(jp_path, latin_path, out, keep_names=False):
     #           class order keeps the hint rule count small: a multiset, not every ordering)
     F = [cmap0[cp] for cp in [*range(0x30A1, 0x30FB), 0x30FC, *SMALL] if cp in cmap0 and hmtx.metrics[cmap0[cp]][0] == 1000]
     F.append("uni31F7_309A")                          # ㇷ゚ ligature result: full-width once ligated
+    F += ["uni31F0_309A", *dict.fromkeys(en_full)]     # ㇰ゚ and the en-kana ligatures / archaic kana, likewise
     S = {k: [name for name, c in sclass.items() if c == k] for k in (1, 2, 3)}
     put("sylB", TTGlyphPen(None).glyph(), 0, SYLLABLE_MARKER_CP)
     put("hintA", TTGlyphPen(None).glyph(), 0, HINT_A_CP)
@@ -466,7 +598,7 @@ def main(jp_path, latin_path, out, keep_names=False):
         elif rec.nameID in (4, 6): rec.string = "Kana Multi" if rec.nameID == 4 else "KanaMulti-Regular"
 
     hint_glyphs = ["sylB", "hintA", "hintS1", "hintS2", "hintS3"]
-    marks = " ".join([h_name, d_name, "uni0335", "uni0323", "uni0330", "uni032F", *hint_glyphs, *shape_glyph.values(), *stretch_names])
+    marks = " ".join([h_name, d_name, "uni0335", "uni030D", "uni0323", "uni0330", "uni032F", *hint_glyphs, *shape_glyph.values(), *stretch_names])
     # UseMarkFilteringSet, not IgnoreMarks: sylB/hintA/hintS*/the tone glyphs (both the unwidened @T members and
     # their widened tone_*_w<W> variants) are themselves GDEF Mark (zero advance), and the marker-path rules need
     # to see them, not skip them -- in particular, a PRECEDING syllable's already-substituted tone_*_w<W> glyph
@@ -492,7 +624,9 @@ table GDEF {{ GlyphClassDef , , [{marks}], ; }} GDEF;
 feature ccmp {{
   sub sup_2B0 uni0335 by sup_hbar;
   sub {fu_name} {h_name} by uni31F7_309A;
+  sub {cmap0[0x31F0]} {h_name} by uni31F0_309A;
 {chr(10).join(dak_ligs)}
+{chr(10).join(en_ligs)}
 {chr(10).join(tone_ligs)}
 }} ccmp;
 {chr(10).join(stretch_lookups)}

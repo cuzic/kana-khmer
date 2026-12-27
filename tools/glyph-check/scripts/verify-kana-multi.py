@@ -231,6 +231,20 @@ def main(jp_path, latin_path):
     if not any(n == "tone_21" for n, _, _ in seq):
         fails.append(f"tone ligature broke with liga/calt/clig off: {[n for n,_,_ in seq]}")
 
+    # 10. en-kana short forms: each mark ligates onto its kana (both mark orders for ㇲ̵゙, which shapers sort by
+    #     combining class), ʰ + U+0335 still ligates to ħ, and 〜 and the archaic kana have glyphs.
+    L, TH, DK, HK = "\u030D", "\u0335", "\u3099", "\u309A"
+    for text, want in [(f"ラ{L}", "uni30E9_030D"), (f"ゥ{L}", "uni30A5_030D"), (f"リ{L}ャ", "uni30EA_030D"),
+                       (f"ス{TH}ィ", "uni30B9_0335"), (f"ザ{TH}", "uni30B6_0335"), (f"ㇲ{TH}", "uni31F2_0335"),
+                       (f"ㇲ{DK}{TH}", "uni31F2_3099_0335"), (f"ㇲ{TH}{DK}", "uni31F2_3099_0335"),
+                       (f"ン{HK}", "uni30F3_309A"), (f"カ{HK}", "uni30AB_309A"), (f"コ{HK}", "uni30B3_309A"), (f"ㇰ{HK}", "uni31F0_309A"), (f"ʰ{TH}", "sup_hbar")]:
+        names = [n for n, _, _ in shape(text)]
+        if names[0] != want or (len(names) > 1 and names[1] in ("uni030D", "uni0335", "uni3099", "uni309A")):
+            fails.append(f"en-kana {text!r}: expected {want} with the mark consumed, got {names}")
+    for cp in (0x301C, 0x1B120, 0x1B121, 0x1B122):
+        if t.getBestCmap().get(cp) is None:
+            fails.append(f"U+{cp:04X} has no glyph")
+
     print(f"{len(fails)} failure(s)" if fails else "ALL CHECKS PASSED")
     for f in fails: print(" -", f)
     return 1 if fails else 0
