@@ -1,0 +1,13648 @@
+{
+"words": [
+{
+"word": "the",
+"arpa": "DH AH0",
+"full": "ザᶞᵊ",
+"lite": "ザᶞ",
+"sylls": [
+[
+"ザᶞᵊ",
+0
+]
+]
+},
+{
+"word": "to",
+"arpa": "T UW1",
+"full": "トʰゥー",
+"lite": "トゥー",
+"sylls": [
+[
+"トʰゥー",
+1
+]
+]
+},
+{
+"word": "tom",
+"arpa": "T AA1 M",
+"full": "タʰᵅーㇺ",
+"lite": "ターㇺ",
+"sylls": [
+[
+"タʰᵅーㇺ",
+1
+]
+]
+},
+{
+"word": "i",
+"arpa": "AY1",
+"full": "アイ",
+"lite": "アイ",
+"sylls": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "a",
+"arpa": "AH0",
+"full": "アᵊ",
+"lite": "ア",
+"sylls": [
+[
+"アᵊ",
+0
+]
+]
+},
+{
+"word": "that",
+"arpa": "DH AE1 T",
+"full": "ザᶞ𐞃ㇳ",
+"lite": "ザᶞㇳ",
+"sylls": [
+[
+"ザᶞ𐞃ㇳ",
+1
+]
+]
+},
+{
+"word": "you",
+"arpa": "Y UW1",
+"full": "ユー",
+"lite": "ユー",
+"sylls": [
+[
+"ユー",
+1
+]
+]
+},
+{
+"word": "is",
+"arpa": "IH1 Z",
+"full": "イᶦㇲ゙",
+"lite": "イㇲ゙",
+"sylls": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "in",
+"arpa": "IH0 N",
+"full": "イᶦン",
+"lite": "イン",
+"sylls": [
+[
+"イᶦン",
+0
+]
+]
+},
+{
+"word": "of",
+"arpa": "AH1 V",
+"full": "アᶺゥ゙",
+"lite": "アゥ゙",
+"sylls": [
+[
+"アᶺゥ゙",
+1
+]
+]
+},
+{
+"word": "and",
+"arpa": "AH0 N D",
+"full": "アᵊンㇳ゙",
+"lite": "アンㇳ゙",
+"sylls": [
+[
+"アᵊンㇳ゙",
+0
+]
+]
+},
+{
+"word": "he",
+"arpa": "HH IY1",
+"full": "ヒー",
+"lite": "ヒー",
+"sylls": [
+[
+"ヒー",
+1
+]
+]
+},
+{
+"word": "was",
+"arpa": "W AA1 Z",
+"full": "ワᵅーㇲ゙",
+"lite": "ワーㇲ゙",
+"sylls": [
+[
+"ワᵅーㇲ゙",
+1
+]
+]
+},
+{
+"word": "do",
+"arpa": "D UW1",
+"full": "ドゥー",
+"lite": "ドゥー",
+"sylls": [
+[
+"ドゥー",
+1
+]
+]
+},
+{
+"word": "mary",
+"arpa": "M EH1 R IY0",
+"full": "ˈメリʳ",
+"lite": "ˈメリʳ",
+"sylls": [
+[
+"ˈメ",
+1
+],
+[
+"リʳ",
+0
+]
+]
+},
+{
+"word": "it",
+"arpa": "IH1 T",
+"full": "イᶦㇳ",
+"lite": "イㇳ",
+"sylls": [
+[
+"イᶦㇳ",
+1
+]
+]
+},
+{
+"word": "for",
+"arpa": "F AO1 R",
+"full": "フォᵓ˞ー",
+"lite": "フォ˞ー",
+"sylls": [
+[
+"フォᵓ˞ー",
+1
+]
+]
+},
+{
+"word": "have",
+"arpa": "HH AE1 V",
+"full": "ハ𐞃ゥ゙",
+"lite": "ハゥ゙",
+"sylls": [
+[
+"ハ𐞃ゥ゙",
+1
+]
+]
+},
+{
+"word": "be",
+"arpa": "B IY1",
+"full": "ビー",
+"lite": "ビー",
+"sylls": [
+[
+"ビー",
+1
+]
+]
+},
+{
+"word": "me",
+"arpa": "M IY1",
+"full": "ミー",
+"lite": "ミー",
+"sylls": [
+[
+"ミー",
+1
+]
+]
+},
+{
+"word": "this",
+"arpa": "DH IH1 S",
+"full": "ズᶞィᶦㇲ",
+"lite": "ズᶞィㇲ",
+"sylls": [
+[
+"ズᶞィᶦㇲ",
+1
+]
+]
+},
+{
+"word": "she",
+"arpa": "SH IY1",
+"full": "シー",
+"lite": "シー",
+"sylls": [
+[
+"シー",
+1
+]
+]
+},
+{
+"word": "his",
+"arpa": "HH IH1 Z",
+"full": "ヒᶦㇲ゙",
+"lite": "ヒㇲ゙",
+"sylls": [
+[
+"ヒᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "are",
+"arpa": "AA1 R",
+"full": "アᵅ˞ー",
+"lite": "ア˞ー",
+"sylls": [
+[
+"アᵅ˞ー",
+1
+]
+]
+},
+{
+"word": "with",
+"arpa": "W IH1 DH",
+"full": "ウィᶦㇲ゙ᶞ",
+"lite": "ウィㇲ゙ᶞ",
+"sylls": [
+[
+"ウィᶦㇲ゙ᶞ",
+1
+]
+]
+},
+{
+"word": "on",
+"arpa": "AA1 N",
+"full": "アᵅーン",
+"lite": "アーン",
+"sylls": [
+[
+"アᵅーン",
+1
+]
+]
+},
+{
+"word": "my",
+"arpa": "M AY1",
+"full": "マイ",
+"lite": "マイ",
+"sylls": [
+[
+"マイ",
+1
+]
+]
+},
+{
+"word": "we",
+"arpa": "W IY1",
+"full": "ウィー",
+"lite": "ウィー",
+"sylls": [
+[
+"ウィー",
+1
+]
+]
+},
+{
+"word": "don't",
+"arpa": "D OW1 N T",
+"full": "ドウンㇳ",
+"lite": "ドウンㇳ",
+"sylls": [
+[
+"ドウンㇳ",
+1
+]
+]
+},
+{
+"word": "they",
+"arpa": "DH EY1",
+"full": "ゼᶞイ",
+"lite": "ゼᶞイ",
+"sylls": [
+[
+"ゼᶞイ",
+1
+]
+]
+},
+{
+"word": "what",
+"arpa": "W AH1 T",
+"full": "ワᶺㇳ",
+"lite": "ワㇳ",
+"sylls": [
+[
+"ワᶺㇳ",
+1
+]
+]
+},
+{
+"word": "not",
+"arpa": "N AA1 T",
+"full": "ナᵅーㇳ",
+"lite": "ナーㇳ",
+"sylls": [
+[
+"ナᵅーㇳ",
+1
+]
+]
+},
+{
+"word": "know",
+"arpa": "N OW1",
+"full": "ノウ",
+"lite": "ノウ",
+"sylls": [
+[
+"ノウ",
+1
+]
+]
+},
+{
+"word": "her",
+"arpa": "HH ER1",
+"full": "ハᵊ˞ー",
+"lite": "ハ˞ー",
+"sylls": [
+[
+"ハᵊ˞ー",
+1
+]
+]
+},
+{
+"word": "at",
+"arpa": "AE1 T",
+"full": "ア𐞃ㇳ",
+"lite": "アㇳ",
+"sylls": [
+[
+"ア𐞃ㇳ",
+1
+]
+]
+},
+{
+"word": "didn't",
+"arpa": "D IH1 D AH0 N T",
+"full": "ˈディᶦダᵊンㇳ",
+"lite": "ˈディダンㇳ",
+"sylls": [
+[
+"ˈディᶦ",
+1
+],
+[
+"ダᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "said",
+"arpa": "S EH1 D",
+"full": "セㇳ゙",
+"lite": "セㇳ゙",
+"sylls": [
+[
+"セㇳ゙",
+1
+]
+]
+},
+{
+"word": "has",
+"arpa": "HH AE1 Z",
+"full": "ハ𐞃ㇲ゙",
+"lite": "ハㇲ゙",
+"sylls": [
+[
+"ハ𐞃ㇲ゙",
+1
+]
+]
+},
+{
+"word": "i'm",
+"arpa": "AY1 M",
+"full": "アイㇺ",
+"lite": "アイㇺ",
+"sylls": [
+[
+"アイㇺ",
+1
+]
+]
+},
+{
+"word": "think",
+"arpa": "TH IH1 NG K",
+"full": "スᶿィᶦンᵑㇰ",
+"lite": "スᶿィンᵑㇰ",
+"sylls": [
+[
+"スᶿィᶦンᵑㇰ",
+1
+]
+]
+},
+{
+"word": "like",
+"arpa": "L AY1 K",
+"full": "ラˡイㇰ",
+"lite": "ラˡイㇰ",
+"sylls": [
+[
+"ラˡイㇰ",
+1
+]
+]
+},
+{
+"word": "your",
+"arpa": "Y AO1 R",
+"full": "ヨᵓ˞ー",
+"lite": "ヨ˞ー",
+"sylls": [
+[
+"ヨᵓ˞ー",
+1
+]
+]
+},
+{
+"word": "as",
+"arpa": "AE1 Z",
+"full": "ア𐞃ㇲ゙",
+"lite": "アㇲ゙",
+"sylls": [
+[
+"ア𐞃ㇲ゙",
+1
+]
+]
+},
+{
+"word": "can",
+"arpa": "K AE1 N",
+"full": "カʰ𐞃ン",
+"lite": "カン",
+"sylls": [
+[
+"カʰ𐞃ン",
+1
+]
+]
+},
+{
+"word": "sami",
+"arpa": "S AE1 M IY0",
+"full": "ˈサ𐞃ミ",
+"lite": "ˈサミ",
+"sylls": [
+[
+"ˈサ𐞃",
+1
+],
+[
+"ミ",
+0
+]
+]
+},
+{
+"word": "did",
+"arpa": "D IH1 D",
+"full": "ディᶦㇳ゙",
+"lite": "ディㇳ゙",
+"sylls": [
+[
+"ディᶦㇳ゙",
+1
+]
+]
+},
+{
+"word": "him",
+"arpa": "HH IH1 M",
+"full": "ヒᶦㇺ",
+"lite": "ヒㇺ",
+"sylls": [
+[
+"ヒᶦㇺ",
+1
+]
+]
+},
+{
+"word": "want",
+"arpa": "W AA1 N T",
+"full": "ワᵅーンㇳ",
+"lite": "ワーンㇳ",
+"sylls": [
+[
+"ワᵅーンㇳ",
+1
+]
+]
+},
+{
+"word": "will",
+"arpa": "W IH1 L",
+"full": "ウィᶦゥˡ",
+"lite": "ウィゥˡ",
+"sylls": [
+[
+"ウィᶦゥˡ",
+1
+]
+]
+},
+{
+"word": "had",
+"arpa": "HH AE1 D",
+"full": "ハ𐞃ㇳ゙",
+"lite": "ハㇳ゙",
+"sylls": [
+[
+"ハ𐞃ㇳ゙",
+1
+]
+]
+},
+{
+"word": "about",
+"arpa": "AH0 B AW1 T",
+"full": "アᵊˈバウㇳ",
+"lite": "アˈバウㇳ",
+"sylls": [
+[
+"アᵊ",
+0
+],
+[
+"ˈバウㇳ",
+1
+]
+]
+},
+{
+"word": "all",
+"arpa": "AO1 L",
+"full": "オᵓーゥˡ",
+"lite": "オーゥˡ",
+"sylls": [
+[
+"オᵓーゥˡ",
+1
+]
+]
+},
+{
+"word": "how",
+"arpa": "HH AW1",
+"full": "ハウ",
+"lite": "ハウ",
+"sylls": [
+[
+"ハウ",
+1
+]
+]
+},
+{
+"word": "from",
+"arpa": "F R AH1 M",
+"full": "ㇷラʳᶺㇺ",
+"lite": "ㇷラʳㇺ",
+"sylls": [
+[
+"ㇷラʳᶺㇺ",
+1
+]
+]
+},
+{
+"word": "there",
+"arpa": "DH EH1 R",
+"full": "ゼᶞ˞ー",
+"lite": "ゼᶞ˞ー",
+"sylls": [
+[
+"ゼᶞ˞ー",
+1
+]
+]
+},
+{
+"word": "go",
+"arpa": "G OW1",
+"full": "ゴウ",
+"lite": "ゴウ",
+"sylls": [
+[
+"ゴウ",
+1
+]
+]
+},
+{
+"word": "going",
+"arpa": "G OW1 IH0 NG",
+"full": "ˈゴウイᶦンᵑ",
+"lite": "ˈゴウインᵑ",
+"sylls": [
+[
+"ˈゴウ",
+1
+],
+[
+"イᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "by",
+"arpa": "B AY1",
+"full": "バイ",
+"lite": "バイ",
+"sylls": [
+[
+"バイ",
+1
+]
+]
+},
+{
+"word": "were",
+"arpa": "W ER1",
+"full": "ワᵊ˞ー",
+"lite": "ワ˞ー",
+"sylls": [
+[
+"ワᵊ˞ー",
+1
+]
+]
+},
+{
+"word": "if",
+"arpa": "IH1 F",
+"full": "イᶦㇷ",
+"lite": "イㇷ",
+"sylls": [
+[
+"イᶦㇷ",
+1
+]
+]
+},
+{
+"word": "one",
+"arpa": "W AH1 N",
+"full": "ワᶺン",
+"lite": "ワン",
+"sylls": [
+[
+"ワᶺン",
+1
+]
+]
+},
+{
+"word": "time",
+"arpa": "T AY1 M",
+"full": "タʰイㇺ",
+"lite": "タイㇺ",
+"sylls": [
+[
+"タʰイㇺ",
+1
+]
+]
+},
+{
+"word": "out",
+"arpa": "AW1 T",
+"full": "アウㇳ",
+"lite": "アウㇳ",
+"sylls": [
+[
+"アウㇳ",
+1
+]
+]
+},
+{
+"word": "an",
+"arpa": "AE1 N",
+"full": "ア𐞃ン",
+"lite": "アン",
+"sylls": [
+[
+"ア𐞃ン",
+1
+]
+]
+},
+{
+"word": "up",
+"arpa": "AH1 P",
+"full": "アᶺㇷ゚",
+"lite": "アㇷ゚",
+"sylls": [
+[
+"アᶺㇷ゚",
+1
+]
+]
+},
+{
+"word": "very",
+"arpa": "V EH1 R IY0",
+"full": "ˈヴェリʳ",
+"lite": "ˈヴェリʳ",
+"sylls": [
+[
+"ˈヴェ",
+1
+],
+[
+"リʳ",
+0
+]
+]
+},
+{
+"word": "told",
+"arpa": "T OW1 L D",
+"full": "トʰウゥˡㇳ゙",
+"lite": "トウゥˡㇳ゙",
+"sylls": [
+[
+"トʰウゥˡㇳ゙",
+1
+]
+]
+},
+{
+"word": "it's",
+"arpa": "IH1 T S",
+"full": "イᶦツ̯",
+"lite": "イツ̯",
+"sylls": [
+[
+"イᶦツ̯",
+1
+]
+]
+},
+{
+"word": "get",
+"arpa": "G EH1 T",
+"full": "ゲㇳ",
+"lite": "ゲㇳ",
+"sylls": [
+[
+"ゲㇳ",
+1
+]
+]
+},
+{
+"word": "would",
+"arpa": "W UH1 D",
+"full": "ウᶷㇳ゙",
+"lite": "ウㇳ゙",
+"sylls": [
+[
+"ウᶷㇳ゙",
+1
+]
+]
+},
+{
+"word": "here",
+"arpa": "HH IY1 R",
+"full": "ヒ˞ー",
+"lite": "ヒ˞ー",
+"sylls": [
+[
+"ヒ˞ー",
+1
+]
+]
+},
+{
+"word": "when",
+"arpa": "W EH1 N",
+"full": "ウェン",
+"lite": "ウェン",
+"sylls": [
+[
+"ウェン",
+1
+]
+]
+},
+{
+"word": "been",
+"arpa": "B IH1 N",
+"full": "ビᶦン",
+"lite": "ビン",
+"sylls": [
+[
+"ビᶦン",
+1
+]
+]
+},
+{
+"word": "but",
+"arpa": "B AH1 T",
+"full": "バᶺㇳ",
+"lite": "バㇳ",
+"sylls": [
+[
+"バᶺㇳ",
+1
+]
+]
+},
+{
+"word": "isn't",
+"arpa": "IH1 Z AH0 N T",
+"full": "ˈイᶦザᵊンㇳ",
+"lite": "ˈイザンㇳ",
+"sylls": [
+[
+"ˈイᶦ",
+1
+],
+[
+"ザᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "who",
+"arpa": "HH UW1",
+"full": "フー",
+"lite": "フー",
+"sylls": [
+[
+"フー",
+1
+]
+]
+},
+{
+"word": "why",
+"arpa": "W AY1",
+"full": "ワイ",
+"lite": "ワイ",
+"sylls": [
+[
+"ワイ",
+1
+]
+]
+},
+{
+"word": "no",
+"arpa": "N OW1",
+"full": "ノウ",
+"lite": "ノウ",
+"sylls": [
+[
+"ノウ",
+1
+]
+]
+},
+{
+"word": "so",
+"arpa": "S OW1",
+"full": "ソウ",
+"lite": "ソウ",
+"sylls": [
+[
+"ソウ",
+1
+]
+]
+},
+{
+"word": "doesn't",
+"arpa": "D AH1 Z AH0 N T",
+"full": "ˈダᶺザᵊンㇳ",
+"lite": "ˈダザンㇳ",
+"sylls": [
+[
+"ˈダᶺ",
+1
+],
+[
+"ザᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "just",
+"arpa": "JH AH1 S T",
+"full": "ジャᶺㇲㇳ",
+"lite": "ジャㇲㇳ",
+"sylls": [
+[
+"ジャᶺㇲㇳ",
+1
+]
+]
+},
+{
+"word": "us",
+"arpa": "AH1 S",
+"full": "アᶺㇲ",
+"lite": "アㇲ",
+"sylls": [
+[
+"アᶺㇲ",
+1
+]
+]
+},
+{
+"word": "really",
+"arpa": "R IH1 L IY0",
+"full": "ˈリʳᶦリˡ",
+"lite": "ˈリʳリˡ",
+"sylls": [
+[
+"ˈリʳᶦ",
+1
+],
+[
+"リˡ",
+0
+]
+]
+},
+{
+"word": "never",
+"arpa": "N EH1 V ER0",
+"full": "ˈネヴァᵊ˞",
+"lite": "ˈネヴァ˞",
+"sylls": [
+[
+"ˈネ",
+1
+],
+[
+"ヴァᵊ˞",
+0
+]
+]
+},
+{
+"word": "good",
+"arpa": "G UH1 D",
+"full": "グᶷㇳ゙",
+"lite": "グㇳ゙",
+"sylls": [
+[
+"グᶷㇳ゙",
+1
+]
+]
+},
+{
+"word": "need",
+"arpa": "N IY1 D",
+"full": "ニーㇳ゙",
+"lite": "ニーㇳ゙",
+"sylls": [
+[
+"ニーㇳ゙",
+1
+]
+]
+},
+{
+"word": "should",
+"arpa": "SH UH1 D",
+"full": "シュᶷㇳ゙",
+"lite": "シュㇳ゙",
+"sylls": [
+[
+"シュᶷㇳ゙",
+1
+]
+]
+},
+{
+"word": "thought",
+"arpa": "TH AO1 T",
+"full": "ソᶿᵓーㇳ",
+"lite": "ソᶿーㇳ",
+"sylls": [
+[
+"ソᶿᵓーㇳ",
+1
+]
+]
+},
+{
+"word": "more",
+"arpa": "M AO1 R",
+"full": "モᵓ˞ー",
+"lite": "モ˞ー",
+"sylls": [
+[
+"モᵓ˞ー",
+1
+]
+]
+},
+{
+"word": "could",
+"arpa": "K UH1 D",
+"full": "クʰᶷㇳ゙",
+"lite": "クㇳ゙",
+"sylls": [
+[
+"クʰᶷㇳ゙",
+1
+]
+]
+},
+{
+"word": "got",
+"arpa": "G AA1 T",
+"full": "ガᵅーㇳ",
+"lite": "ガーㇳ",
+"sylls": [
+[
+"ガᵅーㇳ",
+1
+]
+]
+},
+{
+"word": "help",
+"arpa": "HH EH1 L P",
+"full": "ヘゥˡㇷ゚",
+"lite": "ヘゥˡㇷ゚",
+"sylls": [
+[
+"ヘゥˡㇷ゚",
+1
+]
+]
+},
+{
+"word": "than",
+"arpa": "DH AE1 N",
+"full": "ザᶞ𐞃ン",
+"lite": "ザᶞン",
+"sylls": [
+[
+"ザᶞ𐞃ン",
+1
+]
+]
+},
+{
+"word": "can't",
+"arpa": "K AE1 N T",
+"full": "カʰ𐞃ンㇳ",
+"lite": "カンㇳ",
+"sylls": [
+[
+"カʰ𐞃ンㇳ",
+1
+]
+]
+},
+{
+"word": "doing",
+"arpa": "D UW1 IH0 NG",
+"full": "ˈドゥーイᶦンᵑ",
+"lite": "ˈドゥーインᵑ",
+"sylls": [
+[
+"ˈドゥー",
+1
+],
+[
+"イᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "tell",
+"arpa": "T EH1 L",
+"full": "テʰゥˡ",
+"lite": "テゥˡ",
+"sylls": [
+[
+"テʰゥˡ",
+1
+]
+]
+},
+{
+"word": "now",
+"arpa": "N AW1",
+"full": "ナウ",
+"lite": "ナウ",
+"sylls": [
+[
+"ナウ",
+1
+]
+]
+},
+{
+"word": "them",
+"arpa": "DH EH1 M",
+"full": "ゼᶞㇺ",
+"lite": "ゼᶞㇺ",
+"sylls": [
+[
+"ゼᶞㇺ",
+1
+]
+]
+},
+{
+"word": "people",
+"arpa": "P IY1 P AH0 L",
+"full": "ˈピʰーパᵊゥˡ",
+"lite": "ˈピーパゥˡ",
+"sylls": [
+[
+"ˈピʰー",
+1
+],
+[
+"パᵊゥˡ",
+0
+]
+]
+},
+{
+"word": "some",
+"arpa": "S AH1 M",
+"full": "サᶺㇺ",
+"lite": "サㇺ",
+"sylls": [
+[
+"サᶺㇺ",
+1
+]
+]
+},
+{
+"word": "their",
+"arpa": "DH EH1 R",
+"full": "ゼᶞ˞ー",
+"lite": "ゼᶞ˞ー",
+"sylls": [
+[
+"ゼᶞ˞ー",
+1
+]
+]
+},
+{
+"word": "see",
+"arpa": "S IY1",
+"full": "スィー",
+"lite": "スィー",
+"sylls": [
+[
+"スィー",
+1
+]
+]
+},
+{
+"word": "he's",
+"arpa": "HH IY1 Z",
+"full": "ヒーㇲ゙",
+"lite": "ヒーㇲ゙",
+"sylls": [
+[
+"ヒーㇲ゙",
+1
+]
+]
+},
+{
+"word": "back",
+"arpa": "B AE1 K",
+"full": "バ𐞃ㇰ",
+"lite": "バㇰ",
+"sylls": [
+[
+"バ𐞃ㇰ",
+1
+]
+]
+},
+{
+"word": "yanni",
+"arpa": "Y AE1 N IY0",
+"full": "ˈヤ𐞃ニ",
+"lite": "ˈヤニ",
+"sylls": [
+[
+"ˈヤ𐞃",
+1
+],
+[
+"ニ",
+0
+]
+]
+},
+{
+"word": "you're",
+"arpa": "Y UH1 R",
+"full": "ユᶷ˞ー",
+"lite": "ユ˞ー",
+"sylls": [
+[
+"ユᶷ˞ー",
+1
+]
+]
+},
+{
+"word": "still",
+"arpa": "S T IH1 L",
+"full": "ㇲティᶦゥˡ",
+"lite": "ㇲティゥˡ",
+"sylls": [
+[
+"ㇲティᶦゥˡ",
+1
+]
+]
+},
+{
+"word": "much",
+"arpa": "M AH1 CH",
+"full": "マᶺチ̯",
+"lite": "マチ̯",
+"sylls": [
+[
+"マᶺチ̯",
+1
+]
+]
+},
+{
+"word": "our",
+"arpa": "AW1 ER0",
+"full": "ˈアウアᵊ˞",
+"lite": "ˈアウア˞",
+"sylls": [
+[
+"ˈアウ",
+1
+],
+[
+"アᵊ˞",
+0
+]
+]
+},
+{
+"word": "only",
+"arpa": "OW1 N L IY0",
+"full": "ˈオウンリˡ",
+"lite": "ˈオウンリˡ",
+"sylls": [
+[
+"ˈオウン",
+1
+],
+[
+"リˡ",
+0
+]
+]
+},
+{
+"word": "come",
+"arpa": "K AH1 M",
+"full": "カʰᶺㇺ",
+"lite": "カㇺ",
+"sylls": [
+[
+"カʰᶺㇺ",
+1
+]
+]
+},
+{
+"word": "where",
+"arpa": "W EH1 R",
+"full": "ウェ˞ー",
+"lite": "ウェ˞ー",
+"sylls": [
+[
+"ウェ˞ー",
+1
+]
+]
+},
+{
+"word": "wanted",
+"arpa": "W AO1 N T IH0 D",
+"full": "ˈウォᵓーンティᶦㇳ゙",
+"lite": "ˈウォーンティㇳ゙",
+"sylls": [
+[
+"ˈウォᵓーン",
+1
+],
+[
+"ティᶦㇳ゙",
+0
+]
+]
+},
+{
+"word": "boston",
+"arpa": "B AA1 S T AH0 N",
+"full": "ˈバᵅーㇲタᵊン",
+"lite": "ˈバーㇲタン",
+"sylls": [
+[
+"ˈバᵅー",
+1
+],
+[
+"ㇲタᵊン",
+0
+]
+]
+},
+{
+"word": "too",
+"arpa": "T UW1",
+"full": "トʰゥー",
+"lite": "トゥー",
+"sylls": [
+[
+"トʰゥー",
+1
+]
+]
+},
+{
+"word": "rima",
+"arpa": "R IY1 M AH0",
+"full": "ˈリʳーマᵊ",
+"lite": "ˈリʳーマ",
+"sylls": [
+[
+"ˈリʳー",
+1
+],
+[
+"マᵊ",
+0
+]
+]
+},
+{
+"word": "i've",
+"arpa": "AY1 V",
+"full": "アイゥ゙",
+"lite": "アイゥ゙",
+"sylls": [
+[
+"アイゥ゙",
+1
+]
+]
+},
+{
+"word": "take",
+"arpa": "T EY1 K",
+"full": "テʰイㇰ",
+"lite": "テイㇰ",
+"sylls": [
+[
+"テʰイㇰ",
+1
+]
+]
+},
+{
+"word": "or",
+"arpa": "AO1 R",
+"full": "オᵓ˞ー",
+"lite": "オ˞ー",
+"sylls": [
+[
+"オᵓ˞ー",
+1
+]
+]
+},
+{
+"word": "home",
+"arpa": "HH OW1 M",
+"full": "ホウㇺ",
+"lite": "ホウㇺ",
+"sylls": [
+[
+"ホウㇺ",
+1
+]
+]
+},
+{
+"word": "into",
+"arpa": "IH1 N T UW0",
+"full": "ˈイᶦントゥ",
+"lite": "ˈイントゥ",
+"sylls": [
+[
+"ˈイᶦン",
+1
+],
+[
+"トゥ",
+0
+]
+]
+},
+{
+"word": "any",
+"arpa": "EH1 N IY0",
+"full": "ˈエニ",
+"lite": "ˈエニ",
+"sylls": [
+[
+"ˈエ",
+1
+],
+[
+"ニ",
+0
+]
+]
+},
+{
+"word": "wasn't",
+"arpa": "W AA1 Z AH0 N T",
+"full": "ˈワᵅーザᵊンㇳ",
+"lite": "ˈワーザンㇳ",
+"sylls": [
+[
+"ˈワᵅー",
+1
+],
+[
+"ザᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "i'll",
+"arpa": "AY1 L",
+"full": "アイゥˡ",
+"lite": "アイゥˡ",
+"sylls": [
+[
+"アイゥˡ",
+1
+]
+]
+},
+{
+"word": "say",
+"arpa": "S EY1",
+"full": "セイ",
+"lite": "セイ",
+"sylls": [
+[
+"セイ",
+1
+]
+]
+},
+{
+"word": "something",
+"arpa": "S AH1 M TH IH0 NG",
+"full": "ˈサᶺㇺスᶿィᶦンᵑ",
+"lite": "ˈサㇺスᶿィンᵑ",
+"sylls": [
+[
+"ˈサᶺㇺ",
+1
+],
+[
+"スᶿィᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "does",
+"arpa": "D AH1 Z",
+"full": "ダᶺㇲ゙",
+"lite": "ダㇲ゙",
+"sylls": [
+[
+"ダᶺㇲ゙",
+1
+]
+]
+},
+{
+"word": "day",
+"arpa": "D EY1",
+"full": "デイ",
+"lite": "デイ",
+"sylls": [
+[
+"デイ",
+1
+]
+]
+},
+{
+"word": "make",
+"arpa": "M EY1 K",
+"full": "メイㇰ",
+"lite": "メイㇰ",
+"sylls": [
+[
+"メイㇰ",
+1
+]
+]
+},
+{
+"word": "many",
+"arpa": "M EH1 N IY0",
+"full": "ˈメニ",
+"lite": "ˈメニ",
+"sylls": [
+[
+"ˈメ",
+1
+],
+[
+"ニ",
+0
+]
+]
+},
+{
+"word": "work",
+"arpa": "W ER1 K",
+"full": "ワᵊ˞ーㇰ",
+"lite": "ワ˞ーㇰ",
+"sylls": [
+[
+"ワᵊ˞ーㇰ",
+1
+]
+]
+},
+{
+"word": "went",
+"arpa": "W EH1 N T",
+"full": "ウェンㇳ",
+"lite": "ウェンㇳ",
+"sylls": [
+[
+"ウェンㇳ",
+1
+]
+]
+},
+{
+"word": "won't",
+"arpa": "W OW1 N T",
+"full": "ウォウンㇳ",
+"lite": "ウォウンㇳ",
+"sylls": [
+[
+"ウォウンㇳ",
+1
+]
+]
+},
+{
+"word": "tom's",
+"arpa": "T AA1 M Z",
+"full": "タʰᵅーㇺㇲ゙",
+"lite": "ターㇺㇲ゙",
+"sylls": [
+[
+"タʰᵅーㇺㇲ゙",
+1
+]
+]
+},
+{
+"word": "layla",
+"arpa": "L EY1 L AA0",
+"full": "ˈレˡイラˡᵅ",
+"lite": "ˈレˡイラˡ",
+"sylls": [
+[
+"ˈレˡイ",
+1
+],
+[
+"ラˡᵅ",
+0
+]
+]
+},
+{
+"word": "way",
+"arpa": "W EY1",
+"full": "ウェイ",
+"lite": "ウェイ",
+"sylls": [
+[
+"ウェイ",
+1
+]
+]
+},
+{
+"word": "today",
+"arpa": "T AH0 D EY1",
+"full": "タʰᵊˈデイ",
+"lite": "タˈデイ",
+"sylls": [
+[
+"タʰᵊ",
+0
+],
+[
+"ˈデイ",
+1
+]
+]
+},
+{
+"word": "lot",
+"arpa": "L AA1 T",
+"full": "ラˡᵅーㇳ",
+"lite": "ラˡーㇳ",
+"sylls": [
+[
+"ラˡᵅーㇳ",
+1
+]
+]
+},
+{
+"word": "always",
+"arpa": "AO1 L W EY2 Z",
+"full": "ˈオᵓーゥˡウェイㇲ゙",
+"lite": "ˈオーゥˡウェイㇲ゙",
+"sylls": [
+[
+"ˈオᵓーゥˡ",
+1
+],
+[
+"ウェイㇲ゙",
+2
+]
+]
+},
+{
+"word": "right",
+"arpa": "R AY1 T",
+"full": "ラʳイㇳ",
+"lite": "ラʳイㇳ",
+"sylls": [
+[
+"ラʳイㇳ",
+1
+]
+]
+},
+{
+"word": "last",
+"arpa": "L AE1 S T",
+"full": "ラˡ𐞃ㇲㇳ",
+"lite": "ラˡㇲㇳ",
+"sylls": [
+[
+"ラˡ𐞃ㇲㇳ",
+1
+]
+]
+},
+{
+"word": "french",
+"arpa": "F R EH1 N CH",
+"full": "ㇷレʳンチ̯",
+"lite": "ㇷレʳンチ̯",
+"sylls": [
+[
+"ㇷレʳンチ̯",
+1
+]
+]
+},
+{
+"word": "knew",
+"arpa": "N UW1",
+"full": "ヌー",
+"lite": "ヌー",
+"sylls": [
+[
+"ヌー",
+1
+]
+]
+},
+{
+"word": "new",
+"arpa": "N UW1",
+"full": "ヌー",
+"lite": "ヌー",
+"sylls": [
+[
+"ヌー",
+1
+]
+]
+},
+{
+"word": "made",
+"arpa": "M EY1 D",
+"full": "メイㇳ゙",
+"lite": "メイㇳ゙",
+"sylls": [
+[
+"メイㇳ゙",
+1
+]
+]
+},
+{
+"word": "anything",
+"arpa": "EH1 N IY0 TH IH2 NG",
+"full": "ˈエニスᶿィᶦンᵑ",
+"lite": "ˈエニスᶿィンᵑ",
+"sylls": [
+[
+"ˈエ",
+1
+],
+[
+"ニ",
+0
+],
+[
+"スᶿィᶦンᵑ",
+2
+]
+]
+},
+{
+"word": "that's",
+"arpa": "DH AE1 T S",
+"full": "ザᶞ𐞃ツ̯",
+"lite": "ザᶞツ̯",
+"sylls": [
+[
+"ザᶞ𐞃ツ̯",
+1
+]
+]
+},
+{
+"word": "money",
+"arpa": "M AH1 N IY0",
+"full": "ˈマᶺニ",
+"lite": "ˈマニ",
+"sylls": [
+[
+"ˈマᶺ",
+1
+],
+[
+"ニ",
+0
+]
+]
+},
+{
+"word": "life",
+"arpa": "L AY1 F",
+"full": "ラˡイㇷ",
+"lite": "ラˡイㇷ",
+"sylls": [
+[
+"ラˡイㇷ",
+1
+]
+]
+},
+{
+"word": "well",
+"arpa": "W EH1 L",
+"full": "ウェゥˡ",
+"lite": "ウェゥˡ",
+"sylls": [
+[
+"ウェゥˡ",
+1
+]
+]
+},
+{
+"word": "over",
+"arpa": "OW1 V ER0",
+"full": "ˈオウヴァᵊ˞",
+"lite": "ˈオウヴァ˞",
+"sylls": [
+[
+"ˈオウ",
+1
+],
+[
+"ヴァᵊ˞",
+0
+]
+]
+},
+{
+"word": "again",
+"arpa": "AH0 G EH1 N",
+"full": "アᵊˈゲン",
+"lite": "アˈゲン",
+"sylls": [
+[
+"アᵊ",
+0
+],
+[
+"ˈゲン",
+1
+]
+]
+},
+{
+"word": "off",
+"arpa": "AO1 F",
+"full": "オᵓーㇷ",
+"lite": "オーㇷ",
+"sylls": [
+[
+"オᵓーㇷ",
+1
+]
+]
+},
+{
+"word": "three",
+"arpa": "TH R IY1",
+"full": "ㇲᶿリʳー",
+"lite": "ㇲᶿリʳー",
+"sylls": [
+[
+"ㇲᶿリʳー",
+1
+]
+]
+},
+{
+"word": "let",
+"arpa": "L EH1 T",
+"full": "レˡㇳ",
+"lite": "レˡㇳ",
+"sylls": [
+[
+"レˡㇳ",
+1
+]
+]
+},
+{
+"word": "car",
+"arpa": "K AA1 R",
+"full": "カʰᵅ˞ー",
+"lite": "カ˞ー",
+"sylls": [
+[
+"カʰᵅ˞ー",
+1
+]
+]
+},
+{
+"word": "long",
+"arpa": "L AO1 NG",
+"full": "ロˡᵓーンᵑ",
+"lite": "ロˡーンᵑ",
+"sylls": [
+[
+"ロˡᵓーンᵑ",
+1
+]
+]
+},
+{
+"word": "asked",
+"arpa": "AE1 S K T",
+"full": "ア𐞃ㇲㇰㇳ",
+"lite": "アㇲㇰㇳ",
+"sylls": [
+[
+"ア𐞃ㇲㇰㇳ",
+1
+]
+]
+},
+{
+"word": "done",
+"arpa": "D AH1 N",
+"full": "ダᶺン",
+"lite": "ダン",
+"sylls": [
+[
+"ダᶺン",
+1
+]
+]
+},
+{
+"word": "australia",
+"arpa": "AO0 S T R EY1 L Y AH0",
+"full": "オᵓˈㇲㇳレʳイリˡャᵊ",
+"lite": "オˈㇲㇳレʳイリˡャ",
+"sylls": [
+[
+"オᵓ",
+0
+],
+[
+"ˈㇲㇳレʳイ",
+1
+],
+[
+"リˡャᵊ",
+0
+]
+]
+},
+{
+"word": "before",
+"arpa": "B IH0 F AO1 R",
+"full": "ビᶦˈフォᵓ˞ー",
+"lite": "ビˈフォ˞ー",
+"sylls": [
+[
+"ビᶦ",
+0
+],
+[
+"ˈフォᵓ˞ー",
+1
+]
+]
+},
+{
+"word": "school",
+"arpa": "S K UW1 L",
+"full": "ㇲクーゥˡ",
+"lite": "ㇲクーゥˡ",
+"sylls": [
+[
+"ㇲクーゥˡ",
+1
+]
+]
+},
+{
+"word": "algeria",
+"arpa": "AE0 L JH IH1 R IY0 AH0",
+"full": "ア𐞃ゥˡˈジᶦリʳアᵊ",
+"lite": "アゥˡˈジリʳア",
+"sylls": [
+[
+"ア𐞃ゥˡ",
+0
+],
+[
+"ˈジᶦ",
+1
+],
+[
+"リʳ",
+0
+],
+[
+"アᵊ",
+0
+]
+]
+},
+{
+"word": "other",
+"arpa": "AH1 DH ER0",
+"full": "ˈアᶺザᶞᵊ˞",
+"lite": "ˈアザᶞ˞",
+"sylls": [
+[
+"ˈアᶺ",
+1
+],
+[
+"ザᶞᵊ˞",
+0
+]
+]
+},
+{
+"word": "love",
+"arpa": "L AH1 V",
+"full": "ラˡᶺゥ゙",
+"lite": "ラˡゥ゙",
+"sylls": [
+[
+"ラˡᶺゥ゙",
+1
+]
+]
+},
+{
+"word": "better",
+"arpa": "B EH1 T ER0",
+"full": "ˈベラᵊ˞",
+"lite": "ˈベラ˞",
+"sylls": [
+[
+"ˈベ",
+1
+],
+[
+"ラᵊ˞",
+0
+]
+]
+},
+{
+"word": "left",
+"arpa": "L EH1 F T",
+"full": "レˡㇷㇳ",
+"lite": "レˡㇷㇳ",
+"sylls": [
+[
+"レˡㇷㇳ",
+1
+]
+]
+},
+{
+"word": "please",
+"arpa": "P L IY1 Z",
+"full": "ㇷ゚ʰリˡーㇲ゙",
+"lite": "ㇷ゚リˡーㇲ゙",
+"sylls": [
+[
+"ㇷ゚ʰリˡーㇲ゙",
+1
+]
+]
+},
+{
+"word": "down",
+"arpa": "D AW1 N",
+"full": "ダウン",
+"lite": "ダウン",
+"sylls": [
+[
+"ダウン",
+1
+]
+]
+},
+{
+"word": "sure",
+"arpa": "SH UH1 R",
+"full": "シュᶷ˞ー",
+"lite": "シュ˞ー",
+"sylls": [
+[
+"シュᶷ˞ー",
+1
+]
+]
+},
+{
+"word": "first",
+"arpa": "F ER1 S T",
+"full": "ファᵊ˞ーㇲㇳ",
+"lite": "ファ˞ーㇲㇳ",
+"sylls": [
+[
+"ファᵊ˞ーㇲㇳ",
+1
+]
+]
+},
+{
+"word": "after",
+"arpa": "AE1 F T ER0",
+"full": "ˈア𐞃ㇷタᵊ˞",
+"lite": "ˈアㇷタ˞",
+"sylls": [
+[
+"ˈア𐞃ㇷ",
+1
+],
+[
+"タᵊ˞",
+0
+]
+]
+},
+{
+"word": "everything",
+"arpa": "EH1 V R IY0 TH IH2 NG",
+"full": "ˈエゥ゙リʳスᶿィᶦンᵑ",
+"lite": "ˈエゥ゙リʳスᶿィンᵑ",
+"sylls": [
+[
+"ˈエゥ゙",
+1
+],
+[
+"リʳ",
+0
+],
+[
+"スᶿィᶦンᵑ",
+2
+]
+]
+},
+{
+"word": "am",
+"arpa": "AE1 M",
+"full": "ア𐞃ㇺ",
+"lite": "アㇺ",
+"sylls": [
+[
+"ア𐞃ㇺ",
+1
+]
+]
+},
+{
+"word": "able",
+"arpa": "EY1 B AH0 L",
+"full": "ˈエイバᵊゥˡ",
+"lite": "ˈエイバゥˡ",
+"sylls": [
+[
+"ˈエイ",
+1
+],
+[
+"バᵊゥˡ",
+0
+]
+]
+},
+{
+"word": "find",
+"arpa": "F AY1 N D",
+"full": "ファインㇳ゙",
+"lite": "ファインㇳ゙",
+"sylls": [
+[
+"ファインㇳ゙",
+1
+]
+]
+},
+{
+"word": "i'd",
+"arpa": "AY1 D",
+"full": "アイㇳ゙",
+"lite": "アイㇳ゙",
+"sylls": [
+[
+"アイㇳ゙",
+1
+]
+]
+},
+{
+"word": "eat",
+"arpa": "IY1 T",
+"full": "イーㇳ",
+"lite": "イーㇳ",
+"sylls": [
+[
+"イーㇳ",
+1
+]
+]
+},
+{
+"word": "she's",
+"arpa": "SH IY1 Z",
+"full": "シーㇲ゙",
+"lite": "シーㇲ゙",
+"sylls": [
+[
+"シーㇲ゙",
+1
+]
+]
+},
+{
+"word": "two",
+"arpa": "T UW1",
+"full": "トʰゥー",
+"lite": "トゥー",
+"sylls": [
+[
+"トʰゥー",
+1
+]
+]
+},
+{
+"word": "look",
+"arpa": "L UH1 K",
+"full": "ルˡᶷㇰ",
+"lite": "ルˡㇰ",
+"sylls": [
+[
+"ルˡᶷㇰ",
+1
+]
+]
+},
+{
+"word": "room",
+"arpa": "R UW1 M",
+"full": "ルʳーㇺ",
+"lite": "ルʳーㇺ",
+"sylls": [
+[
+"ルʳーㇺ",
+1
+]
+]
+},
+{
+"word": "we're",
+"arpa": "W IY1 R",
+"full": "ウィ˞ー",
+"lite": "ウィ˞ー",
+"sylls": [
+[
+"ウィ˞ー",
+1
+]
+]
+},
+{
+"word": "every",
+"arpa": "EH1 V ER0 IY0",
+"full": "ˈエヴァᵊ˞イ",
+"lite": "ˈエヴァ˞イ",
+"sylls": [
+[
+"ˈエ",
+1
+],
+[
+"ヴァᵊ˞",
+0
+],
+[
+"イ",
+0
+]
+]
+},
+{
+"word": "knows",
+"arpa": "N OW1 Z",
+"full": "ノウㇲ゙",
+"lite": "ノウㇲ゙",
+"sylls": [
+[
+"ノウㇲ゙",
+1
+]
+]
+},
+{
+"word": "things",
+"arpa": "TH IH1 NG Z",
+"full": "スᶿィᶦンᵑㇲ゙",
+"lite": "スᶿィンᵑㇲ゙",
+"sylls": [
+[
+"スᶿィᶦンᵑㇲ゙",
+1
+]
+]
+},
+{
+"word": "give",
+"arpa": "G IH1 V",
+"full": "ギᶦゥ゙",
+"lite": "ギゥ゙",
+"sylls": [
+[
+"ギᶦゥ゙",
+1
+]
+]
+},
+{
+"word": "years",
+"arpa": "Y IH1 R Z",
+"full": "イᶦ˞ーㇲ゙",
+"lite": "イ˞ーㇲ゙",
+"sylls": [
+[
+"イᶦ˞ーㇲ゙",
+1
+]
+]
+},
+{
+"word": "wants",
+"arpa": "W AA1 N T S",
+"full": "ワᵅーンツ̯",
+"lite": "ワーンツ̯",
+"sylls": [
+[
+"ワᵅーンツ̯",
+1
+]
+]
+},
+{
+"word": "saw",
+"arpa": "S AO1",
+"full": "ソᵓー",
+"lite": "ソー",
+"sylls": [
+[
+"ソᵓー",
+1
+]
+]
+},
+{
+"word": "put",
+"arpa": "P UH1 T",
+"full": "プʰᶷㇳ",
+"lite": "プㇳ",
+"sylls": [
+[
+"プʰᶷㇳ",
+1
+]
+]
+},
+{
+"word": "might",
+"arpa": "M AY1 T",
+"full": "マイㇳ",
+"lite": "マイㇳ",
+"sylls": [
+[
+"マイㇳ",
+1
+]
+]
+},
+{
+"word": "little",
+"arpa": "L IH1 T AH0 L",
+"full": "ˈリˡᶦラᵊゥˡ",
+"lite": "ˈリˡラゥˡ",
+"sylls": [
+[
+"ˈリˡᶦ",
+1
+],
+[
+"ラᵊゥˡ",
+0
+]
+]
+},
+{
+"word": "talk",
+"arpa": "T AO1 K",
+"full": "トʰᵓーㇰ",
+"lite": "トーㇰ",
+"sylls": [
+[
+"トʰᵓーㇰ",
+1
+]
+]
+},
+{
+"word": "john",
+"arpa": "JH AA1 N",
+"full": "ジャᵅーン",
+"lite": "ジャーン",
+"sylls": [
+[
+"ジャᵅーン",
+1
+]
+]
+},
+{
+"word": "next",
+"arpa": "N EH1 K S T",
+"full": "ネㇰㇲㇳ",
+"lite": "ネㇰㇲㇳ",
+"sylls": [
+[
+"ネㇰㇲㇳ",
+1
+]
+]
+},
+{
+"word": "ever",
+"arpa": "EH1 V ER0",
+"full": "ˈエヴァᵊ˞",
+"lite": "ˈエヴァ˞",
+"sylls": [
+[
+"ˈエ",
+1
+],
+[
+"ヴァᵊ˞",
+0
+]
+]
+},
+{
+"word": "leave",
+"arpa": "L IY1 V",
+"full": "リˡーゥ゙",
+"lite": "リˡーゥ゙",
+"sylls": [
+[
+"リˡーゥ゙",
+1
+]
+]
+},
+{
+"word": "even",
+"arpa": "IY1 V IH0 N",
+"full": "ˈイーヴィᶦン",
+"lite": "ˈイーヴィン",
+"sylls": [
+[
+"ˈイー",
+1
+],
+[
+"ヴィᶦン",
+0
+]
+]
+},
+{
+"word": "away",
+"arpa": "AH0 W EY1",
+"full": "アᵊˈウェイ",
+"lite": "アˈウェイ",
+"sylls": [
+[
+"アᵊ",
+0
+],
+[
+"ˈウェイ",
+1
+]
+]
+},
+{
+"word": "buy",
+"arpa": "B AY1",
+"full": "バイ",
+"lite": "バイ",
+"sylls": [
+[
+"バイ",
+1
+]
+]
+},
+{
+"word": "old",
+"arpa": "OW1 L D",
+"full": "オウゥˡㇳ゙",
+"lite": "オウゥˡㇳ゙",
+"sylls": [
+[
+"オウゥˡㇳ゙",
+1
+]
+]
+},
+{
+"word": "says",
+"arpa": "S EH1 Z",
+"full": "セㇲ゙",
+"lite": "セㇲ゙",
+"sylls": [
+[
+"セㇲ゙",
+1
+]
+]
+},
+{
+"word": "man",
+"arpa": "M AE1 N",
+"full": "マ𐞃ン",
+"lite": "マン",
+"sylls": [
+[
+"マ𐞃ン",
+1
+]
+]
+},
+{
+"word": "took",
+"arpa": "T UH1 K",
+"full": "トʰゥᶷㇰ",
+"lite": "トゥㇰ",
+"sylls": [
+[
+"トʰゥᶷㇰ",
+1
+]
+]
+},
+{
+"word": "himself",
+"arpa": "HH IH0 M S EH1 L F",
+"full": "ヒᶦㇺˈセゥˡㇷ",
+"lite": "ヒㇺˈセゥˡㇷ",
+"sylls": [
+[
+"ヒᶦㇺ",
+0
+],
+[
+"ˈセゥˡㇷ",
+1
+]
+]
+},
+{
+"word": "speak",
+"arpa": "S P IY1 K",
+"full": "ㇲピーㇰ",
+"lite": "ㇲピーㇰ",
+"sylls": [
+[
+"ㇲピーㇰ",
+1
+]
+]
+},
+{
+"word": "came",
+"arpa": "K EY1 M",
+"full": "ケʰイㇺ",
+"lite": "ケイㇺ",
+"sylls": [
+[
+"ケʰイㇺ",
+1
+]
+]
+},
+{
+"word": "tomorrow",
+"arpa": "T AH0 M AA1 R OW2",
+"full": "タʰᵊˈマᵅーロʳウ",
+"lite": "タˈマーロʳウ",
+"sylls": [
+[
+"タʰᵊ",
+0
+],
+[
+"ˈマᵅー",
+1
+],
+[
+"ロʳウ",
+2
+]
+]
+},
+{
+"word": "wouldn't",
+"arpa": "W UH1 D AH0 N T",
+"full": "ˈウᶷダᵊンㇳ",
+"lite": "ˈウダンㇳ",
+"sylls": [
+[
+"ˈウᶷ",
+1
+],
+[
+"ダᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "stay",
+"arpa": "S T EY1",
+"full": "ㇲテイ",
+"lite": "ㇲテイ",
+"sylls": [
+[
+"ㇲテイ",
+1
+]
+]
+},
+{
+"word": "already",
+"arpa": "AO0 L R EH1 D IY0",
+"full": "オᵓゥˡˈレʳリ",
+"lite": "オゥˡˈレʳリ",
+"sylls": [
+[
+"オᵓゥˡ",
+0
+],
+[
+"ˈレʳ",
+1
+],
+[
+"リ",
+0
+]
+]
+},
+{
+"word": "these",
+"arpa": "DH IY1 Z",
+"full": "ズᶞィーㇲ゙",
+"lite": "ズᶞィーㇲ゙",
+"sylls": [
+[
+"ズᶞィーㇲ゙",
+1
+]
+]
+},
+{
+"word": "found",
+"arpa": "F AW1 N D",
+"full": "ファウンㇳ゙",
+"lite": "ファウンㇳ゙",
+"sylls": [
+[
+"ファウンㇳ゙",
+1
+]
+]
+},
+{
+"word": "night",
+"arpa": "N AY1 T",
+"full": "ナイㇳ",
+"lite": "ナイㇳ",
+"sylls": [
+[
+"ナイㇳ",
+1
+]
+]
+},
+{
+"word": "needs",
+"arpa": "N IY1 D Z",
+"full": "ニーヅ̯",
+"lite": "ニーヅ̯",
+"sylls": [
+[
+"ニーヅ̯",
+1
+]
+]
+},
+{
+"word": "because",
+"arpa": "B IH0 K AO1 Z",
+"full": "ビᶦˈコʰᵓーㇲ゙",
+"lite": "ビˈコーㇲ゙",
+"sylls": [
+[
+"ビᶦ",
+0
+],
+[
+"ˈコʰᵓーㇲ゙",
+1
+]
+]
+},
+{
+"word": "couldn't",
+"arpa": "K UH1 D AH0 N T",
+"full": "ˈクʰᶷダᵊンㇳ",
+"lite": "ˈクダンㇳ",
+"sylls": [
+[
+"ˈクʰᶷ",
+1
+],
+[
+"ダᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "which",
+"arpa": "W IH1 CH",
+"full": "ウィᶦチ̯",
+"lite": "ウィチ̯",
+"sylls": [
+[
+"ウィᶦチ̯",
+1
+]
+]
+},
+{
+"word": "being",
+"arpa": "B IY1 IH0 NG",
+"full": "ˈビーイᶦンᵑ",
+"lite": "ˈビーインᵑ",
+"sylls": [
+[
+"ˈビー",
+1
+],
+[
+"イᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "there's",
+"arpa": "DH EH1 R Z",
+"full": "ゼᶞ˞ーㇲ゙",
+"lite": "ゼᶞ˞ーㇲ゙",
+"sylls": [
+[
+"ゼᶞ˞ーㇲ゙",
+1
+]
+]
+},
+{
+"word": "may",
+"arpa": "M EY1",
+"full": "メイ",
+"lite": "メイ",
+"sylls": [
+[
+"メイ",
+1
+]
+]
+},
+{
+"word": "must",
+"arpa": "M AH1 S T",
+"full": "マᶺㇲㇳ",
+"lite": "マㇲㇳ",
+"sylls": [
+[
+"マᶺㇲㇳ",
+1
+]
+]
+},
+{
+"word": "let's",
+"arpa": "L EH1 T S",
+"full": "レˡツ̯",
+"lite": "レˡツ̯",
+"sylls": [
+[
+"レˡツ̯",
+1
+]
+]
+},
+{
+"word": "started",
+"arpa": "S T AA1 R T IH0 D",
+"full": "ˈㇲタᵅ˞ーリᶦㇳ゙",
+"lite": "ˈㇲタ˞ーリㇳ゙",
+"sylls": [
+[
+"ˈㇲタᵅ˞ー",
+1
+],
+[
+"リᶦㇳ゙",
+0
+]
+]
+},
+{
+"word": "book",
+"arpa": "B UH1 K",
+"full": "ブᶷㇰ",
+"lite": "ブㇰ",
+"sylls": [
+[
+"ブᶷㇰ",
+1
+]
+]
+},
+{
+"word": "without",
+"arpa": "W IH0 TH AW1 T",
+"full": "ウィᶦˈサᶿウㇳ",
+"lite": "ウィˈサᶿウㇳ",
+"sylls": [
+[
+"ウィᶦ",
+0
+],
+[
+"ˈサᶿウㇳ",
+1
+]
+]
+},
+{
+"word": "both",
+"arpa": "B OW1 TH",
+"full": "ボウㇲᶿ",
+"lite": "ボウㇲᶿ",
+"sylls": [
+[
+"ボウㇲᶿ",
+1
+]
+]
+},
+{
+"word": "around",
+"arpa": "ER0 AW1 N D",
+"full": "アᵊ˞ˈアウンㇳ゙",
+"lite": "ア˞ˈアウンㇳ゙",
+"sylls": [
+[
+"アᵊ˞",
+0
+],
+[
+"ˈアウンㇳ゙",
+1
+]
+]
+},
+{
+"word": "children",
+"arpa": "CH IH1 L D R AH0 N",
+"full": "ˈチʰᶦゥˡㇳ゙ラʳᵊン",
+"lite": "ˈチゥˡㇳ゙ラʳン",
+"sylls": [
+[
+"ˈチʰᶦゥˡ",
+1
+],
+[
+"ㇳ゙ラʳᵊン",
+0
+]
+]
+},
+{
+"word": "what's",
+"arpa": "W AH1 T S",
+"full": "ワᶺツ̯",
+"lite": "ワツ̯",
+"sylls": [
+[
+"ワᶺツ̯",
+1
+]
+]
+},
+{
+"word": "hope",
+"arpa": "HH OW1 P",
+"full": "ホウㇷ゚",
+"lite": "ホウㇷ゚",
+"sylls": [
+[
+"ホウㇷ゚",
+1
+]
+]
+},
+{
+"word": "feel",
+"arpa": "F IY1 L",
+"full": "フィーゥˡ",
+"lite": "フィーゥˡ",
+"sylls": [
+[
+"フィーゥˡ",
+1
+]
+]
+},
+{
+"word": "nothing",
+"arpa": "N AH1 TH IH0 NG",
+"full": "ˈナᶺスᶿィᶦンᵑ",
+"lite": "ˈナスᶿィンᵑ",
+"sylls": [
+[
+"ˈナᶺ",
+1
+],
+[
+"スᶿィᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "most",
+"arpa": "M OW1 S T",
+"full": "モウㇲㇳ",
+"lite": "モウㇲㇳ",
+"sylls": [
+[
+"モウㇲㇳ",
+1
+]
+]
+},
+{
+"word": "heard",
+"arpa": "HH ER1 D",
+"full": "ハᵊ˞ーㇳ゙",
+"lite": "ハ˞ーㇳ゙",
+"sylls": [
+[
+"ハᵊ˞ーㇳ゙",
+1
+]
+]
+},
+{
+"word": "dog",
+"arpa": "D AO1 G",
+"full": "ドᵓーㇰ゙",
+"lite": "ドーㇰ゙",
+"sylls": [
+[
+"ドᵓーㇰ゙",
+1
+]
+]
+},
+{
+"word": "aren't",
+"arpa": "AA1 R AH0 N T",
+"full": "ˈアᵅーラʳᵊンㇳ",
+"lite": "ˈアーラʳンㇳ",
+"sylls": [
+[
+"ˈアᵅー",
+1
+],
+[
+"ラʳᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "world",
+"arpa": "W ER1 L D",
+"full": "ワᵊ˞ーゥˡㇳ゙",
+"lite": "ワ˞ーゥˡㇳ゙",
+"sylls": [
+[
+"ワᵊ˞ーゥˡㇳ゙",
+1
+]
+]
+},
+{
+"word": "job",
+"arpa": "JH AA1 B",
+"full": "ジャᵅーㇷ゙",
+"lite": "ジャーㇷ゙",
+"sylls": [
+[
+"ジャᵅーㇷ゙",
+1
+]
+]
+},
+{
+"word": "friends",
+"arpa": "F R EH1 N D Z",
+"full": "ㇷレʳンヅ̯",
+"lite": "ㇷレʳンヅ̯",
+"sylls": [
+[
+"ㇷレʳンヅ̯",
+1
+]
+]
+},
+{
+"word": "everyone",
+"arpa": "EH1 V R IY0 W AH2 N",
+"full": "ˈエゥ゙リʳワᶺン",
+"lite": "ˈエゥ゙リʳワン",
+"sylls": [
+[
+"ˈエゥ゙",
+1
+],
+[
+"リʳ",
+0
+],
+[
+"ワᶺン",
+2
+]
+]
+},
+{
+"word": "probably",
+"arpa": "P R AA1 B AH0 B L IY2",
+"full": "ˈㇷ゚ʰラʳᵅーバᵊㇷ゙リˡー",
+"lite": "ˈㇷ゚ラʳーバㇷ゙リˡー",
+"sylls": [
+[
+"ˈㇷ゚ʰラʳᵅー",
+1
+],
+[
+"バᵊ",
+0
+],
+[
+"ㇷ゙リˡー",
+2
+]
+]
+},
+{
+"word": "believe",
+"arpa": "B IH0 L IY1 V",
+"full": "ビᶦˈリˡーゥ゙",
+"lite": "ビˈリˡーゥ゙",
+"sylls": [
+[
+"ビᶦ",
+0
+],
+[
+"ˈリˡーゥ゙",
+1
+]
+]
+},
+{
+"word": "year",
+"arpa": "Y IH1 R",
+"full": "イᶦ˞ー",
+"lite": "イ˞ー",
+"sylls": [
+[
+"イᶦ˞ー",
+1
+]
+]
+},
+{
+"word": "gave",
+"arpa": "G EY1 V",
+"full": "ゲイゥ゙",
+"lite": "ゲイゥ゙",
+"sylls": [
+[
+"ゲイゥ゙",
+1
+]
+]
+},
+{
+"word": "tried",
+"arpa": "T R AY1 D",
+"full": "ㇳʰラʳイㇳ゙",
+"lite": "ㇳラʳイㇳ゙",
+"sylls": [
+[
+"ㇳʰラʳイㇳ゙",
+1
+]
+]
+},
+{
+"word": "yet",
+"arpa": "Y EH1 T",
+"full": "イェㇳ",
+"lite": "イェㇳ",
+"sylls": [
+[
+"イェㇳ",
+1
+]
+]
+},
+{
+"word": "same",
+"arpa": "S EY1 M",
+"full": "セイㇺ",
+"lite": "セイㇺ",
+"sylls": [
+[
+"セイㇺ",
+1
+]
+]
+},
+{
+"word": "ask",
+"arpa": "AE1 S K",
+"full": "ア𐞃ㇲㇰ",
+"lite": "アㇲㇰ",
+"sylls": [
+[
+"ア𐞃ㇲㇰ",
+1
+]
+]
+},
+{
+"word": "often",
+"arpa": "AO1 F AH0 N",
+"full": "ˈオᵓーファᵊン",
+"lite": "ˈオーファン",
+"sylls": [
+[
+"ˈオᵓー",
+1
+],
+[
+"ファᵊン",
+0
+]
+]
+},
+{
+"word": "happy",
+"arpa": "HH AE1 P IY0",
+"full": "ˈハ𐞃ピ",
+"lite": "ˈハピ",
+"sylls": [
+[
+"ˈハ𐞃",
+1
+],
+[
+"ピ",
+0
+]
+]
+},
+{
+"word": "they're",
+"arpa": "DH EH1 R",
+"full": "ゼᶞ˞ー",
+"lite": "ゼᶞ˞ー",
+"sylls": [
+[
+"ゼᶞ˞ー",
+1
+]
+]
+},
+{
+"word": "s",
+"arpa": "EH1 S",
+"full": "エㇲ",
+"lite": "エㇲ",
+"sylls": [
+[
+"エㇲ",
+1
+]
+]
+},
+{
+"word": "stop",
+"arpa": "S T AA1 P",
+"full": "ㇲタᵅーㇷ゚",
+"lite": "ㇲターㇷ゚",
+"sylls": [
+[
+"ㇲタᵅーㇷ゚",
+1
+]
+]
+},
+{
+"word": "hard",
+"arpa": "HH AA1 R D",
+"full": "ハᵅ˞ーㇳ゙",
+"lite": "ハ˞ーㇳ゙",
+"sylls": [
+[
+"ハᵅ˞ーㇳ゙",
+1
+]
+]
+},
+{
+"word": "door",
+"arpa": "D AO1 R",
+"full": "ドᵓ˞ー",
+"lite": "ド˞ー",
+"sylls": [
+[
+"ドᵓ˞ー",
+1
+]
+]
+},
+{
+"word": "water",
+"arpa": "W AO1 T ER0",
+"full": "ˈウォᵓーラᵊ˞",
+"lite": "ˈウォーラ˞",
+"sylls": [
+[
+"ˈウォᵓー",
+1
+],
+[
+"ラᵊ˞",
+0
+]
+]
+},
+{
+"word": "looked",
+"arpa": "L UH1 K T",
+"full": "ルˡᶷㇰㇳ",
+"lite": "ルˡㇰㇳ",
+"sylls": [
+[
+"ルˡᶷㇰㇳ",
+1
+]
+]
+},
+{
+"word": "try",
+"arpa": "T R AY1",
+"full": "ㇳʰラʳイ",
+"lite": "ㇳラʳイ",
+"sylls": [
+[
+"ㇳʰラʳイ",
+1
+]
+]
+},
+{
+"word": "those",
+"arpa": "DH OW1 Z",
+"full": "ゾᶞウㇲ゙",
+"lite": "ゾᶞウㇲ゙",
+"sylls": [
+[
+"ゾᶞウㇲ゙",
+1
+]
+]
+},
+{
+"word": "its",
+"arpa": "IH1 T S",
+"full": "イᶦツ̯",
+"lite": "イツ̯",
+"sylls": [
+[
+"イᶦツ̯",
+1
+]
+]
+},
+{
+"word": "happened",
+"arpa": "HH AE1 P AH0 N D",
+"full": "ˈハ𐞃パᵊンㇳ゙",
+"lite": "ˈハパンㇳ゙",
+"sylls": [
+[
+"ˈハ𐞃",
+1
+],
+[
+"パᵊンㇳ゙",
+0
+]
+]
+},
+{
+"word": "enough",
+"arpa": "IH0 N AH1 F",
+"full": "イᶦˈナᶺㇷ",
+"lite": "イˈナㇷ",
+"sylls": [
+[
+"イᶦ",
+0
+],
+[
+"ˈナᶺㇷ",
+1
+]
+]
+},
+{
+"word": "thing",
+"arpa": "TH IH1 NG",
+"full": "スᶿィᶦンᵑ",
+"lite": "スᶿィンᵑ",
+"sylls": [
+[
+"スᶿィᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "own",
+"arpa": "OW1 N",
+"full": "オウン",
+"lite": "オウン",
+"sylls": [
+[
+"オウン",
+1
+]
+]
+},
+{
+"word": "looking",
+"arpa": "L UH1 K IH0 NG",
+"full": "ˈルˡᶷキᶦンᵑ",
+"lite": "ˈルˡキンᵑ",
+"sylls": [
+[
+"ˈルˡᶷ",
+1
+],
+[
+"キᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "understand",
+"arpa": "AH2 N D ER0 S T AE1 N D",
+"full": "アᶺンダᵊ˞ˈㇲタ𐞃ンㇳ゙",
+"lite": "アンダ˞ˈㇲタンㇳ゙",
+"sylls": [
+[
+"アᶺン",
+2
+],
+[
+"ダᵊ˞",
+0
+],
+[
+"ˈㇲタ𐞃ンㇳ゙",
+1
+]
+]
+},
+{
+"word": "father",
+"arpa": "F AA1 DH ER0",
+"full": "ˈファᵅーザᶞᵊ˞",
+"lite": "ˈファーザᶞ˞",
+"sylls": [
+[
+"ˈファᵅー",
+1
+],
+[
+"ザᶞᵊ˞",
+0
+]
+]
+},
+{
+"word": "best",
+"arpa": "B EH1 S T",
+"full": "ベㇲㇳ",
+"lite": "ベㇲㇳ",
+"sylls": [
+[
+"ベㇲㇳ",
+1
+]
+]
+},
+{
+"word": "skura",
+"arpa": "S K UH1 R AA0",
+"full": "ˈㇲクᶷラʳᵅ",
+"lite": "ˈㇲクラʳ",
+"sylls": [
+[
+"ˈㇲクᶷ",
+1
+],
+[
+"ラʳᵅ",
+0
+]
+]
+},
+{
+"word": "soon",
+"arpa": "S UW1 N",
+"full": "スーン",
+"lite": "スーン",
+"sylls": [
+[
+"スーン",
+1
+]
+]
+},
+{
+"word": "person",
+"arpa": "P ER1 S AH0 N",
+"full": "ˈパʰᵊ˞ーサᵊン",
+"lite": "ˈパ˞ーサン",
+"sylls": [
+[
+"ˈパʰᵊ˞ー",
+1
+],
+[
+"サᵊン",
+0
+]
+]
+},
+{
+"word": "together",
+"arpa": "T AH0 G EH1 DH ER0",
+"full": "タʰᵊˈゲザᶞᵊ˞",
+"lite": "タˈゲザᶞ˞",
+"sylls": [
+[
+"タʰᵊ",
+0
+],
+[
+"ˈゲ",
+1
+],
+[
+"ザᶞᵊ˞",
+0
+]
+]
+},
+{
+"word": "call",
+"arpa": "K AO1 L",
+"full": "コʰᵓーゥˡ",
+"lite": "コーゥˡ",
+"sylls": [
+[
+"コʰᵓーゥˡ",
+1
+]
+]
+},
+{
+"word": "yesterday",
+"arpa": "Y EH1 S T ER0 D EY2",
+"full": "ˈイェㇲタᵊ˞デイ",
+"lite": "ˈイェㇲタ˞デイ",
+"sylls": [
+[
+"ˈイェ",
+1
+],
+[
+"ㇲタᵊ˞",
+0
+],
+[
+"デイ",
+2
+]
+]
+},
+{
+"word": "through",
+"arpa": "TH R UW1",
+"full": "ㇲᶿルʳー",
+"lite": "ㇲᶿルʳー",
+"sylls": [
+[
+"ㇲᶿルʳー",
+1
+]
+]
+},
+{
+"word": "keep",
+"arpa": "K IY1 P",
+"full": "キʰーㇷ゚",
+"lite": "キーㇷ゚",
+"sylls": [
+[
+"キʰーㇷ゚",
+1
+]
+]
+},
+{
+"word": "week",
+"arpa": "W IY1 K",
+"full": "ウィーㇰ",
+"lite": "ウィーㇰ",
+"sylls": [
+[
+"ウィーㇰ",
+1
+]
+]
+},
+{
+"word": "bad",
+"arpa": "B AE1 D",
+"full": "バ𐞃ㇳ゙",
+"lite": "バㇳ゙",
+"sylls": [
+[
+"バ𐞃ㇳ゙",
+1
+]
+]
+},
+{
+"word": "while",
+"arpa": "W AY1 L",
+"full": "ワイゥˡ",
+"lite": "ワイゥˡ",
+"sylls": [
+[
+"ワイゥˡ",
+1
+]
+]
+},
+{
+"word": "each",
+"arpa": "IY1 CH",
+"full": "イーチ̯",
+"lite": "イーチ̯",
+"sylls": [
+[
+"イーチ̯",
+1
+]
+]
+},
+{
+"word": "name",
+"arpa": "N EY1 M",
+"full": "ネイㇺ",
+"lite": "ネイㇺ",
+"sylls": [
+[
+"ネイㇺ",
+1
+]
+]
+},
+{
+"word": "anymore",
+"arpa": "EH2 N IY0 M AO1 R",
+"full": "エニˈモᵓ˞ー",
+"lite": "エニˈモ˞ー",
+"sylls": [
+[
+"エ",
+2
+],
+[
+"ニ",
+0
+],
+[
+"ˈモᵓ˞ー",
+1
+]
+]
+},
+{
+"word": "called",
+"arpa": "K AO1 L D",
+"full": "コʰᵓーゥˡㇳ゙",
+"lite": "コーゥˡㇳ゙",
+"sylls": [
+[
+"コʰᵓーゥˡㇳ゙",
+1
+]
+]
+},
+{
+"word": "wonder",
+"arpa": "W AH1 N D ER0",
+"full": "ˈワᶺンダᵊ˞",
+"lite": "ˈワンダ˞",
+"sylls": [
+[
+"ˈワᶺン",
+1
+],
+[
+"ダᵊ˞",
+0
+]
+]
+},
+{
+"word": "play",
+"arpa": "P L EY1",
+"full": "ㇷ゚ʰレˡイ",
+"lite": "ㇷ゚レˡイ",
+"sylls": [
+[
+"ㇷ゚ʰレˡイ",
+1
+]
+]
+},
+{
+"word": "place",
+"arpa": "P L EY1 S",
+"full": "ㇷ゚ʰレˡイㇲ",
+"lite": "ㇷ゚レˡイㇲ",
+"sylls": [
+[
+"ㇷ゚ʰレˡイㇲ",
+1
+]
+]
+},
+{
+"word": "bought",
+"arpa": "B AA1 T",
+"full": "バᵅーㇳ",
+"lite": "バーㇳ",
+"sylls": [
+[
+"バᵅーㇳ",
+1
+]
+]
+},
+{
+"word": "morning",
+"arpa": "M AO1 R N IH0 NG",
+"full": "ˈモᵓ˞ーニᶦンᵑ",
+"lite": "ˈモ˞ーニンᵑ",
+"sylls": [
+[
+"ˈモᵓ˞ー",
+1
+],
+[
+"ニᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "alone",
+"arpa": "AH0 L OW1 N",
+"full": "アᵊˈロˡウン",
+"lite": "アˈロˡウン",
+"sylls": [
+[
+"アᵊ",
+0
+],
+[
+"ˈロˡウン",
+1
+]
+]
+},
+{
+"word": "language",
+"arpa": "L AE1 NG G W AH0 JH",
+"full": "ˈラˡ𐞃ンᵑㇰ゙ワᵊジ̯",
+"lite": "ˈラˡンᵑㇰ゙ワジ̯",
+"sylls": [
+[
+"ˈラˡ𐞃ンᵑ",
+1
+],
+[
+"ㇰ゙ワᵊジ̯",
+0
+]
+]
+},
+{
+"word": "late",
+"arpa": "L EY1 T",
+"full": "レˡイㇳ",
+"lite": "レˡイㇳ",
+"sylls": [
+[
+"レˡイㇳ",
+1
+]
+]
+},
+{
+"word": "seen",
+"arpa": "S IY1 N",
+"full": "スィーン",
+"lite": "スィーン",
+"sylls": [
+[
+"スィーン",
+1
+]
+]
+},
+{
+"word": "anyone",
+"arpa": "EH1 N IY0 W AH2 N",
+"full": "ˈエニワᶺン",
+"lite": "ˈエニワン",
+"sylls": [
+[
+"ˈエ",
+1
+],
+[
+"ニ",
+0
+],
+[
+"ワᶺン",
+2
+]
+]
+},
+{
+"word": "wrong",
+"arpa": "R AO1 NG",
+"full": "ロʳᵓーンᵑ",
+"lite": "ロʳーンᵑ",
+"sylls": [
+[
+"ロʳᵓーンᵑ",
+1
+]
+]
+},
+{
+"word": "someone",
+"arpa": "S AH1 M W AH2 N",
+"full": "ˈサᶺㇺワᶺン",
+"lite": "ˈサㇺワン",
+"sylls": [
+[
+"ˈサᶺㇺ",
+1
+],
+[
+"ワᶺン",
+2
+]
+]
+},
+{
+"word": "party",
+"arpa": "P AA1 R T IY0",
+"full": "ˈパʰᵅ˞ーリ",
+"lite": "ˈパ˞ーリ",
+"sylls": [
+[
+"ˈパʰᵅ˞ー",
+1
+],
+[
+"リ",
+0
+]
+]
+},
+{
+"word": "problem",
+"arpa": "P R AA1 B L AH0 M",
+"full": "ˈㇷ゚ʰラʳᵅーㇷ゙ラˡᵊㇺ",
+"lite": "ˈㇷ゚ラʳーㇷ゙ラˡㇺ",
+"sylls": [
+[
+"ˈㇷ゚ʰラʳᵅー",
+1
+],
+[
+"ㇷ゙ラˡᵊㇺ",
+0
+]
+]
+},
+{
+"word": "lost",
+"arpa": "L AO1 S T",
+"full": "ロˡᵓーㇲㇳ",
+"lite": "ロˡーㇲㇳ",
+"sylls": [
+[
+"ロˡᵓーㇲㇳ",
+1
+]
+]
+},
+{
+"word": "great",
+"arpa": "G R EY1 T",
+"full": "ㇰ゙レʳイㇳ",
+"lite": "ㇰ゙レʳイㇳ",
+"sylls": [
+[
+"ㇰ゙レʳイㇳ",
+1
+]
+]
+},
+{
+"word": "felt",
+"arpa": "F EH1 L T",
+"full": "フェゥˡㇳ",
+"lite": "フェゥˡㇳ",
+"sylls": [
+[
+"フェゥˡㇳ",
+1
+]
+]
+},
+{
+"word": "needed",
+"arpa": "N IY1 D AH0 D",
+"full": "ˈニーラᵊㇳ゙",
+"lite": "ˈニーラㇳ゙",
+"sylls": [
+[
+"ˈニー",
+1
+],
+[
+"ラᵊㇳ゙",
+0
+]
+]
+},
+{
+"word": "another",
+"arpa": "AH0 N AH1 DH ER0",
+"full": "アᵊˈナᶺザᶞᵊ˞",
+"lite": "アˈナザᶞ˞",
+"sylls": [
+[
+"アᵊ",
+0
+],
+[
+"ˈナᶺ",
+1
+],
+[
+"ザᶞᵊ˞",
+0
+]
+]
+},
+{
+"word": "mother",
+"arpa": "M AH1 DH ER0",
+"full": "ˈマᶺザᶞᵊ˞",
+"lite": "ˈマザᶞ˞",
+"sylls": [
+[
+"ˈマᶺ",
+1
+],
+[
+"ザᶞᵊ˞",
+0
+]
+]
+},
+{
+"word": "care",
+"arpa": "K EH1 R",
+"full": "ケʰ˞ー",
+"lite": "ケ˞ー",
+"sylls": [
+[
+"ケʰ˞ー",
+1
+]
+]
+},
+{
+"word": "berber",
+"arpa": "B ER1 B ER0",
+"full": "ˈバᵊ˞ーバᵊ˞",
+"lite": "ˈバ˞ーバ˞",
+"sylls": [
+[
+"ˈバᵊ˞ー",
+1
+],
+[
+"バᵊ˞",
+0
+]
+]
+},
+{
+"word": "few",
+"arpa": "F Y UW1",
+"full": "フィュー",
+"lite": "フィュー",
+"sylls": [
+[
+"フィュー",
+1
+]
+]
+},
+{
+"word": "english",
+"arpa": "IH1 NG G L IH0 SH",
+"full": "ˈイᶦンᵑㇰ゙リˡᶦㇱ",
+"lite": "ˈインᵑㇰ゙リˡㇱ",
+"sylls": [
+[
+"ˈイᶦンᵑ",
+1
+],
+[
+"ㇰ゙リˡᶦㇱ",
+0
+]
+]
+},
+{
+"word": "haven't",
+"arpa": "HH AE1 V AH0 N T",
+"full": "ˈハ𐞃ヴァᵊンㇳ",
+"lite": "ˈハヴァンㇳ",
+"sylls": [
+[
+"ˈハ𐞃",
+1
+],
+[
+"ヴァᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "food",
+"arpa": "F UW1 D",
+"full": "フーㇳ゙",
+"lite": "フーㇳ゙",
+"sylls": [
+[
+"フーㇳ゙",
+1
+]
+]
+},
+{
+"word": "happen",
+"arpa": "HH AE1 P AH0 N",
+"full": "ˈハ𐞃パᵊン",
+"lite": "ˈハパン",
+"sylls": [
+[
+"ˈハ𐞃",
+1
+],
+[
+"パᵊン",
+0
+]
+]
+},
+{
+"word": "parents",
+"arpa": "P EH1 R AH0 N T S",
+"full": "ˈペʰラʳᵊンツ̯",
+"lite": "ˈペラʳンツ̯",
+"sylls": [
+[
+"ˈペʰ",
+1
+],
+[
+"ラʳᵊンツ̯",
+0
+]
+]
+},
+{
+"word": "afraid",
+"arpa": "AH0 F R EY1 D",
+"full": "アᵊˈㇷレʳイㇳ゙",
+"lite": "アˈㇷレʳイㇳ゙",
+"sylls": [
+[
+"アᵊ",
+0
+],
+[
+"ˈㇷレʳイㇳ゙",
+1
+]
+]
+},
+{
+"word": "getting",
+"arpa": "G EH1 T IH0 NG",
+"full": "ˈゲリᶦンᵑ",
+"lite": "ˈゲリンᵑ",
+"sylls": [
+[
+"ˈゲ",
+1
+],
+[
+"リᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "trying",
+"arpa": "T R AY1 IH0 NG",
+"full": "ˈㇳʰラʳイイᶦンᵑ",
+"lite": "ˈㇳラʳイインᵑ",
+"sylls": [
+[
+"ˈㇳʰラʳイ",
+1
+],
+[
+"イᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "looks",
+"arpa": "L UH1 K S",
+"full": "ルˡᶷㇰㇲ",
+"lite": "ルˡㇰㇲ",
+"sylls": [
+[
+"ルˡᶷㇰㇲ",
+1
+]
+]
+},
+{
+"word": "kind",
+"arpa": "K AY1 N D",
+"full": "カʰインㇳ゙",
+"lite": "カインㇳ゙",
+"sylls": [
+[
+"カʰインㇳ゙",
+1
+]
+]
+},
+{
+"word": "until",
+"arpa": "AH0 N T IH1 L",
+"full": "アᵊンˈテʰィᶦゥˡ",
+"lite": "アンˈティゥˡ",
+"sylls": [
+[
+"アᵊン",
+0
+],
+[
+"ˈテʰィᶦゥˡ",
+1
+]
+]
+},
+{
+"word": "family",
+"arpa": "F AE1 M AH0 L IY0",
+"full": "ˈファ𐞃マᵊリˡ",
+"lite": "ˈファマリˡ",
+"sylls": [
+[
+"ˈファ𐞃",
+1
+],
+[
+"マᵊ",
+0
+],
+[
+"リˡ",
+0
+]
+]
+},
+{
+"word": "idea",
+"arpa": "AY0 D IY1 AH0",
+"full": "アイˈディーアᵊ",
+"lite": "アイˈディーア",
+"sylls": [
+[
+"アイ",
+0
+],
+[
+"ˈディー",
+1
+],
+[
+"アᵊ",
+0
+]
+]
+},
+{
+"word": "big",
+"arpa": "B IH1 G",
+"full": "ビᶦㇰ゙",
+"lite": "ビㇰ゙",
+"sylls": [
+[
+"ビᶦㇰ゙",
+1
+]
+]
+},
+{
+"word": "such",
+"arpa": "S AH1 CH",
+"full": "サᶺチ̯",
+"lite": "サチ̯",
+"sylls": [
+[
+"サᶺチ̯",
+1
+]
+]
+},
+{
+"word": "mary's",
+"arpa": "M EH1 R IY0 Z",
+"full": "ˈメリʳㇲ゙",
+"lite": "ˈメリʳㇲ゙",
+"sylls": [
+[
+"ˈメ",
+1
+],
+[
+"リʳㇲ゙",
+0
+]
+]
+},
+{
+"word": "pretty",
+"arpa": "P R IH1 T IY0",
+"full": "ˈㇷ゚ʰリʳᶦリ",
+"lite": "ˈㇷ゚リʳリ",
+"sylls": [
+[
+"ˈㇷ゚ʰリʳᶦ",
+1
+],
+[
+"リ",
+0
+]
+]
+},
+{
+"word": "then",
+"arpa": "DH EH1 N",
+"full": "ゼᶞン",
+"lite": "ゼᶞン",
+"sylls": [
+[
+"ゼᶞン",
+1
+]
+]
+},
+{
+"word": "wait",
+"arpa": "W EY1 T",
+"full": "ウェイㇳ",
+"lite": "ウェイㇳ",
+"sylls": [
+[
+"ウェイㇳ",
+1
+]
+]
+},
+{
+"word": "else",
+"arpa": "EH1 L S",
+"full": "エゥˡㇲ",
+"lite": "エゥˡㇲ",
+"sylls": [
+[
+"エゥˡㇲ",
+1
+]
+]
+},
+{
+"word": "learn",
+"arpa": "L ER1 N",
+"full": "ラˡᵊ˞ーン",
+"lite": "ラˡ˞ーン",
+"sylls": [
+[
+"ラˡᵊ˞ーン",
+1
+]
+]
+},
+{
+"word": "talking",
+"arpa": "T AO1 K IH0 NG",
+"full": "ˈトʰᵓーキᶦンᵑ",
+"lite": "ˈトーキンᵑ",
+"sylls": [
+[
+"ˈトʰᵓー",
+1
+],
+[
+"キᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "remember",
+"arpa": "R IH0 M EH1 M B ER0",
+"full": "リʳᶦˈメㇺバᵊ˞",
+"lite": "リʳˈメㇺバ˞",
+"sylls": [
+[
+"リʳᶦ",
+0
+],
+[
+"ˈメㇺ",
+1
+],
+[
+"バᵊ˞",
+0
+]
+]
+},
+{
+"word": "days",
+"arpa": "D EY1 Z",
+"full": "デイㇲ゙",
+"lite": "デイㇲ゙",
+"sylls": [
+[
+"デイㇲ゙",
+1
+]
+]
+},
+{
+"word": "herself",
+"arpa": "HH ER0 S EH1 L F",
+"full": "ハᵊ˞ˈセゥˡㇷ",
+"lite": "ハ˞ˈセゥˡㇷ",
+"sylls": [
+[
+"ハᵊ˞",
+0
+],
+[
+"ˈセゥˡㇷ",
+1
+]
+]
+},
+{
+"word": "friend",
+"arpa": "F R EH1 N D",
+"full": "ㇷレʳンㇳ゙",
+"lite": "ㇷレʳンㇳ゙",
+"sylls": [
+[
+"ㇷレʳンㇳ゙",
+1
+]
+]
+},
+{
+"word": "win",
+"arpa": "W IH1 N",
+"full": "ウィᶦン",
+"lite": "ウィン",
+"sylls": [
+[
+"ウィᶦン",
+1
+]
+]
+},
+{
+"word": "plan",
+"arpa": "P L AE1 N",
+"full": "ㇷ゚ʰラˡ𐞃ン",
+"lite": "ㇷ゚ラˡン",
+"sylls": [
+[
+"ㇷ゚ʰラˡ𐞃ン",
+1
+]
+]
+},
+{
+"word": "mind",
+"arpa": "M AY1 N D",
+"full": "マインㇳ゙",
+"lite": "マインㇳ゙",
+"sylls": [
+[
+"マインㇳ゙",
+1
+]
+]
+},
+{
+"word": "since",
+"arpa": "S IH1 N S",
+"full": "スィᶦンㇲ",
+"lite": "スィンㇲ",
+"sylls": [
+[
+"スィᶦンㇲ",
+1
+]
+]
+},
+{
+"word": "wish",
+"arpa": "W IH1 SH",
+"full": "ウィᶦㇱ",
+"lite": "ウィㇱ",
+"sylls": [
+[
+"ウィᶦㇱ",
+1
+]
+]
+},
+{
+"word": "teacher",
+"arpa": "T IY1 CH ER0",
+"full": "ˈテʰィーチャᵊ˞",
+"lite": "ˈティーチャ˞",
+"sylls": [
+[
+"ˈテʰィー",
+1
+],
+[
+"チャᵊ˞",
+0
+]
+]
+},
+{
+"word": "coming",
+"arpa": "K AH1 M IH0 NG",
+"full": "ˈカʰᶺミᶦンᵑ",
+"lite": "ˈカミンᵑ",
+"sylls": [
+[
+"ˈカʰᶺ",
+1
+],
+[
+"ミᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "shouldn't",
+"arpa": "SH UH1 D AH0 N T",
+"full": "ˈシュᶷダᵊンㇳ",
+"lite": "ˈシュダンㇳ",
+"sylls": [
+[
+"ˈシュᶷ",
+1
+],
+[
+"ダᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "having",
+"arpa": "HH AE1 V IH0 NG",
+"full": "ˈハ𐞃ヴィᶦンᵑ",
+"lite": "ˈハヴィンᵑ",
+"sylls": [
+[
+"ˈハ𐞃",
+1
+],
+[
+"ヴィᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "hear",
+"arpa": "HH IY1 R",
+"full": "ヒ˞ー",
+"lite": "ヒ˞ー",
+"sylls": [
+[
+"ヒ˞ー",
+1
+]
+]
+},
+{
+"word": "country",
+"arpa": "K AH1 N T R IY0",
+"full": "ˈカʰᶺンㇳリʳ",
+"lite": "ˈカンㇳリʳ",
+"sylls": [
+[
+"ˈカʰᶺン",
+1
+],
+[
+"ㇳリʳ",
+0
+]
+]
+},
+{
+"word": "open",
+"arpa": "OW1 P AH0 N",
+"full": "ˈオウパᵊン",
+"lite": "ˈオウパン",
+"sylls": [
+[
+"ˈオウ",
+1
+],
+[
+"パᵊン",
+0
+]
+]
+},
+{
+"word": "beautiful",
+"arpa": "B Y UW1 T AH0 F AH0 L",
+"full": "ˈビューラᵊファᵊゥˡ",
+"lite": "ˈビューラファゥˡ",
+"sylls": [
+[
+"ˈビュー",
+1
+],
+[
+"ラᵊ",
+0
+],
+[
+"ファᵊゥˡ",
+0
+]
+]
+},
+{
+"word": "almost",
+"arpa": "AO1 L M OW2 S T",
+"full": "ˈオᵓーゥˡモウㇲㇳ",
+"lite": "ˈオーゥˡモウㇲㇳ",
+"sylls": [
+[
+"ˈオᵓーゥˡ",
+1
+],
+[
+"モウㇲㇳ",
+2
+]
+]
+},
+{
+"word": "ready",
+"arpa": "R EH1 D IY0",
+"full": "ˈレʳリ",
+"lite": "ˈレʳリ",
+"sylls": [
+[
+"ˈレʳ",
+1
+],
+[
+"リ",
+0
+]
+]
+},
+{
+"word": "working",
+"arpa": "W ER1 K IH0 NG",
+"full": "ˈワᵊ˞ーキᶦンᵑ",
+"lite": "ˈワ˞ーキンᵑ",
+"sylls": [
+[
+"ˈワᵊ˞ー",
+1
+],
+[
+"キᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "change",
+"arpa": "CH EY1 N JH",
+"full": "チʰェインジ̯",
+"lite": "チェインジ̯",
+"sylls": [
+[
+"チʰェインジ̯",
+1
+]
+]
+},
+{
+"word": "he'd",
+"arpa": "HH IY1 D",
+"full": "ヒーㇳ゙",
+"lite": "ヒーㇳ゙",
+"sylls": [
+[
+"ヒーㇳ゙",
+1
+]
+]
+},
+{
+"word": "likes",
+"arpa": "L AY1 K S",
+"full": "ラˡイㇰㇲ",
+"lite": "ラˡイㇰㇲ",
+"sylls": [
+[
+"ラˡイㇰㇲ",
+1
+]
+]
+},
+{
+"word": "supposed",
+"arpa": "S AH0 P OW1 Z D",
+"full": "サᵊˈポʰウㇲ゙ㇳ゙",
+"lite": "サˈポウㇲ゙ㇳ゙",
+"sylls": [
+[
+"サᵊ",
+0
+],
+[
+"ˈポʰウㇲ゙ㇳ゙",
+1
+]
+]
+},
+{
+"word": "busy",
+"arpa": "B IH1 Z IY0",
+"full": "ˈビᶦズィ",
+"lite": "ˈビズィ",
+"sylls": [
+[
+"ˈビᶦ",
+1
+],
+[
+"ズィ",
+0
+]
+]
+},
+{
+"word": "decided",
+"arpa": "D IH2 S AY1 D IH0 D",
+"full": "ディᶦˈサイリᶦㇳ゙",
+"lite": "ディˈサイリㇳ゙",
+"sylls": [
+[
+"ディᶦ",
+2
+],
+[
+"ˈサイ",
+1
+],
+[
+"リᶦㇳ゙",
+0
+]
+]
+},
+{
+"word": "drink",
+"arpa": "D R IH1 NG K",
+"full": "ㇳ゙リʳᶦンᵑㇰ",
+"lite": "ㇳ゙リʳンᵑㇰ",
+"sylls": [
+[
+"ㇳ゙リʳᶦンᵑㇰ",
+1
+]
+]
+},
+{
+"word": "phone",
+"arpa": "F OW1 N",
+"full": "フォウン",
+"lite": "フォウン",
+"sylls": [
+[
+"フォウン",
+1
+]
+]
+},
+{
+"word": "early",
+"arpa": "ER1 L IY0",
+"full": "ˈアᵊ˞ーリˡ",
+"lite": "ˈア˞ーリˡ",
+"sylls": [
+[
+"ˈアᵊ˞ー",
+1
+],
+[
+"リˡ",
+0
+]
+]
+},
+{
+"word": "seems",
+"arpa": "S IY1 M Z",
+"full": "スィーㇺㇲ゙",
+"lite": "スィーㇺㇲ゙",
+"sylls": [
+[
+"スィーㇺㇲ゙",
+1
+]
+]
+},
+{
+"word": "you'll",
+"arpa": "Y UW1 L",
+"full": "ユーゥˡ",
+"lite": "ユーゥˡ",
+"sylls": [
+[
+"ユーゥˡ",
+1
+]
+]
+},
+{
+"word": "you've",
+"arpa": "Y UW1 V",
+"full": "ユーゥ゙",
+"lite": "ユーゥ゙",
+"sylls": [
+[
+"ユーゥ゙",
+1
+]
+]
+},
+{
+"word": "seem",
+"arpa": "S IY1 M",
+"full": "スィーㇺ",
+"lite": "スィーㇺ",
+"sylls": [
+[
+"スィーㇺ",
+1
+]
+]
+},
+{
+"word": "married",
+"arpa": "M EH1 R IY0 D",
+"full": "ˈメリʳㇳ゙",
+"lite": "ˈメリʳㇳ゙",
+"sylls": [
+[
+"ˈメ",
+1
+],
+[
+"リʳㇳ゙",
+0
+]
+]
+},
+{
+"word": "planning",
+"arpa": "P L AE1 N IH0 NG",
+"full": "ˈㇷ゚ʰラˡ𐞃ニᶦンᵑ",
+"lite": "ˈㇷ゚ラˡニンᵑ",
+"sylls": [
+[
+"ˈㇷ゚ʰラˡ𐞃",
+1
+],
+[
+"ニᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "whether",
+"arpa": "W EH1 DH ER0",
+"full": "ˈウェザᶞᵊ˞",
+"lite": "ˈウェザᶞ˞",
+"sylls": [
+[
+"ˈウェ",
+1
+],
+[
+"ザᶞᵊ˞",
+0
+]
+]
+},
+{
+"word": "likely",
+"arpa": "L AY1 K L IY0",
+"full": "ˈラˡイㇰリˡ",
+"lite": "ˈラˡイㇰリˡ",
+"sylls": [
+[
+"ˈラˡイ",
+1
+],
+[
+"ㇰリˡ",
+0
+]
+]
+},
+{
+"word": "cold",
+"arpa": "K OW1 L D",
+"full": "コʰウゥˡㇳ゙",
+"lite": "コウゥˡㇳ゙",
+"sylls": [
+[
+"コʰウゥˡㇳ゙",
+1
+]
+]
+},
+{
+"word": "also",
+"arpa": "AO1 L S OW0",
+"full": "ˈオᵓーゥˡソウ",
+"lite": "ˈオーゥˡソウ",
+"sylls": [
+[
+"ˈオᵓーゥˡ",
+1
+],
+[
+"ソウ",
+0
+]
+]
+},
+{
+"word": "met",
+"arpa": "M EH1 T",
+"full": "メㇳ",
+"lite": "メㇳ",
+"sylls": [
+[
+"メㇳ",
+1
+]
+]
+},
+{
+"word": "myself",
+"arpa": "M AY2 S EH1 L F",
+"full": "マイˈセゥˡㇷ",
+"lite": "マイˈセゥˡㇷ",
+"sylls": [
+[
+"マイ",
+2
+],
+[
+"ˈセゥˡㇷ",
+1
+]
+]
+},
+{
+"word": "bed",
+"arpa": "B EH1 D",
+"full": "ベㇳ゙",
+"lite": "ベㇳ゙",
+"sylls": [
+[
+"ベㇳ゙",
+1
+]
+]
+},
+{
+"word": "we'll",
+"arpa": "W IY1 L",
+"full": "ウィーゥˡ",
+"lite": "ウィーゥˡ",
+"sylls": [
+[
+"ウィーゥˡ",
+1
+]
+]
+},
+{
+"word": "living",
+"arpa": "L IH1 V IH0 NG",
+"full": "ˈリˡᶦヴィᶦンᵑ",
+"lite": "ˈリˡヴィンᵑ",
+"sylls": [
+[
+"ˈリˡᶦ",
+1
+],
+[
+"ヴィᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "young",
+"arpa": "Y AH1 NG",
+"full": "ヤᶺンᵑ",
+"lite": "ヤンᵑ",
+"sylls": [
+[
+"ヤᶺンᵑ",
+1
+]
+]
+},
+{
+"word": "quite",
+"arpa": "K W AY1 T",
+"full": "ㇰʰワイㇳ",
+"lite": "ㇰワイㇳ",
+"sylls": [
+[
+"ㇰʰワイㇳ",
+1
+]
+]
+},
+{
+"word": "tired",
+"arpa": "T AY1 ER0 D",
+"full": "ˈタʰイアᵊ˞ㇳ゙",
+"lite": "ˈタイア˞ㇳ゙",
+"sylls": [
+[
+"ˈタʰイ",
+1
+],
+[
+"アᵊ˞ㇳ゙",
+0
+]
+]
+},
+{
+"word": "high",
+"arpa": "HH AY1",
+"full": "ハイ",
+"lite": "ハイ",
+"sylls": [
+[
+"ハイ",
+1
+]
+]
+},
+{
+"word": "times",
+"arpa": "T AY1 M Z",
+"full": "タʰイㇺㇲ゙",
+"lite": "タイㇺㇲ゙",
+"sylls": [
+[
+"タʰイㇺㇲ゙",
+1
+]
+]
+},
+{
+"word": "once",
+"arpa": "W AH1 N S",
+"full": "ワᶺンㇲ",
+"lite": "ワンㇲ",
+"sylls": [
+[
+"ワᶺンㇲ",
+1
+]
+]
+},
+{
+"word": "sleep",
+"arpa": "S L IY1 P",
+"full": "ㇲリˡーㇷ゚",
+"lite": "ㇲリˡーㇷ゚",
+"sylls": [
+[
+"ㇲリˡーㇷ゚",
+1
+]
+]
+},
+{
+"word": "police",
+"arpa": "P AH0 L IY1 S",
+"full": "パʰᵊˈリˡーㇲ",
+"lite": "パˈリˡーㇲ",
+"sylls": [
+[
+"パʰᵊ",
+0
+],
+[
+"ˈリˡーㇲ",
+1
+]
+]
+},
+{
+"word": "study",
+"arpa": "S T AH1 D IY0",
+"full": "ˈㇲタᶺリ",
+"lite": "ˈㇲタリ",
+"sylls": [
+[
+"ˈㇲタᶺ",
+1
+],
+[
+"リ",
+0
+]
+]
+},
+{
+"word": "waiting",
+"arpa": "W EY1 T IH0 NG",
+"full": "ˈウェイリᶦンᵑ",
+"lite": "ˈウェイリンᵑ",
+"sylls": [
+[
+"ˈウェイ",
+1
+],
+[
+"リᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "city",
+"arpa": "S IH1 T IY0",
+"full": "ˈスィᶦリ",
+"lite": "ˈスィリ",
+"sylls": [
+[
+"ˈスィᶦ",
+1
+],
+[
+"リ",
+0
+]
+]
+},
+{
+"word": "face",
+"arpa": "F EY1 S",
+"full": "フェイㇲ",
+"lite": "フェイㇲ",
+"sylls": [
+[
+"フェイㇲ",
+1
+]
+]
+},
+{
+"word": "hand",
+"arpa": "HH AE1 N D",
+"full": "ハ𐞃ンㇳ゙",
+"lite": "ハンㇳ゙",
+"sylls": [
+[
+"ハ𐞃ンㇳ゙",
+1
+]
+]
+},
+{
+"word": "girl",
+"arpa": "G ER1 L",
+"full": "ガᵊ˞ーゥˡ",
+"lite": "ガ˞ーゥˡ",
+"sylls": [
+[
+"ガᵊ˞ーゥˡ",
+1
+]
+]
+},
+{
+"word": "yourself",
+"arpa": "Y ER0 S EH1 L F",
+"full": "ヤᵊ˞ˈセゥˡㇷ",
+"lite": "ヤ˞ˈセゥˡㇷ",
+"sylls": [
+[
+"ヤᵊ˞",
+0
+],
+[
+"ˈセゥˡㇷ",
+1
+]
+]
+},
+{
+"word": "eyes",
+"arpa": "AY1 Z",
+"full": "アイㇲ゙",
+"lite": "アイㇲ゙",
+"sylls": [
+[
+"アイㇲ゙",
+1
+]
+]
+},
+{
+"word": "important",
+"arpa": "IH2 M P AO1 R T AH0 N T",
+"full": "イᶦㇺˈポʰᵓ˞ータᵊンㇳ",
+"lite": "イㇺˈポ˞ータンㇳ",
+"sylls": [
+[
+"イᶦㇺ",
+2
+],
+[
+"ˈポʰᵓ˞ー",
+1
+],
+[
+"タᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "bit",
+"arpa": "B IH1 T",
+"full": "ビᶦㇳ",
+"lite": "ビㇳ",
+"sylls": [
+[
+"ビᶦㇳ",
+1
+]
+]
+},
+{
+"word": "truth",
+"arpa": "T R UW1 TH",
+"full": "ㇳʰルʳーㇲᶿ",
+"lite": "ㇳルʳーㇲᶿ",
+"sylls": [
+[
+"ㇳʰルʳーㇲᶿ",
+1
+]
+]
+},
+{
+"word": "show",
+"arpa": "SH OW1",
+"full": "ショウ",
+"lite": "ショウ",
+"sylls": [
+[
+"ショウ",
+1
+]
+]
+},
+{
+"word": "nice",
+"arpa": "N AY1 S",
+"full": "ナイㇲ",
+"lite": "ナイㇲ",
+"sylls": [
+[
+"ナイㇲ",
+1
+]
+]
+},
+{
+"word": "hasn't",
+"arpa": "HH AE1 Z AH0 N T",
+"full": "ˈハ𐞃ザᵊンㇳ",
+"lite": "ˈハザンㇳ",
+"sylls": [
+[
+"ˈハ𐞃",
+1
+],
+[
+"ザᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "different",
+"arpa": "D IH1 F ER0 AH0 N T",
+"full": "ˈディᶦファᵊ˞アᵊンㇳ",
+"lite": "ˈディファ˞アンㇳ",
+"sylls": [
+[
+"ˈディᶦ",
+1
+],
+[
+"ファᵊ˞",
+0
+],
+[
+"アᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "meet",
+"arpa": "M IY1 T",
+"full": "ミーㇳ",
+"lite": "ミーㇳ",
+"sylls": [
+[
+"ミーㇳ",
+1
+]
+]
+},
+{
+"word": "far",
+"arpa": "F AA1 R",
+"full": "ファᵅ˞ー",
+"lite": "ファ˞ー",
+"sylls": [
+[
+"ファᵅ˞ー",
+1
+]
+]
+},
+{
+"word": "pay",
+"arpa": "P EY1",
+"full": "ペʰイ",
+"lite": "ペイ",
+"sylls": [
+[
+"ペʰイ",
+1
+]
+]
+},
+{
+"word": "wife",
+"arpa": "W AY1 F",
+"full": "ワイㇷ",
+"lite": "ワイㇷ",
+"sylls": [
+[
+"ワイㇷ",
+1
+]
+]
+},
+{
+"word": "monday",
+"arpa": "M AH1 N D IY0",
+"full": "ˈマᶺンディ",
+"lite": "ˈマンディ",
+"sylls": [
+[
+"ˈマᶺン",
+1
+],
+[
+"ディ",
+0
+]
+]
+},
+{
+"word": "true",
+"arpa": "T R UW1",
+"full": "ㇳʰルʳー",
+"lite": "ㇳルʳー",
+"sylls": [
+[
+"ㇳʰルʳー",
+1
+]
+]
+},
+{
+"word": "small",
+"arpa": "S M AO1 L",
+"full": "ㇲモᵓーゥˡ",
+"lite": "ㇲモーゥˡ",
+"sylls": [
+[
+"ㇲモᵓーゥˡ",
+1
+]
+]
+},
+{
+"word": "ago",
+"arpa": "AH0 G OW1",
+"full": "アᵊˈゴウ",
+"lite": "アˈゴウ",
+"sylls": [
+[
+"アᵊ",
+0
+],
+[
+"ˈゴウ",
+1
+]
+]
+},
+{
+"word": "thinks",
+"arpa": "TH IH1 NG K S",
+"full": "スᶿィᶦンᵑㇰㇲ",
+"lite": "スᶿィンᵑㇰㇲ",
+"sylls": [
+[
+"スᶿィᶦンᵑㇰㇲ",
+1
+]
+]
+},
+{
+"word": "become",
+"arpa": "B IH0 K AH1 M",
+"full": "ビᶦˈカʰᶺㇺ",
+"lite": "ビˈカㇺ",
+"sylls": [
+[
+"ビᶦ",
+0
+],
+[
+"ˈカʰᶺㇺ",
+1
+]
+]
+},
+{
+"word": "woman",
+"arpa": "W UH1 M AH0 N",
+"full": "ˈウᶷマᵊン",
+"lite": "ˈウマン",
+"sylls": [
+[
+"ˈウᶷ",
+1
+],
+[
+"マᵊン",
+0
+]
+]
+},
+{
+"word": "walk",
+"arpa": "W AO1 K",
+"full": "ウォᵓーㇰ",
+"lite": "ウォーㇰ",
+"sylls": [
+[
+"ウォᵓーㇰ",
+1
+]
+]
+},
+{
+"word": "sorry",
+"arpa": "S AA1 R IY0",
+"full": "ˈサᵅーリʳ",
+"lite": "ˈサーリʳ",
+"sylls": [
+[
+"ˈサᵅー",
+1
+],
+[
+"リʳ",
+0
+]
+]
+},
+{
+"word": "under",
+"arpa": "AH1 N D ER0",
+"full": "ˈアᶺンダᵊ˞",
+"lite": "ˈアンダ˞",
+"sylls": [
+[
+"ˈアᶺン",
+1
+],
+[
+"ダᵊ˞",
+0
+]
+]
+},
+{
+"word": "fun",
+"arpa": "F AH1 N",
+"full": "ファᶺン",
+"lite": "ファン",
+"sylls": [
+[
+"ファᶺン",
+1
+]
+]
+},
+{
+"word": "end",
+"arpa": "EH1 N D",
+"full": "エンㇳ゙",
+"lite": "エンㇳ゙",
+"sylls": [
+[
+"エンㇳ゙",
+1
+]
+]
+},
+{
+"word": "gone",
+"arpa": "G AO1 N",
+"full": "ゴᵓーン",
+"lite": "ゴーン",
+"sylls": [
+[
+"ゴᵓーン",
+1
+]
+]
+},
+{
+"word": "coffee",
+"arpa": "K AA1 F IY0",
+"full": "ˈカʰᵅーフィ",
+"lite": "ˈカーフィ",
+"sylls": [
+[
+"ˈカʰᵅー",
+1
+],
+[
+"フィ",
+0
+]
+]
+},
+{
+"word": "books",
+"arpa": "B UH1 K S",
+"full": "ブᶷㇰㇲ",
+"lite": "ブㇰㇲ",
+"sylls": [
+[
+"ブᶷㇰㇲ",
+1
+]
+]
+},
+{
+"word": "difficult",
+"arpa": "D IH1 F AH0 K AH0 L T",
+"full": "ˈディᶦファᵊカᵊゥˡㇳ",
+"lite": "ˈディファカゥˡㇳ",
+"sylls": [
+[
+"ˈディᶦ",
+1
+],
+[
+"ファᵊ",
+0
+],
+[
+"カᵊゥˡㇳ",
+0
+]
+]
+},
+{
+"word": "between",
+"arpa": "B IH0 T W IY1 N",
+"full": "ビᶦˈㇳʰウィーン",
+"lite": "ビˈㇳウィーン",
+"sylls": [
+[
+"ビᶦ",
+0
+],
+[
+"ˈㇳʰウィーン",
+1
+]
+]
+},
+{
+"word": "turned",
+"arpa": "T ER1 N D",
+"full": "タʰᵊ˞ーンㇳ゙",
+"lite": "タ˞ーンㇳ゙",
+"sylls": [
+[
+"タʰᵊ˞ーンㇳ゙",
+1
+]
+]
+},
+{
+"word": "hours",
+"arpa": "AW1 ER0 Z",
+"full": "ˈアウアᵊ˞ㇲ゙",
+"lite": "ˈアウア˞ㇲ゙",
+"sylls": [
+[
+"ˈアウ",
+1
+],
+[
+"アᵊ˞ㇲ゙",
+0
+]
+]
+},
+{
+"word": "easy",
+"arpa": "IY1 Z IY0",
+"full": "ˈイーズィ",
+"lite": "ˈイーズィ",
+"sylls": [
+[
+"ˈイー",
+1
+],
+[
+"ズィ",
+0
+]
+]
+},
+{
+"word": "died",
+"arpa": "D AY1 D",
+"full": "ダイㇳ゙",
+"lite": "ダイㇳ゙",
+"sylls": [
+[
+"ダイㇳ゙",
+1
+]
+]
+},
+{
+"word": "longer",
+"arpa": "L AO1 NG G ER0",
+"full": "ˈロˡᵓーンᵑガᵊ˞",
+"lite": "ˈロˡーンᵑガ˞",
+"sylls": [
+[
+"ˈロˡᵓーンᵑ",
+1
+],
+[
+"ガᵊ˞",
+0
+]
+]
+},
+{
+"word": "became",
+"arpa": "B IH0 K EY1 M",
+"full": "ビᶦˈケʰイㇺ",
+"lite": "ビˈケイㇺ",
+"sylls": [
+[
+"ビᶦ",
+0
+],
+[
+"ˈケʰイㇺ",
+1
+]
+]
+},
+{
+"word": "chance",
+"arpa": "CH AE1 N S",
+"full": "チʰャ𐞃ンㇲ",
+"lite": "チャンㇲ",
+"sylls": [
+[
+"チʰャ𐞃ンㇲ",
+1
+]
+]
+},
+{
+"word": "seemed",
+"arpa": "S IY1 M D",
+"full": "スィーㇺㇳ゙",
+"lite": "スィーㇺㇳ゙",
+"sylls": [
+[
+"スィーㇺㇳ゙",
+1
+]
+]
+},
+{
+"word": "bus",
+"arpa": "B AH1 S",
+"full": "バᶺㇲ",
+"lite": "バㇲ",
+"sylls": [
+[
+"バᶺㇲ",
+1
+]
+]
+},
+{
+"word": "brother",
+"arpa": "B R AH1 DH ER0",
+"full": "ˈㇷ゙ラʳᶺザᶞᵊ˞",
+"lite": "ˈㇷ゙ラʳザᶞ˞",
+"sylls": [
+[
+"ˈㇷ゙ラʳᶺ",
+1
+],
+[
+"ザᶞᵊ˞",
+0
+]
+]
+},
+{
+"word": "should've",
+"arpa": "SH UH1 D AH0 V",
+"full": "ˈシュᶷラᵊゥ゙",
+"lite": "ˈシュラゥ゙",
+"sylls": [
+[
+"ˈシュᶷ",
+1
+],
+[
+"ラᵊゥ゙",
+0
+]
+]
+},
+{
+"word": "word",
+"arpa": "W ER1 D",
+"full": "ワᵊ˞ーㇳ゙",
+"lite": "ワ˞ーㇳ゙",
+"sylls": [
+[
+"ワᵊ˞ーㇳ゙",
+1
+]
+]
+},
+{
+"word": "watch",
+"arpa": "W AA1 CH",
+"full": "ワᵅーチ̯",
+"lite": "ワーチ̯",
+"sylls": [
+[
+"ワᵅーチ̯",
+1
+]
+]
+},
+{
+"word": "you'd",
+"arpa": "Y UW1 D",
+"full": "ユーㇳ゙",
+"lite": "ユーㇳ゙",
+"sylls": [
+[
+"ユーㇳ゙",
+1
+]
+]
+},
+{
+"word": "answer",
+"arpa": "AE1 N S ER0",
+"full": "ˈア𐞃ンサᵊ˞",
+"lite": "ˈアンサ˞",
+"sylls": [
+[
+"ˈア𐞃ン",
+1
+],
+[
+"サᵊ˞",
+0
+]
+]
+},
+{
+"word": "start",
+"arpa": "S T AA1 R T",
+"full": "ㇲタᵅ˞ーㇳ",
+"lite": "ㇲタ˞ーㇳ",
+"sylls": [
+[
+"ㇲタᵅ˞ーㇳ",
+1
+]
+]
+},
+{
+"word": "ran",
+"arpa": "R AE1 N",
+"full": "ラʳ𐞃ン",
+"lite": "ラʳン",
+"sylls": [
+[
+"ラʳ𐞃ン",
+1
+]
+]
+},
+{
+"word": "makes",
+"arpa": "M EY1 K S",
+"full": "メイㇰㇲ",
+"lite": "メイㇰㇲ",
+"sylls": [
+[
+"メイㇰㇲ",
+1
+]
+]
+},
+{
+"word": "office",
+"arpa": "AO1 F IH0 S",
+"full": "ˈオᵓーフィᶦㇲ",
+"lite": "ˈオーフィㇲ",
+"sylls": [
+[
+"ˈオᵓー",
+1
+],
+[
+"フィᶦㇲ",
+0
+]
+]
+},
+{
+"word": "meeting",
+"arpa": "M IY1 T IH0 NG",
+"full": "ˈミーリᶦンᵑ",
+"lite": "ˈミーリンᵑ",
+"sylls": [
+[
+"ˈミー",
+1
+],
+[
+"リᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "hurt",
+"arpa": "HH ER1 T",
+"full": "ハᵊ˞ーㇳ",
+"lite": "ハ˞ーㇳ",
+"sylls": [
+[
+"ハᵊ˞ーㇳ",
+1
+]
+]
+},
+{
+"word": "train",
+"arpa": "T R EY1 N",
+"full": "ㇳʰレʳイン",
+"lite": "ㇳレʳイン",
+"sylls": [
+[
+"ㇳʰレʳイン",
+1
+]
+]
+},
+{
+"word": "nobody",
+"arpa": "N OW1 B AA2 D IY2",
+"full": "ˈノウバᵅーディー",
+"lite": "ˈノウバーディー",
+"sylls": [
+[
+"ˈノウ",
+1
+],
+[
+"バᵅー",
+2
+],
+[
+"ディー",
+2
+]
+]
+},
+{
+"word": "weren't",
+"arpa": "W ER1 AH0 N T",
+"full": "ˈワᵊ˞ーアᵊンㇳ",
+"lite": "ˈワ˞ーアンㇳ",
+"sylls": [
+[
+"ˈワᵊ˞ー",
+1
+],
+[
+"アᵊンㇳ",
+0
+]
+]
+},
+{
+"word": "we've",
+"arpa": "W IY1 V",
+"full": "ウィーゥ゙",
+"lite": "ウィーゥ゙",
+"sylls": [
+[
+"ウィーゥ゙",
+1
+]
+]
+},
+{
+"word": "behind",
+"arpa": "B IH0 HH AY1 N D",
+"full": "ビᶦˈハインㇳ゙",
+"lite": "ビˈハインㇳ゙",
+"sylls": [
+[
+"ビᶦ",
+0
+],
+[
+"ˈハインㇳ゙",
+1
+]
+]
+},
+{
+"word": "usually",
+"arpa": "Y UW1 ZH AH0 W AH0 L IY0",
+"full": "ˈユージャᵊワᵊリˡ",
+"lite": "ˈユージャワリˡ",
+"sylls": [
+[
+"ˈユー",
+1
+],
+[
+"ジャᵊ",
+0
+],
+[
+"ワᵊ",
+0
+],
+[
+"リˡ",
+0
+]
+]
+},
+{
+"word": "outside",
+"arpa": "AW1 T S AY1 D",
+"full": "ˈアウㇳˈサイㇳ゙",
+"lite": "ˈアウㇳˈサイㇳ゙",
+"sylls": [
+[
+"ˈアウㇳ",
+1
+],
+[
+"ˈサイㇳ゙",
+1
+]
+]
+},
+{
+"word": "against",
+"arpa": "AH0 G EH1 N S T",
+"full": "アᵊˈゲンㇲㇳ",
+"lite": "アˈゲンㇲㇳ",
+"sylls": [
+[
+"アᵊ",
+0
+],
+[
+"ˈゲンㇲㇳ",
+1
+]
+]
+},
+{
+"word": "making",
+"arpa": "M EY1 K IH0 NG",
+"full": "ˈメイキᶦンᵑ",
+"lite": "ˈメイキンᵑ",
+"sylls": [
+[
+"ˈメイ",
+1
+],
+[
+"キᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "god",
+"arpa": "G AA1 D",
+"full": "ガᵅーㇳ゙",
+"lite": "ガーㇳ゙",
+"sylls": [
+[
+"ガᵅーㇳ゙",
+1
+]
+]
+},
+{
+"word": "head",
+"arpa": "HH EH1 D",
+"full": "ヘㇳ゙",
+"lite": "ヘㇳ゙",
+"sylls": [
+[
+"ヘㇳ゙",
+1
+]
+]
+},
+{
+"word": "lived",
+"arpa": "L IH1 V D",
+"full": "リˡᶦゥ゙ㇳ゙",
+"lite": "リˡゥ゙ㇳ゙",
+"sylls": [
+[
+"リˡᶦゥ゙ㇳ゙",
+1
+]
+]
+},
+{
+"word": "themselves",
+"arpa": "DH EH0 M S EH1 L V Z",
+"full": "ゼᶞㇺˈセゥˡゥ゙ㇲ゙",
+"lite": "ゼᶞㇺˈセゥˡゥ゙ㇲ゙",
+"sylls": [
+[
+"ゼᶞㇺ",
+0
+],
+[
+"ˈセゥˡゥ゙ㇲ゙",
+1
+]
+]
+},
+{
+"word": "dinner",
+"arpa": "D IH1 N ER0",
+"full": "ˈディᶦナᵊ˞",
+"lite": "ˈディナ˞",
+"sylls": [
+[
+"ˈディᶦ",
+1
+],
+[
+"ナᵊ˞",
+0
+]
+]
+},
+{
+"word": "cat",
+"arpa": "K AE1 T",
+"full": "カʰ𐞃ㇳ",
+"lite": "カㇳ",
+"sylls": [
+[
+"カʰ𐞃ㇳ",
+1
+]
+]
+},
+{
+"word": "surprised",
+"arpa": "S ER0 P R AY1 Z D",
+"full": "サᵊ˞ˈㇷ゚ʰラʳイㇲ゙ㇳ゙",
+"lite": "サ˞ˈㇷ゚ラʳイㇲ゙ㇳ゙",
+"sylls": [
+[
+"サᵊ˞",
+0
+],
+[
+"ˈㇷ゚ʰラʳイㇲ゙ㇳ゙",
+1
+]
+]
+},
+{
+"word": "whole",
+"arpa": "HH OW1 L",
+"full": "ホウゥˡ",
+"lite": "ホウゥˡ",
+"sylls": [
+[
+"ホウゥˡ",
+1
+]
+]
+},
+{
+"word": "son",
+"arpa": "S AH1 N",
+"full": "サᶺン",
+"lite": "サン",
+"sylls": [
+[
+"サᶺン",
+1
+]
+]
+},
+{
+"word": "question",
+"arpa": "K W EH1 S CH AH0 N",
+"full": "ˈㇰʰウェㇲチャᵊン",
+"lite": "ˈㇰウェㇲチャン",
+"sylls": [
+[
+"ˈㇰʰウェㇲ",
+1
+],
+[
+"チャᵊン",
+0
+]
+]
+},
+{
+"word": "everybody",
+"arpa": "EH1 V R IY0 B AA2 D IY0",
+"full": "ˈエゥ゙リʳバᵅーリ",
+"lite": "ˈエゥ゙リʳバーリ",
+"sylls": [
+[
+"ˈエゥ゙",
+1
+],
+[
+"リʳ",
+0
+],
+[
+"バᵅー",
+2
+],
+[
+"リ",
+0
+]
+]
+},
+{
+"word": "class",
+"arpa": "K L AE1 S",
+"full": "ㇰʰラˡ𐞃ㇲ",
+"lite": "ㇰラˡㇲ",
+"sylls": [
+[
+"ㇰʰラˡ𐞃ㇲ",
+1
+]
+]
+},
+{
+"word": "turn",
+"arpa": "T ER1 N",
+"full": "タʰᵊ˞ーン",
+"lite": "タ˞ーン",
+"sylls": [
+[
+"タʰᵊ˞ーン",
+1
+]
+]
+},
+{
+"word": "music",
+"arpa": "M Y UW1 Z IH0 K",
+"full": "ˈミューズィᶦㇰ",
+"lite": "ˈミューズィㇰ",
+"sylls": [
+[
+"ˈミュー",
+1
+],
+[
+"ズィᶦㇰ",
+0
+]
+]
+},
+{
+"word": "visit",
+"arpa": "V IH1 Z IH0 T",
+"full": "ˈヴィᶦズィᶦㇳ",
+"lite": "ˈヴィズィㇳ",
+"sylls": [
+[
+"ˈヴィᶦ",
+1
+],
+[
+"ズィᶦㇳ",
+0
+]
+]
+},
+{
+"word": "wearing",
+"arpa": "W EH1 R IH0 NG",
+"full": "ˈウェリʳᶦンᵑ",
+"lite": "ˈウェリʳンᵑ",
+"sylls": [
+[
+"ˈウェ",
+1
+],
+[
+"リʳᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "maybe",
+"arpa": "M EY1 B IY0",
+"full": "ˈメイビ",
+"lite": "ˈメイビ",
+"sylls": [
+[
+"ˈメイ",
+1
+],
+[
+"ビ",
+0
+]
+]
+},
+{
+"word": "part",
+"arpa": "P AA1 R T",
+"full": "パʰᵅ˞ーㇳ",
+"lite": "パ˞ーㇳ",
+"sylls": [
+[
+"パʰᵅ˞ーㇳ",
+1
+]
+]
+},
+{
+"word": "hair",
+"arpa": "HH EH1 R",
+"full": "ヘ˞ー",
+"lite": "ヘ˞ー",
+"sylls": [
+[
+"ヘ˞ー",
+1
+]
+]
+},
+{
+"word": "walked",
+"arpa": "W AO1 K T",
+"full": "ウォᵓーㇰㇳ",
+"lite": "ウォーㇰㇳ",
+"sylls": [
+[
+"ウォᵓーㇰㇳ",
+1
+]
+]
+},
+{
+"word": "playing",
+"arpa": "P L EY1 IH0 NG",
+"full": "ˈㇷ゚ʰレˡイイᶦンᵑ",
+"lite": "ˈㇷ゚レˡイインᵑ",
+"sylls": [
+[
+"ˈㇷ゚ʰレˡイ",
+1
+],
+[
+"イᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "matter",
+"arpa": "M AE1 T ER0",
+"full": "ˈマ𐞃ラᵊ˞",
+"lite": "ˈマラ˞",
+"sylls": [
+[
+"ˈマ𐞃",
+1
+],
+[
+"ラᵊ˞",
+0
+]
+]
+},
+{
+"word": "child",
+"arpa": "CH AY1 L D",
+"full": "チʰャイゥˡㇳ゙",
+"lite": "チャイゥˡㇳ゙",
+"sylls": [
+[
+"チʰャイゥˡㇳ゙",
+1
+]
+]
+},
+{
+"word": "write",
+"arpa": "R AY1 T",
+"full": "ラʳイㇳ",
+"lite": "ラʳイㇳ",
+"sylls": [
+[
+"ラʳイㇳ",
+1
+]
+]
+},
+{
+"word": "words",
+"arpa": "W ER1 D Z",
+"full": "ワᵊ˞ーヅ̯",
+"lite": "ワ˞ーヅ̯",
+"sylls": [
+[
+"ワᵊ˞ーヅ̯",
+1
+]
+]
+},
+{
+"word": "five",
+"arpa": "F AY1 V",
+"full": "ファイゥ゙",
+"lite": "ファイゥ゙",
+"sylls": [
+[
+"ファイゥ゙",
+1
+]
+]
+},
+{
+"word": "spent",
+"arpa": "S P EH1 N T",
+"full": "ㇲペンㇳ",
+"lite": "ㇲペンㇳ",
+"sylls": [
+[
+"ㇲペンㇳ",
+1
+]
+]
+},
+{
+"word": "sick",
+"arpa": "S IH1 K",
+"full": "スィᶦㇰ",
+"lite": "スィㇰ",
+"sylls": [
+[
+"スィᶦㇰ",
+1
+]
+]
+},
+{
+"word": "light",
+"arpa": "L AY1 T",
+"full": "ラˡイㇳ",
+"lite": "ラˡイㇳ",
+"sylls": [
+[
+"ラˡイㇳ",
+1
+]
+]
+},
+{
+"word": "table",
+"arpa": "T EY1 B AH0 L",
+"full": "ˈテʰイバᵊゥˡ",
+"lite": "ˈテイバゥˡ",
+"sylls": [
+[
+"ˈテʰイ",
+1
+],
+[
+"バᵊゥˡ",
+0
+]
+]
+},
+{
+"word": "eating",
+"arpa": "IY1 T IH0 NG",
+"full": "ˈイーリᶦンᵑ",
+"lite": "ˈイーリンᵑ",
+"sylls": [
+[
+"ˈイー",
+1
+],
+[
+"リᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "boy",
+"arpa": "B OY1",
+"full": "ボᵓイ",
+"lite": "ボイ",
+"sylls": [
+[
+"ボᵓイ",
+1
+]
+]
+},
+{
+"word": "fell",
+"arpa": "F EH1 L",
+"full": "フェゥˡ",
+"lite": "フェゥˡ",
+"sylls": [
+[
+"フェゥˡ",
+1
+]
+]
+},
+{
+"word": "free",
+"arpa": "F R IY1",
+"full": "ㇷリʳー",
+"lite": "ㇷリʳー",
+"sylls": [
+[
+"ㇷリʳー",
+1
+]
+]
+},
+{
+"word": "four",
+"arpa": "F AO1 R",
+"full": "フォᵓ˞ー",
+"lite": "フォ˞ー",
+"sylls": [
+[
+"フォᵓ˞ー",
+1
+]
+]
+},
+{
+"word": "story",
+"arpa": "S T AO1 R IY0",
+"full": "ˈㇲトᵓーリʳ",
+"lite": "ˈㇲトーリʳ",
+"sylls": [
+[
+"ˈㇲトᵓー",
+1
+],
+[
+"リʳ",
+0
+]
+]
+},
+{
+"word": "tonight",
+"arpa": "T AH0 N AY1 T",
+"full": "タʰᵊˈナイㇳ",
+"lite": "タˈナイㇳ",
+"sylls": [
+[
+"タʰᵊ",
+0
+],
+[
+"ˈナイㇳ",
+1
+]
+]
+},
+{
+"word": "finished",
+"arpa": "F IH1 N IH0 SH T",
+"full": "ˈフィᶦニᶦㇱㇳ",
+"lite": "ˈフィニㇱㇳ",
+"sylls": [
+[
+"ˈフィᶦ",
+1
+],
+[
+"ニᶦㇱㇳ",
+0
+]
+]
+},
+{
+"word": "interested",
+"arpa": "IH1 N T R AH0 S T IH0 D",
+"full": "ˈイᶦンㇳラʳᵊㇲティᶦㇳ゙",
+"lite": "ˈインㇳラʳㇲティㇳ゙",
+"sylls": [
+[
+"ˈイᶦン",
+1
+],
+[
+"ㇳラʳᵊ",
+0
+],
+[
+"ㇲティᶦㇳ゙",
+0
+]
+]
+},
+{
+"word": "drive",
+"arpa": "D R AY1 V",
+"full": "ㇳ゙ラʳイゥ゙",
+"lite": "ㇳ゙ラʳイゥ゙",
+"sylls": [
+[
+"ㇳ゙ラʳイゥ゙",
+1
+]
+]
+},
+{
+"word": "number",
+"arpa": "N AH1 M B ER0",
+"full": "ˈナᶺㇺバᵊ˞",
+"lite": "ˈナㇺバ˞",
+"sylls": [
+[
+"ˈナᶺㇺ",
+1
+],
+[
+"バᵊ˞",
+0
+]
+]
+},
+{
+"word": "death",
+"arpa": "D EH1 TH",
+"full": "デㇲᶿ",
+"lite": "デㇲᶿ",
+"sylls": [
+[
+"デㇲᶿ",
+1
+]
+]
+},
+{
+"word": "ate",
+"arpa": "EY1 T",
+"full": "エイㇳ",
+"lite": "エイㇳ",
+"sylls": [
+[
+"エイㇳ",
+1
+]
+]
+},
+{
+"word": "doctor",
+"arpa": "D AA1 K T ER0",
+"full": "ˈダᵅーㇰタᵊ˞",
+"lite": "ˈダーㇰタ˞",
+"sylls": [
+[
+"ˈダᵅーㇰ",
+1
+],
+[
+"タᵊ˞",
+0
+]
+]
+},
+{
+"word": "cannot",
+"arpa": "K AE1 N AA0 T",
+"full": "ˈカʰ𐞃ナᵅㇳ",
+"lite": "ˈカナㇳ",
+"sylls": [
+[
+"ˈカʰ𐞃",
+1
+],
+[
+"ナᵅㇳ",
+0
+]
+]
+},
+{
+"word": "kept",
+"arpa": "K EH1 P T",
+"full": "ケʰㇷ゚ㇳ",
+"lite": "ケㇷ゚ㇳ",
+"sylls": [
+[
+"ケʰㇷ゚ㇳ",
+1
+]
+]
+},
+{
+"word": "forget",
+"arpa": "F ER0 G EH1 T",
+"full": "ファᵊ˞ˈゲㇳ",
+"lite": "ファ˞ˈゲㇳ",
+"sylls": [
+[
+"ファᵊ˞",
+0
+],
+[
+"ˈゲㇳ",
+1
+]
+]
+},
+{
+"word": "sami's",
+"arpa": "S AE1 M IY0 Z",
+"full": "ˈサ𐞃ミㇲ゙",
+"lite": "ˈサミㇲ゙",
+"sylls": [
+[
+"ˈサ𐞃",
+1
+],
+[
+"ミㇲ゙",
+0
+]
+]
+},
+{
+"word": "park",
+"arpa": "P AA1 R K",
+"full": "パʰᵅ˞ーㇰ",
+"lite": "パ˞ーㇰ",
+"sylls": [
+[
+"パʰᵅ˞ーㇰ",
+1
+]
+]
+},
+{
+"word": "town",
+"arpa": "T AW1 N",
+"full": "タʰウン",
+"lite": "タウン",
+"sylls": [
+[
+"タʰウン",
+1
+]
+]
+},
+{
+"word": "front",
+"arpa": "F R AH1 N T",
+"full": "ㇷラʳᶺンㇳ",
+"lite": "ㇷラʳンㇳ",
+"sylls": [
+[
+"ㇷラʳᶺンㇳ",
+1
+]
+]
+},
+{
+"word": "reason",
+"arpa": "R IY1 Z AH0 N",
+"full": "ˈリʳーザᵊン",
+"lite": "ˈリʳーザン",
+"sylls": [
+[
+"ˈリʳー",
+1
+],
+[
+"ザᵊン",
+0
+]
+]
+},
+{
+"word": "later",
+"arpa": "L EY1 T ER0",
+"full": "ˈレˡイラᵊ˞",
+"lite": "ˈレˡイラ˞",
+"sylls": [
+[
+"ˈレˡイ",
+1
+],
+[
+"ラᵊ˞",
+0
+]
+]
+},
+{
+"word": "glad",
+"arpa": "G L AE1 D",
+"full": "ㇰ゙ラˡ𐞃ㇳ゙",
+"lite": "ㇰ゙ラˡㇳ゙",
+"sylls": [
+[
+"ㇰ゙ラˡ𐞃ㇳ゙",
+1
+]
+]
+},
+{
+"word": "angry",
+"arpa": "AE1 NG G R IY0",
+"full": "ˈア𐞃ンᵑㇰ゙リʳ",
+"lite": "ˈアンᵑㇰ゙リʳ",
+"sylls": [
+[
+"ˈア𐞃ンᵑ",
+1
+],
+[
+"ㇰ゙リʳ",
+0
+]
+]
+},
+{
+"word": "during",
+"arpa": "D UH1 R IH0 NG",
+"full": "ˈドゥᶷリʳᶦンᵑ",
+"lite": "ˈドゥリʳンᵑ",
+"sylls": [
+[
+"ˈドゥᶷ",
+1
+],
+[
+"リʳᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "heart",
+"arpa": "HH AA1 R T",
+"full": "ハᵅ˞ーㇳ",
+"lite": "ハ˞ーㇳ",
+"sylls": [
+[
+"ハᵅ˞ーㇳ",
+1
+]
+]
+},
+{
+"word": "men",
+"arpa": "M EH1 N",
+"full": "メン",
+"lite": "メン",
+"sylls": [
+[
+"メン",
+1
+]
+]
+},
+{
+"word": "summer",
+"arpa": "S AH1 M ER0",
+"full": "ˈサᶺマᵊ˞",
+"lite": "ˈサマ˞",
+"sylls": [
+[
+"ˈサᶺ",
+1
+],
+[
+"マᵊ˞",
+0
+]
+]
+},
+{
+"word": "hands",
+"arpa": "HH AE1 N D Z",
+"full": "ハ𐞃ンヅ̯",
+"lite": "ハンヅ̯",
+"sylls": [
+[
+"ハ𐞃ンヅ̯",
+1
+]
+]
+},
+{
+"word": "kids",
+"arpa": "K IH1 D Z",
+"full": "キʰᶦヅ̯",
+"lite": "キヅ̯",
+"sylls": [
+[
+"キʰᶦヅ̯",
+1
+]
+]
+},
+{
+"word": "known",
+"arpa": "N OW1 N",
+"full": "ノウン",
+"lite": "ノウン",
+"sylls": [
+[
+"ノウン",
+1
+]
+]
+},
+{
+"word": "taking",
+"arpa": "T EY1 K IH0 NG",
+"full": "ˈテʰイキᶦンᵑ",
+"lite": "ˈテイキンᵑ",
+"sylls": [
+[
+"ˈテʰイ",
+1
+],
+[
+"キᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "fire",
+"arpa": "F AY1 ER0",
+"full": "ˈファイアᵊ˞",
+"lite": "ˈファイア˞",
+"sylls": [
+[
+"ˈファイ",
+1
+],
+[
+"アᵊ˞",
+0
+]
+]
+},
+{
+"word": "window",
+"arpa": "W IH1 N D OW0",
+"full": "ˈウィᶦンドウ",
+"lite": "ˈウィンドウ",
+"sylls": [
+[
+"ˈウィᶦン",
+1
+],
+[
+"ドウ",
+0
+]
+]
+},
+{
+"word": "run",
+"arpa": "R AH1 N",
+"full": "ラʳᶺン",
+"lite": "ラʳン",
+"sylls": [
+[
+"ラʳᶺン",
+1
+]
+]
+},
+{
+"word": "full",
+"arpa": "F UH1 L",
+"full": "フᶷゥˡ",
+"lite": "フゥˡ",
+"sylls": [
+[
+"フᶷゥˡ",
+1
+]
+]
+},
+{
+"word": "reading",
+"arpa": "R IY1 D IH0 NG",
+"full": "ˈリʳーリᶦンᵑ",
+"lite": "ˈリʳーリンᵑ",
+"sylls": [
+[
+"ˈリʳー",
+1
+],
+[
+"リᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "lunch",
+"arpa": "L AH1 N CH",
+"full": "ラˡᶺンチ̯",
+"lite": "ラˡンチ̯",
+"sylls": [
+[
+"ラˡᶺンチ̯",
+1
+]
+]
+},
+{
+"word": "actually",
+"arpa": "AE1 K CH UW2 AH0 L IY0",
+"full": "ˈア𐞃ㇰチューアᵊリˡ",
+"lite": "ˈアㇰチューアリˡ",
+"sylls": [
+[
+"ˈア𐞃ㇰ",
+1
+],
+[
+"チュー",
+2
+],
+[
+"アᵊ",
+0
+],
+[
+"リˡ",
+0
+]
+]
+},
+{
+"word": "sister",
+"arpa": "S IH1 S T ER0",
+"full": "ˈスィᶦㇲタᵊ˞",
+"lite": "ˈスィㇲタ˞",
+"sylls": [
+[
+"ˈスィᶦ",
+1
+],
+[
+"ㇲタᵊ˞",
+0
+]
+]
+},
+{
+"word": "set",
+"arpa": "S EH1 T",
+"full": "セㇳ",
+"lite": "セㇳ",
+"sylls": [
+[
+"セㇳ",
+1
+]
+]
+},
+{
+"word": "game",
+"arpa": "G EY1 M",
+"full": "ゲイㇺ",
+"lite": "ゲイㇺ",
+"sylls": [
+[
+"ゲイㇺ",
+1
+]
+]
+},
+{
+"word": "company",
+"arpa": "K AH1 M P AH0 N IY2",
+"full": "ˈカʰᶺㇺパᵊニー",
+"lite": "ˈカㇺパニー",
+"sylls": [
+[
+"ˈカʰᶺㇺ",
+1
+],
+[
+"パᵊ",
+0
+],
+[
+"ニー",
+2
+]
+]
+},
+{
+"word": "anybody",
+"arpa": "EH1 N IY0 B AH0 D IY0",
+"full": "ˈエニバᵊリ",
+"lite": "ˈエニバリ",
+"sylls": [
+[
+"ˈエ",
+1
+],
+[
+"ニ",
+0
+],
+[
+"バᵊ",
+0
+],
+[
+"リ",
+0
+]
+]
+},
+{
+"word": "movie",
+"arpa": "M UW1 V IY0",
+"full": "ˈムーヴィ",
+"lite": "ˈムーヴィ",
+"sylls": [
+[
+"ˈムー",
+1
+],
+[
+"ヴィ",
+0
+]
+]
+},
+{
+"word": "letter",
+"arpa": "L EH1 T ER0",
+"full": "ˈレˡラᵊ˞",
+"lite": "ˈレˡラ˞",
+"sylls": [
+[
+"ˈレˡ",
+1
+],
+[
+"ラᵊ˞",
+0
+]
+]
+},
+{
+"word": "minutes",
+"arpa": "M IH1 N AH0 T S",
+"full": "ˈミᶦナᵊツ̯",
+"lite": "ˈミナツ̯",
+"sylls": [
+[
+"ˈミᶦ",
+1
+],
+[
+"ナᵊツ̯",
+0
+]
+]
+},
+{
+"word": "month",
+"arpa": "M AH1 N TH",
+"full": "マᶺンㇲᶿ",
+"lite": "マンㇲᶿ",
+"sylls": [
+[
+"マᶺンㇲᶿ",
+1
+]
+]
+},
+{
+"word": "rain",
+"arpa": "R EY1 N",
+"full": "レʳイン",
+"lite": "レʳイン",
+"sylls": [
+[
+"レʳイン",
+1
+]
+]
+},
+{
+"word": "street",
+"arpa": "S T R IY1 T",
+"full": "ㇲㇳリʳーㇳ",
+"lite": "ㇲㇳリʳーㇳ",
+"sylls": [
+[
+"ㇲㇳリʳーㇳ",
+1
+]
+]
+},
+{
+"word": "broke",
+"arpa": "B R OW1 K",
+"full": "ㇷ゙ロʳウㇰ",
+"lite": "ㇷ゙ロʳウㇰ",
+"sylls": [
+[
+"ㇷ゙ロʳウㇰ",
+1
+]
+]
+},
+{
+"word": "others",
+"arpa": "AH1 DH ER0 Z",
+"full": "ˈアᶺザᶞᵊ˞ㇲ゙",
+"lite": "ˈアザᶞ˞ㇲ゙",
+"sylls": [
+[
+"ˈアᶺ",
+1
+],
+[
+"ザᶞᵊ˞ㇲ゙",
+0
+]
+]
+},
+{
+"word": "afternoon",
+"arpa": "AE2 F T ER0 N UW1 N",
+"full": "ア𐞃ㇷタᵊ˞ˈヌーン",
+"lite": "アㇷタ˞ˈヌーン",
+"sylls": [
+[
+"ア𐞃ㇷ",
+2
+],
+[
+"タᵊ˞",
+0
+],
+[
+"ˈヌーン",
+1
+]
+]
+},
+{
+"word": "began",
+"arpa": "B IH0 G AE1 N",
+"full": "ビᶦˈガ𐞃ン",
+"lite": "ビˈガン",
+"sylls": [
+[
+"ビᶦ",
+0
+],
+[
+"ˈガ𐞃ン",
+1
+]
+]
+},
+{
+"word": "helped",
+"arpa": "HH EH1 L P T",
+"full": "ヘゥˡㇷ゚ㇳ",
+"lite": "ヘゥˡㇷ゚ㇳ",
+"sylls": [
+[
+"ヘゥˡㇷ゚ㇳ",
+1
+]
+]
+},
+{
+"word": "born",
+"arpa": "B AO1 R N",
+"full": "ボᵓ˞ーン",
+"lite": "ボ˞ーン",
+"sylls": [
+[
+"ボᵓ˞ーン",
+1
+]
+]
+},
+{
+"word": "trouble",
+"arpa": "T R AH1 B AH0 L",
+"full": "ˈㇳʰラʳᶺバᵊゥˡ",
+"lite": "ˈㇳラʳバゥˡ",
+"sylls": [
+[
+"ˈㇳʰラʳᶺ",
+1
+],
+[
+"バᵊゥˡ",
+0
+]
+]
+},
+{
+"word": "tree",
+"arpa": "T R IY1",
+"full": "ㇳʰリʳー",
+"lite": "ㇳリʳー",
+"sylls": [
+[
+"ㇳʰリʳー",
+1
+]
+]
+},
+{
+"word": "enjoy",
+"arpa": "EH2 N JH OY1",
+"full": "エンˈジョᵓイ",
+"lite": "エンˈジョイ",
+"sylls": [
+[
+"エン",
+2
+],
+[
+"ˈジョᵓイ",
+1
+]
+]
+},
+{
+"word": "black",
+"arpa": "B L AE1 K",
+"full": "ㇷ゙ラˡ𐞃ㇰ",
+"lite": "ㇷ゙ラˡㇰ",
+"sylls": [
+[
+"ㇷ゙ラˡ𐞃ㇰ",
+1
+]
+]
+},
+{
+"word": "t",
+"arpa": "T IY1",
+"full": "テʰィー",
+"lite": "ティー",
+"sylls": [
+[
+"テʰィー",
+1
+]
+]
+},
+{
+"word": "possible",
+"arpa": "P AA1 S AH0 B AH0 L",
+"full": "ˈパʰᵅーサᵊバᵊゥˡ",
+"lite": "ˈパーサバゥˡ",
+"sylls": [
+[
+"ˈパʰᵅー",
+1
+],
+[
+"サᵊ",
+0
+],
+[
+"バᵊゥˡ",
+0
+]
+]
+},
+{
+"word": "sometimes",
+"arpa": "S AH0 M T AY1 M Z",
+"full": "サᵊㇺˈタʰイㇺㇲ゙",
+"lite": "サㇺˈタイㇺㇲ゙",
+"sylls": [
+[
+"サᵊㇺ",
+0
+],
+[
+"ˈタʰイㇺㇲ゙",
+1
+]
+]
+},
+{
+"word": "red",
+"arpa": "R EH1 D",
+"full": "レʳㇳ゙",
+"lite": "レʳㇳ゙",
+"sylls": [
+[
+"レʳㇳ゙",
+1
+]
+]
+},
+{
+"word": "guy",
+"arpa": "G AY1",
+"full": "ガイ",
+"lite": "ガイ",
+"sylls": [
+[
+"ガイ",
+1
+]
+]
+},
+{
+"word": "killed",
+"arpa": "K IH1 L D",
+"full": "キʰᶦゥˡㇳ゙",
+"lite": "キゥˡㇳ゙",
+"sylls": [
+[
+"キʰᶦゥˡㇳ゙",
+1
+]
+]
+},
+{
+"word": "quickly",
+"arpa": "K W IH1 K L IY0",
+"full": "ˈㇰʰウィᶦㇰリˡ",
+"lite": "ˈㇰウィㇰリˡ",
+"sylls": [
+[
+"ˈㇰʰウィᶦ",
+1
+],
+[
+"ㇰリˡ",
+0
+]
+]
+},
+{
+"word": "hot",
+"arpa": "HH AA1 T",
+"full": "ハᵅーㇳ",
+"lite": "ハーㇳ",
+"sylls": [
+[
+"ハᵅーㇳ",
+1
+]
+]
+},
+{
+"word": "real",
+"arpa": "R IY1 L",
+"full": "リʳーゥˡ",
+"lite": "リʳーゥˡ",
+"sylls": [
+[
+"リʳーゥˡ",
+1
+]
+]
+},
+{
+"word": "hate",
+"arpa": "HH EY1 T",
+"full": "ヘイㇳ",
+"lite": "ヘイㇳ",
+"sylls": [
+[
+"ヘイㇳ",
+1
+]
+]
+},
+{
+"word": "mean",
+"arpa": "M IY1 N",
+"full": "ミーン",
+"lite": "ミーン",
+"sylls": [
+[
+"ミーン",
+1
+]
+]
+},
+{
+"word": "liked",
+"arpa": "L AY1 K T",
+"full": "ラˡイㇰㇳ",
+"lite": "ラˡイㇰㇳ",
+"sylls": [
+[
+"ラˡイㇰㇳ",
+1
+]
+]
+},
+{
+"word": "exactly",
+"arpa": "IH0 G Z AE1 K T L IY0",
+"full": "イᶦㇰ゙ˈザ𐞃ㇰㇳリˡ",
+"lite": "イㇰ゙ˈザㇰㇳリˡ",
+"sylls": [
+[
+"イᶦㇰ゙",
+0
+],
+[
+"ˈザ𐞃ㇰㇳ",
+1
+],
+[
+"リˡ",
+0
+]
+]
+},
+{
+"word": "sat",
+"arpa": "S AE1 T",
+"full": "サ𐞃ㇳ",
+"lite": "サㇳ",
+"sylls": [
+[
+"サ𐞃ㇳ",
+1
+]
+]
+},
+{
+"word": "she'd",
+"arpa": "SH IY1 D",
+"full": "シーㇳ゙",
+"lite": "シーㇳ゙",
+"sylls": [
+[
+"シーㇳ゙",
+1
+]
+]
+},
+{
+"word": "war",
+"arpa": "W AO1 R",
+"full": "ウォᵓ˞ー",
+"lite": "ウォ˞ー",
+"sylls": [
+[
+"ウォᵓ˞ー",
+1
+]
+]
+},
+{
+"word": "brought",
+"arpa": "B R AO1 T",
+"full": "ㇷ゙ロʳᵓーㇳ",
+"lite": "ㇷ゙ロʳーㇳ",
+"sylls": [
+[
+"ㇷ゙ロʳᵓーㇳ",
+1
+]
+]
+},
+{
+"word": "goes",
+"arpa": "G OW1 Z",
+"full": "ゴウㇲ゙",
+"lite": "ゴウㇲ゙",
+"sylls": [
+[
+"ゴウㇲ゙",
+1
+]
+]
+},
+{
+"word": "women",
+"arpa": "W IH1 M AH0 N",
+"full": "ˈウィᶦマᵊン",
+"lite": "ˈウィマン",
+"sylls": [
+[
+"ˈウィᶦ",
+1
+],
+[
+"マᵊン",
+0
+]
+]
+},
+{
+"word": "fast",
+"arpa": "F AE1 S T",
+"full": "ファ𐞃ㇲㇳ",
+"lite": "ファㇲㇳ",
+"sylls": [
+[
+"ファ𐞃ㇲㇳ",
+1
+]
+]
+},
+{
+"word": "inside",
+"arpa": "IH2 N S AY1 D",
+"full": "イᶦンˈサイㇳ゙",
+"lite": "インˈサイㇳ゙",
+"sylls": [
+[
+"イᶦン",
+2
+],
+[
+"ˈサイㇳ゙",
+1
+]
+]
+},
+{
+"word": "arrived",
+"arpa": "ER0 AY1 V D",
+"full": "アᵊ˞ˈアイゥ゙ㇳ゙",
+"lite": "ア˞ˈアイゥ゙ㇳ゙",
+"sylls": [
+[
+"アᵊ˞",
+0
+],
+[
+"ˈアイゥ゙ㇳ゙",
+1
+]
+]
+},
+{
+"word": "station",
+"arpa": "S T EY1 SH AH0 N",
+"full": "ˈㇲテイシャᵊン",
+"lite": "ˈㇲテイシャン",
+"sylls": [
+[
+"ˈㇲテイ",
+1
+],
+[
+"シャᵊン",
+0
+]
+]
+},
+{
+"word": "students",
+"arpa": "S T UW1 D AH0 N T S",
+"full": "ˈㇲトゥーダᵊンツ̯",
+"lite": "ˈㇲトゥーダンツ̯",
+"sylls": [
+[
+"ˈㇲトゥー",
+1
+],
+[
+"ダᵊンツ̯",
+0
+]
+]
+},
+{
+"word": "bring",
+"arpa": "B R IH1 NG",
+"full": "ㇷ゙リʳᶦンᵑ",
+"lite": "ㇷ゙リʳンᵑ",
+"sylls": [
+[
+"ㇷ゙リʳᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "business",
+"arpa": "B IH1 Z N AH0 S",
+"full": "ˈビᶦㇲ゙ナᵊㇲ",
+"lite": "ˈビㇲ゙ナㇲ",
+"sylls": [
+[
+"ˈビᶦㇲ゙",
+1
+],
+[
+"ナᵊㇲ",
+0
+]
+]
+},
+{
+"word": "team",
+"arpa": "T IY1 M",
+"full": "テʰィーㇺ",
+"lite": "ティーㇺ",
+"sylls": [
+[
+"テʰィーㇺ",
+1
+]
+]
+},
+{
+"word": "stayed",
+"arpa": "S T EY1 D",
+"full": "ㇲテイㇳ゙",
+"lite": "ㇲテイㇳ゙",
+"sylls": [
+[
+"ㇲテイㇳ゙",
+1
+]
+]
+},
+{
+"word": "feeling",
+"arpa": "F IY1 L IH0 NG",
+"full": "ˈフィーリˡᶦンᵑ",
+"lite": "ˈフィーリˡンᵑ",
+"sylls": [
+[
+"ˈフィー",
+1
+],
+[
+"リˡᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "stopped",
+"arpa": "S T AA1 P T",
+"full": "ㇲタᵅーㇷ゚ㇳ",
+"lite": "ㇲターㇷ゚ㇳ",
+"sylls": [
+[
+"ㇲタᵅーㇷ゚ㇳ",
+1
+]
+]
+},
+{
+"word": "move",
+"arpa": "M UW1 V",
+"full": "ムーゥ゙",
+"lite": "ムーゥ゙",
+"sylls": [
+[
+"ムーゥ゙",
+1
+]
+]
+},
+{
+"word": "problems",
+"arpa": "P R AA1 B L AH0 M Z",
+"full": "ˈㇷ゚ʰラʳᵅーㇷ゙ラˡᵊㇺㇲ゙",
+"lite": "ˈㇷ゚ラʳーㇷ゙ラˡㇺㇲ゙",
+"sylls": [
+[
+"ˈㇷ゚ʰラʳᵅー",
+1
+],
+[
+"ㇷ゙ラˡᵊㇺㇲ゙",
+0
+]
+]
+},
+{
+"word": "they'd",
+"arpa": "DH EY1 D",
+"full": "ゼᶞイㇳ゙",
+"lite": "ゼᶞイㇳ゙",
+"sylls": [
+[
+"ゼᶞイㇳ゙",
+1
+]
+]
+},
+{
+"word": "algiers",
+"arpa": "AE0 L JH IH1 R Z",
+"full": "ア𐞃ゥˡˈジᶦ˞ーㇲ゙",
+"lite": "アゥˡˈジ˞ーㇲ゙",
+"sylls": [
+[
+"ア𐞃ゥˡ",
+0
+],
+[
+"ˈジᶦ˞ーㇲ゙",
+1
+]
+]
+},
+{
+"word": "works",
+"arpa": "W ER1 K S",
+"full": "ワᵊ˞ーㇰㇲ",
+"lite": "ワ˞ーㇰㇲ",
+"sylls": [
+[
+"ワᵊ˞ーㇰㇲ",
+1
+]
+]
+},
+{
+"word": "trust",
+"arpa": "T R AH1 S T",
+"full": "ㇳʰラʳᶺㇲㇳ",
+"lite": "ㇳラʳㇲㇳ",
+"sylls": [
+[
+"ㇳʰラʳᶺㇲㇳ",
+1
+]
+]
+},
+{
+"word": "half",
+"arpa": "HH AE1 F",
+"full": "ハ𐞃ㇷ",
+"lite": "ハㇷ",
+"sylls": [
+[
+"ハ𐞃ㇷ",
+1
+]
+]
+},
+{
+"word": "comes",
+"arpa": "K AH1 M Z",
+"full": "カʰᶺㇺㇲ゙",
+"lite": "カㇺㇲ゙",
+"sylls": [
+[
+"カʰᶺㇺㇲ゙",
+1
+]
+]
+},
+{
+"word": "earth",
+"arpa": "ER1 TH",
+"full": "アᵊ˞ーㇲᶿ",
+"lite": "ア˞ーㇲᶿ",
+"sylls": [
+[
+"アᵊ˞ーㇲᶿ",
+1
+]
+]
+},
+{
+"word": "thirty",
+"arpa": "TH ER1 D IY2",
+"full": "ˈサᶿᵊ˞ーディー",
+"lite": "ˈサᶿ˞ーディー",
+"sylls": [
+[
+"ˈサᶿᵊ˞ー",
+1
+],
+[
+"ディー",
+2
+]
+]
+},
+{
+"word": "promised",
+"arpa": "P R AA1 M AH0 S T",
+"full": "ˈㇷ゚ʰラʳᵅーマᵊㇲㇳ",
+"lite": "ˈㇷ゚ラʳーマㇲㇳ",
+"sylls": [
+[
+"ˈㇷ゚ʰラʳᵅー",
+1
+],
+[
+"マᵊㇲㇳ",
+0
+]
+]
+},
+{
+"word": "dead",
+"arpa": "D EH1 D",
+"full": "デㇳ゙",
+"lite": "デㇳ゙",
+"sylls": [
+[
+"デㇳ゙",
+1
+]
+]
+},
+{
+"word": "ten",
+"arpa": "T EH1 N",
+"full": "テʰン",
+"lite": "テン",
+"sylls": [
+[
+"テʰン",
+1
+]
+]
+},
+{
+"word": "large",
+"arpa": "L AA1 R JH",
+"full": "ラˡᵅ˞ージ̯",
+"lite": "ラˡ˞ージ̯",
+"sylls": [
+[
+"ラˡᵅ˞ージ̯",
+1
+]
+]
+},
+{
+"word": "talked",
+"arpa": "T AO1 K T",
+"full": "トʰᵓーㇰㇳ",
+"lite": "トーㇰㇳ",
+"sylls": [
+[
+"トʰᵓーㇰㇳ",
+1
+]
+]
+},
+{
+"word": "gets",
+"arpa": "G EH1 T S",
+"full": "ゲツ̯",
+"lite": "ゲツ̯",
+"sylls": [
+[
+"ゲツ̯",
+1
+]
+]
+},
+{
+"word": "computer",
+"arpa": "K AH0 M P Y UW1 T ER0",
+"full": "カʰᵊㇺˈピʰューラᵊ˞",
+"lite": "カㇺˈピューラ˞",
+"sylls": [
+[
+"カʰᵊㇺ",
+0
+],
+[
+"ˈピʰュー",
+1
+],
+[
+"ラᵊ˞",
+0
+]
+]
+},
+{
+"word": "he'll",
+"arpa": "HH IY1 L",
+"full": "ヒーゥˡ",
+"lite": "ヒーゥˡ",
+"sylls": [
+[
+"ヒーゥˡ",
+1
+]
+]
+},
+{
+"word": "questions",
+"arpa": "K W EH1 S CH AH0 N Z",
+"full": "ˈㇰʰウェㇲチャᵊンㇲ゙",
+"lite": "ˈㇰウェㇲチャンㇲ゙",
+"sylls": [
+[
+"ˈㇰʰウェㇲ",
+1
+],
+[
+"チャᵊンㇲ゙",
+0
+]
+]
+},
+{
+"word": "several",
+"arpa": "S EH1 V R AH0 L",
+"full": "ˈセゥ゙ラʳᵊゥˡ",
+"lite": "ˈセゥ゙ラʳゥˡ",
+"sylls": [
+[
+"ˈセゥ゙",
+1
+],
+[
+"ラʳᵊゥˡ",
+0
+]
+]
+},
+{
+"word": "ok",
+"arpa": "OW1 K EY1",
+"full": "ˈオウˈケʰイ",
+"lite": "ˈオウˈケイ",
+"sylls": [
+[
+"ˈオウ",
+1
+],
+[
+"ˈケʰイ",
+1
+]
+]
+},
+{
+"word": "paid",
+"arpa": "P EY1 D",
+"full": "ペʰイㇳ゙",
+"lite": "ペイㇳ゙",
+"sylls": [
+[
+"ペʰイㇳ゙",
+1
+]
+]
+},
+{
+"word": "picture",
+"arpa": "P IH1 K CH ER0",
+"full": "ˈピʰᶦㇰチャᵊ˞",
+"lite": "ˈピㇰチャ˞",
+"sylls": [
+[
+"ˈピʰᶦㇰ",
+1
+],
+[
+"チャᵊ˞",
+0
+]
+]
+},
+{
+"word": "white",
+"arpa": "W AY1 T",
+"full": "ワイㇳ",
+"lite": "ワイㇳ",
+"sylls": [
+[
+"ワイㇳ",
+1
+]
+]
+},
+{
+"word": "sitting",
+"arpa": "S IH1 T IH0 NG",
+"full": "ˈスィᶦリᶦンᵑ",
+"lite": "ˈスィリンᵑ",
+"sylls": [
+[
+"ˈスィᶦ",
+1
+],
+[
+"リᶦンᵑ",
+0
+]
+]
+},
+{
+"word": "near",
+"arpa": "N IH1 R",
+"full": "ニᶦ˞ー",
+"lite": "ニ˞ー",
+"sylls": [
+[
+"ニᶦ˞ー",
+1
+]
+]
+},
+{
+"word": "worked",
+"arpa": "W ER1 K T",
+"full": "ワᵊ˞ーㇰㇳ",
+"lite": "ワ˞ーㇰㇳ",
+"sylls": [
+[
+"ワᵊ˞ーㇰㇳ",
+1
+]
+]
+},
+{
+"word": "hospital",
+"arpa": "HH AA1 S P IH2 T AH0 L",
+"full": "ˈハᵅーㇲピᶦラᵊゥˡ",
+"lite": "ˈハーㇲピラゥˡ",
+"sylls": [
+[
+"ˈハᵅー",
+1
+],
+[
+"ㇲピᶦ",
+2
+],
+[
+"ラᵊゥˡ",
+0
+]
+]
+},
+{
+"word": "rich",
+"arpa": "R IH1 CH",
+"full": "リʳᶦチ̯",
+"lite": "リʳチ̯",
+"sylls": [
+[
+"リʳᶦチ̯",
+1
+]
+]
+},
+{
+"word": "swim",
+"arpa": "S W IH1 M",
+"full": "ㇲウィᶦㇺ",
+"lite": "ㇲウィㇺ",
+"sylls": [
+[
+"ㇲウィᶦㇺ",
+1
+]
+]
+},
+{
+"word": "along",
+"arpa": "AH0 L AO1 NG",
+"full": "アᵊˈロˡᵓーンᵑ",
+"lite": "アˈロˡーンᵑ",
+"sylls": [
+[
+"アᵊ",
+0
+],
+[
+"ˈロˡᵓーンᵑ",
+1
+]
+]
+}
+],
+"sentences": [
+{
+"sentence": "Tom said Mary isn't mad.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "said",
+"prep": "",
+"syllables": [
+[
+"セㇳ゙",
+2
+]
+]
+},
+{
+"word": "Mary",
+"prep": "",
+"syllables": [
+[
+"メ",
+2
+],
+[
+"リʳ",
+1
+]
+]
+},
+{
+"word": "isn't",
+"prep": "",
+"syllables": [
+[
+"イᶦ",
+2
+],
+[
+"ザᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "mad",
+"prep": "",
+"syllables": [
+[
+"マ𐞃ㇳ゙",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Tom walked through the market.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "walked",
+"prep": "",
+"syllables": [
+[
+"ウォᵓーㇰㇳ",
+2
+]
+]
+},
+{
+"word": "through",
+"prep": "",
+"syllables": [
+[
+"ㇲᶿルʳー",
+2
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "market",
+"prep": "",
+"syllables": [
+[
+"マᵅ˞ー",
+3
+],
+[
+"カᵊㇳ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Sami is a doctor.",
+"words": [
+{
+"word": "Sami",
+"prep": "",
+"syllables": [
+[
+"サ𐞃",
+2
+],
+[
+"ミ",
+1
+]
+]
+},
+{
+"word": "is",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "doctor",
+"prep": "",
+"syllables": [
+[
+"ダᵅーㇰ",
+3
+],
+[
+"タᵊ˞",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Can you please stop kicking the back of my seat?",
+"words": [
+{
+"word": "Can",
+"prep": "",
+"syllables": [
+[
+"カᵊン",
+1
+]
+]
+},
+{
+"word": "you",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "please",
+"prep": "",
+"syllables": [
+[
+"ㇷ゚ʰリˡーㇲ゙",
+2
+]
+]
+},
+{
+"word": "stop",
+"prep": "",
+"syllables": [
+[
+"ㇲタᵅーㇷ゚",
+2
+]
+]
+},
+{
+"word": "kicking",
+"prep": "",
+"syllables": [
+[
+"キʰᶦ",
+2
+],
+[
+"キᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "back",
+"prep": "",
+"syllables": [
+[
+"バ𐞃ㇰ",
+2
+]
+]
+},
+{
+"word": "of",
+"prep": "",
+"syllables": [
+[
+"アᵊゥ゙",
+1
+]
+]
+},
+{
+"word": "my",
+"prep": "",
+"syllables": [
+[
+"マイ",
+1
+]
+]
+},
+{
+"word": "seat",
+"prep": "",
+"syllables": [
+[
+"スィーㇳ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "He made us work till late at night.",
+"words": [
+{
+"word": "He",
+"prep": "",
+"syllables": [
+[
+"ヒ",
+1
+]
+]
+},
+{
+"word": "made",
+"prep": "",
+"syllables": [
+[
+"メイㇳ゙",
+2
+]
+]
+},
+{
+"word": "us",
+"prep": "",
+"syllables": [
+[
+"アᵊㇲ",
+1
+]
+]
+},
+{
+"word": "work",
+"prep": "",
+"syllables": [
+[
+"ワᵊ˞ーㇰ",
+2
+]
+]
+},
+{
+"word": "till",
+"prep": "",
+"syllables": [
+[
+"テʰィᶦゥˡ",
+2
+]
+]
+},
+{
+"word": "late",
+"prep": "ネ",
+"syllables": [
+[
+"レˡイㇳ",
+2
+]
+]
+},
+{
+"word": "at",
+"prep": "",
+"syllables": [
+[
+"アᵊㇳ",
+1
+]
+]
+},
+{
+"word": "night",
+"prep": "",
+"syllables": [
+[
+"ナイㇳ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Jimmy insisted that I take him to the zoo.",
+"words": [
+{
+"word": "Jimmy",
+"prep": "",
+"syllables": [
+[
+"ジᶦ",
+2
+],
+[
+"ミ",
+1
+]
+]
+},
+{
+"word": "insisted",
+"prep": "",
+"syllables": [
+[
+"イᶦン",
+1
+],
+[
+"スィᶦ",
+2
+],
+[
+"ㇲタᵊㇳ゙",
+1
+]
+]
+},
+{
+"word": "that",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊㇳ",
+1
+]
+]
+},
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "take",
+"prep": "",
+"syllables": [
+[
+"テʰイㇰ",
+2
+]
+]
+},
+{
+"word": "him",
+"prep": "",
+"syllables": [
+[
+"イᶦㇺ",
+1
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "zoo",
+"prep": "",
+"syllables": [
+[
+"ズー",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "He ordered some food.",
+"words": [
+{
+"word": "He",
+"prep": "",
+"syllables": [
+[
+"ヒ",
+1
+]
+]
+},
+{
+"word": "ordered",
+"prep": "",
+"syllables": [
+[
+"オᵓ˞ー",
+2
+],
+[
+"ラᵊ˞ㇳ゙",
+1
+]
+]
+},
+{
+"word": "some",
+"prep": "",
+"syllables": [
+[
+"サᶺㇺ",
+2
+]
+]
+},
+{
+"word": "food",
+"prep": "",
+"syllables": [
+[
+"フーㇳ゙",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "I got a text message in French.",
+"words": [
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "got",
+"prep": "",
+"syllables": [
+[
+"ガᵅーㇳ",
+2
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "text",
+"prep": "",
+"syllables": [
+[
+"テʰㇰㇲㇳ",
+2
+]
+]
+},
+{
+"word": "message",
+"prep": "",
+"syllables": [
+[
+"メ",
+2
+],
+[
+"サᵊジ̯",
+1
+]
+]
+},
+{
+"word": "in",
+"prep": "",
+"syllables": [
+[
+"イᶦン",
+1
+]
+]
+},
+{
+"word": "French",
+"prep": "",
+"syllables": [
+[
+"ㇷレʳンチ̯",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Wait for me in the meeting room.",
+"words": [
+{
+"word": "Wait",
+"prep": "",
+"syllables": [
+[
+"ウェイㇳ",
+2
+]
+]
+},
+{
+"word": "for",
+"prep": "",
+"syllables": [
+[
+"ファᵊ˞",
+1
+]
+]
+},
+{
+"word": "me",
+"prep": "",
+"syllables": [
+[
+"ミ",
+1
+]
+]
+},
+{
+"word": "in",
+"prep": "",
+"syllables": [
+[
+"イᶦン",
+1
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "meeting",
+"prep": "",
+"syllables": [
+[
+"ミー",
+2
+],
+[
+"リᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "room",
+"prep": "ウ",
+"syllables": [
+[
+"ルʳーㇺ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "I think Tom and Mary have done this before.",
+"words": [
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "think",
+"prep": "",
+"syllables": [
+[
+"スᶿィᶦンᵑㇰ",
+2
+]
+]
+},
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "and",
+"prep": "",
+"syllables": [
+[
+"アᵊン",
+1
+]
+]
+},
+{
+"word": "Mary",
+"prep": "",
+"syllables": [
+[
+"メ",
+2
+],
+[
+"リʳ",
+1
+]
+]
+},
+{
+"word": "have",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃ゥ゙",
+2
+]
+]
+},
+{
+"word": "done",
+"prep": "",
+"syllables": [
+[
+"ダᶺン",
+2
+]
+]
+},
+{
+"word": "this",
+"prep": "",
+"syllables": [
+[
+"ズᶞィᶦㇲ",
+2
+]
+]
+},
+{
+"word": "before",
+"prep": "",
+"syllables": [
+[
+"ビᶦ",
+1
+],
+[
+"フォᵓ˞ー",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "The police couldn't find Tom.",
+"words": [
+{
+"word": "The",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "police",
+"prep": "",
+"syllables": [
+[
+"パʰᵊ",
+1
+],
+[
+"リˡーㇲ",
+2
+]
+]
+},
+{
+"word": "couldn't",
+"prep": "",
+"syllables": [
+[
+"クʰᶷ",
+2
+],
+[
+"ダᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "find",
+"prep": "",
+"syllables": [
+[
+"ファインㇳ゙",
+2
+]
+]
+},
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "She will be happy when she gets married.",
+"words": [
+{
+"word": "She",
+"prep": "",
+"syllables": [
+[
+"シ",
+1
+]
+]
+},
+{
+"word": "will",
+"prep": "",
+"syllables": [
+[
+"ワᵊゥˡ",
+1
+]
+]
+},
+{
+"word": "be",
+"prep": "",
+"syllables": [
+[
+"ビ",
+1
+]
+]
+},
+{
+"word": "happy",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃",
+2
+],
+[
+"ピ",
+1
+]
+]
+},
+{
+"word": "when",
+"prep": "",
+"syllables": [
+[
+"ウェン",
+2
+]
+]
+},
+{
+"word": "she",
+"prep": "",
+"syllables": [
+[
+"シ",
+1
+]
+]
+},
+{
+"word": "gets",
+"prep": "",
+"syllables": [
+[
+"ゲツ̯",
+2
+]
+]
+},
+{
+"word": "married",
+"prep": "",
+"syllables": [
+[
+"メ",
+3
+],
+[
+"リʳㇳ゙",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Tom is a highly sensitive child.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "is",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "highly",
+"prep": "",
+"syllables": [
+[
+"ハイ",
+2
+],
+[
+"リˡ",
+1
+]
+]
+},
+{
+"word": "sensitive",
+"prep": "",
+"syllables": [
+[
+"セン",
+2
+],
+[
+"サᵊ",
+1
+],
+[
+"リᶦゥ゙",
+1
+]
+]
+},
+{
+"word": "child",
+"prep": "",
+"syllables": [
+[
+"チʰャイゥˡㇳ゙",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Why not just say no to her?",
+"words": [
+{
+"word": "Why",
+"prep": "",
+"syllables": [
+[
+"ワイ",
+2
+]
+]
+},
+{
+"word": "not",
+"prep": "",
+"syllables": [
+[
+"ナᵅーㇳ",
+2
+]
+]
+},
+{
+"word": "just",
+"prep": "",
+"syllables": [
+[
+"ジャᶺㇲㇳ",
+2
+]
+]
+},
+{
+"word": "say",
+"prep": "",
+"syllables": [
+[
+"セイ",
+2
+]
+]
+},
+{
+"word": "no",
+"prep": "",
+"syllables": [
+[
+"ノウ",
+3
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "her",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "The man came to a dead stop.",
+"words": [
+{
+"word": "The",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "man",
+"prep": "",
+"syllables": [
+[
+"マ𐞃ン",
+2
+]
+]
+},
+{
+"word": "came",
+"prep": "",
+"syllables": [
+[
+"ケʰイㇺ",
+2
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "dead",
+"prep": "",
+"syllables": [
+[
+"デㇳ゙",
+2
+]
+]
+},
+{
+"word": "stop",
+"prep": "",
+"syllables": [
+[
+"ㇲタᵅーㇷ゚",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "The terrible scene sent shivers down his spine.",
+"words": [
+{
+"word": "The",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "terrible",
+"prep": "",
+"syllables": [
+[
+"テʰ",
+2
+],
+[
+"ラʳᵊ",
+1
+],
+[
+"バᵊゥˡ",
+1
+]
+]
+},
+{
+"word": "scene",
+"prep": "",
+"syllables": [
+[
+"スィーン",
+2
+]
+]
+},
+{
+"word": "sent",
+"prep": "",
+"syllables": [
+[
+"センㇳ",
+2
+]
+]
+},
+{
+"word": "shivers",
+"prep": "",
+"syllables": [
+[
+"シᶦ",
+2
+],
+[
+"ヴァᵊ˞ㇲ゙",
+1
+]
+]
+},
+{
+"word": "down",
+"prep": "",
+"syllables": [
+[
+"ダウン",
+2
+]
+]
+},
+{
+"word": "his",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "spine",
+"prep": "",
+"syllables": [
+[
+"ㇲパイン",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Sami had a greyhound.",
+"words": [
+{
+"word": "Sami",
+"prep": "",
+"syllables": [
+[
+"サ𐞃",
+2
+],
+[
+"ミ",
+1
+]
+]
+},
+{
+"word": "had",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃ㇳ゙",
+2
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "greyhound",
+"prep": "",
+"syllables": [
+[
+"ㇰ゙レʳイ",
+3
+],
+[
+"ハウンㇳ゙",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Tom and Mary are sitting at the bar waiting for drinks.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "and",
+"prep": "",
+"syllables": [
+[
+"アᵊン",
+1
+]
+]
+},
+{
+"word": "Mary",
+"prep": "",
+"syllables": [
+[
+"メ",
+2
+],
+[
+"リʳ",
+1
+]
+]
+},
+{
+"word": "are",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+},
+{
+"word": "sitting",
+"prep": "",
+"syllables": [
+[
+"スィᶦ",
+2
+],
+[
+"リᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "at",
+"prep": "",
+"syllables": [
+[
+"アᵊㇳ",
+1
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "bar",
+"prep": "",
+"syllables": [
+[
+"バᵅ˞ー",
+2
+]
+]
+},
+{
+"word": "waiting",
+"prep": "",
+"syllables": [
+[
+"ウェイ",
+2
+],
+[
+"リᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "for",
+"prep": "",
+"syllables": [
+[
+"ファᵊ˞",
+1
+]
+]
+},
+{
+"word": "drinks",
+"prep": "",
+"syllables": [
+[
+"ㇳ゙リʳᶦンᵑㇰㇲ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Burr decided not to wait for an answer.",
+"words": [
+{
+"word": "Burr",
+"prep": "",
+"syllables": [
+[
+"バᵊ˞ー",
+2
+]
+]
+},
+{
+"word": "decided",
+"prep": "",
+"syllables": [
+[
+"ディᶦ",
+1
+],
+[
+"サイ",
+2
+],
+[
+"リᶦㇳ゙",
+1
+]
+]
+},
+{
+"word": "not",
+"prep": "",
+"syllables": [
+[
+"ナᵅーㇳ",
+2
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "wait",
+"prep": "",
+"syllables": [
+[
+"ウェイㇳ",
+2
+]
+]
+},
+{
+"word": "for",
+"prep": "",
+"syllables": [
+[
+"ファᵊ˞",
+1
+]
+]
+},
+{
+"word": "an",
+"prep": "",
+"syllables": [
+[
+"アᵊン",
+1
+]
+]
+},
+{
+"word": "answer",
+"prep": "",
+"syllables": [
+[
+"ア𐞃ン",
+3
+],
+[
+"サᵊ˞",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Tom wouldn't do this.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "wouldn't",
+"prep": "",
+"syllables": [
+[
+"ウᶷ",
+2
+],
+[
+"ダᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "do",
+"prep": "",
+"syllables": [
+[
+"ドゥー",
+2
+]
+]
+},
+{
+"word": "this",
+"prep": "",
+"syllables": [
+[
+"ズᶞィᶦㇲ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "She hid the letter carefully so no one would see it.",
+"words": [
+{
+"word": "She",
+"prep": "",
+"syllables": [
+[
+"シ",
+1
+]
+]
+},
+{
+"word": "hid",
+"prep": "",
+"syllables": [
+[
+"ヒᶦㇳ゙",
+2
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "letter",
+"prep": "ネ",
+"syllables": [
+[
+"レˡ",
+2
+],
+[
+"ラᵊ˞",
+1
+]
+]
+},
+{
+"word": "carefully",
+"prep": "",
+"syllables": [
+[
+"ケʰ˞ー",
+2
+],
+[
+"ファᵊ",
+1
+],
+[
+"リˡ",
+1
+]
+]
+},
+{
+"word": "so",
+"prep": "",
+"syllables": [
+[
+"ソウ",
+2
+]
+]
+},
+{
+"word": "no",
+"prep": "",
+"syllables": [
+[
+"ノウ",
+2
+]
+]
+},
+{
+"word": "one",
+"prep": "",
+"syllables": [
+[
+"ワᶺン",
+2
+]
+]
+},
+{
+"word": "would",
+"prep": "",
+"syllables": [
+[
+"ワᵊㇳ゙",
+1
+]
+]
+},
+{
+"word": "see",
+"prep": "",
+"syllables": [
+[
+"スィー",
+3
+]
+]
+},
+{
+"word": "it",
+"prep": "",
+"syllables": [
+[
+"イᶦㇳ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "He's leaving soon, isn't he?",
+"words": [
+{
+"word": "He's",
+"prep": "",
+"syllables": [
+[
+"ヒーㇲ゙",
+2
+]
+]
+},
+{
+"word": "leaving",
+"prep": "ニ",
+"syllables": [
+[
+"リˡー",
+2
+],
+[
+"ヴィᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "soon",
+"prep": "",
+"syllables": [
+[
+"スーン",
+3
+]
+]
+},
+{
+"word": "isn't",
+"prep": "",
+"syllables": [
+[
+"イᶦ",
+3
+],
+[
+"ザᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "he",
+"prep": "",
+"syllables": [
+[
+"ヒ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Sami told the security guard what happened.",
+"words": [
+{
+"word": "Sami",
+"prep": "",
+"syllables": [
+[
+"サ𐞃",
+2
+],
+[
+"ミ",
+1
+]
+]
+},
+{
+"word": "told",
+"prep": "",
+"syllables": [
+[
+"トʰウゥˡㇳ゙",
+2
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "security",
+"prep": "",
+"syllables": [
+[
+"スィᶦ",
+1
+],
+[
+"キʰュᶷ",
+2
+],
+[
+"ラʳᵊ",
+1
+],
+[
+"リ",
+1
+]
+]
+},
+{
+"word": "guard",
+"prep": "",
+"syllables": [
+[
+"ガᵅ˞ーㇳ゙",
+2
+]
+]
+},
+{
+"word": "what",
+"prep": "",
+"syllables": [
+[
+"ワᶺㇳ",
+2
+]
+]
+},
+{
+"word": "happened",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃",
+3
+],
+[
+"パᵊンㇳ゙",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Not only are we all in the same boat, but we are all seasick.",
+"words": [
+{
+"word": "Not",
+"prep": "",
+"syllables": [
+[
+"ナᵅーㇳ",
+2
+]
+]
+},
+{
+"word": "only",
+"prep": "",
+"syllables": [
+[
+"オウン",
+2
+],
+[
+"リˡ",
+1
+]
+]
+},
+{
+"word": "are",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+},
+{
+"word": "we",
+"prep": "",
+"syllables": [
+[
+"ウィ",
+1
+]
+]
+},
+{
+"word": "all",
+"prep": "",
+"syllables": [
+[
+"オᵓーゥˡ",
+2
+]
+]
+},
+{
+"word": "in",
+"prep": "",
+"syllables": [
+[
+"イᶦン",
+1
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "same",
+"prep": "",
+"syllables": [
+[
+"セイㇺ",
+2
+]
+]
+},
+{
+"word": "boat",
+"prep": "",
+"syllables": [
+[
+"ボウㇳ",
+3
+]
+]
+},
+{
+"word": "but",
+"prep": "",
+"syllables": [
+[
+"バᵊㇳ",
+1
+]
+]
+},
+{
+"word": "we",
+"prep": "",
+"syllables": [
+[
+"ウィ",
+1
+]
+]
+},
+{
+"word": "are",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+},
+{
+"word": "all",
+"prep": "",
+"syllables": [
+[
+"オᵓーゥˡ",
+2
+]
+]
+},
+{
+"word": "seasick",
+"prep": "",
+"syllables": [
+[
+"スィー",
+3
+],
+[
+"スィᶦㇰ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "I hope the SPD doesn't form a coalition with Die Linke.",
+"words": [
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "hope",
+"prep": "",
+"syllables": [
+[
+"ホウㇷ゚",
+2
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "SPD",
+"prep": "",
+"syllables": null
+},
+{
+"word": "doesn't",
+"prep": "",
+"syllables": [
+[
+"ダᶺ",
+2
+],
+[
+"ザᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "form",
+"prep": "",
+"syllables": [
+[
+"フォᵓ˞ーㇺ",
+2
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "coalition",
+"prep": "",
+"syllables": [
+[
+"コʰウ",
+1
+],
+[
+"アᵊ",
+1
+],
+[
+"リˡᶦ",
+2
+],
+[
+"シャᵊン",
+1
+]
+]
+},
+{
+"word": "with",
+"prep": "",
+"syllables": [
+[
+"ウィᶦㇲ゙ᶞ",
+1
+]
+]
+},
+{
+"word": "Die",
+"prep": "",
+"syllables": [
+[
+"ダイ",
+2
+]
+]
+},
+{
+"word": "Linke",
+"prep": "ニ",
+"syllables": [
+[
+"リˡᶦンᵑㇰ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "She obeyed Skura.",
+"words": [
+{
+"word": "She",
+"prep": "",
+"syllables": [
+[
+"シ",
+1
+]
+]
+},
+{
+"word": "obeyed",
+"prep": "",
+"syllables": [
+[
+"オウ",
+1
+],
+[
+"ベイㇳ゙",
+2
+]
+]
+},
+{
+"word": "Skura",
+"prep": "",
+"syllables": [
+[
+"ㇲクᶷ",
+3
+],
+[
+"ラʳᵅ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Tom is my nephew.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "is",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "my",
+"prep": "",
+"syllables": [
+[
+"マイ",
+1
+]
+]
+},
+{
+"word": "nephew",
+"prep": "",
+"syllables": [
+[
+"ネ",
+3
+],
+[
+"フィュ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Dan didn't even see it coming.",
+"words": [
+{
+"word": "Dan",
+"prep": "",
+"syllables": [
+[
+"ダ𐞃ン",
+2
+]
+]
+},
+{
+"word": "didn't",
+"prep": "",
+"syllables": [
+[
+"ディᶦ",
+2
+],
+[
+"ダᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "even",
+"prep": "",
+"syllables": [
+[
+"イー",
+2
+],
+[
+"ヴィᶦン",
+1
+]
+]
+},
+{
+"word": "see",
+"prep": "",
+"syllables": [
+[
+"スィー",
+2
+]
+]
+},
+{
+"word": "it",
+"prep": "",
+"syllables": [
+[
+"イᶦㇳ",
+1
+]
+]
+},
+{
+"word": "coming",
+"prep": "",
+"syllables": [
+[
+"カʰᶺ",
+3
+],
+[
+"ミᶦンᵑ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "I'm bored. I should do something.",
+"words": [
+{
+"word": "I'm",
+"prep": "",
+"syllables": [
+[
+"アイㇺ",
+1
+]
+]
+},
+{
+"word": "bored",
+"prep": "",
+"syllables": [
+[
+"ボᵓ˞ーㇳ゙",
+3
+]
+]
+},
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "should",
+"prep": "",
+"syllables": [
+[
+"シャᵊㇳ゙",
+1
+]
+]
+},
+{
+"word": "do",
+"prep": "",
+"syllables": [
+[
+"ドゥー",
+2
+]
+]
+},
+{
+"word": "something",
+"prep": "",
+"syllables": [
+[
+"サᶺㇺ",
+3
+],
+[
+"スᶿィᶦンᵑ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "That isn't why I did that.",
+"words": [
+{
+"word": "That",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊㇳ",
+1
+]
+]
+},
+{
+"word": "isn't",
+"prep": "",
+"syllables": [
+[
+"イᶦ",
+2
+],
+[
+"ザᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "why",
+"prep": "",
+"syllables": [
+[
+"ワイ",
+2
+]
+]
+},
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "did",
+"prep": "",
+"syllables": [
+[
+"ディᶦㇳ゙",
+3
+]
+]
+},
+{
+"word": "that",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊㇳ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Skura has a gigantic purse.",
+"words": [
+{
+"word": "Skura",
+"prep": "",
+"syllables": [
+[
+"ㇲクᶷ",
+2
+],
+[
+"ラʳᵅ",
+1
+]
+]
+},
+{
+"word": "has",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃ㇲ゙",
+2
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "gigantic",
+"prep": "",
+"syllables": [
+[
+"ジャイ",
+1
+],
+[
+"ガ𐞃ン",
+2
+],
+[
+"ティᶦㇰ",
+1
+]
+]
+},
+{
+"word": "purse",
+"prep": "",
+"syllables": [
+[
+"パʰᵊ˞ーㇲ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Are anal fissures curable?",
+"words": [
+{
+"word": "Are",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+},
+{
+"word": "anal",
+"prep": "",
+"syllables": [
+[
+"エイ",
+2
+],
+[
+"ナᵊゥˡ",
+1
+]
+]
+},
+{
+"word": "fissures",
+"prep": "",
+"syllables": [
+[
+"フィᶦ",
+2
+],
+[
+"シャᵊ˞ㇲ゙",
+1
+]
+]
+},
+{
+"word": "curable",
+"prep": "",
+"syllables": [
+[
+"キʰュᶷ",
+3
+],
+[
+"ラʳᵊ",
+1
+],
+[
+"バᵊゥˡ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "This book needs to be returned to its rightful owner.",
+"words": [
+{
+"word": "This",
+"prep": "",
+"syllables": [
+[
+"ズᶞィᶦㇲ",
+2
+]
+]
+},
+{
+"word": "book",
+"prep": "",
+"syllables": [
+[
+"ブᶷㇰ",
+2
+]
+]
+},
+{
+"word": "needs",
+"prep": "",
+"syllables": [
+[
+"ニーヅ̯",
+2
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "be",
+"prep": "",
+"syllables": [
+[
+"ビ",
+1
+]
+]
+},
+{
+"word": "returned",
+"prep": "ウ",
+"syllables": [
+[
+"リʳᶦ",
+1
+],
+[
+"タʰᵊ˞ーンㇳ゙",
+2
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "its",
+"prep": "",
+"syllables": [
+[
+"イᶦツ̯",
+2
+]
+]
+},
+{
+"word": "rightful",
+"prep": "ウ",
+"syllables": [
+[
+"ラʳイㇳ",
+2
+],
+[
+"ファᵊゥˡ",
+1
+]
+]
+},
+{
+"word": "owner",
+"prep": "",
+"syllables": [
+[
+"オウ",
+3
+],
+[
+"ナᵊ˞",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "You smoke too much. You have to cut back.",
+"words": [
+{
+"word": "You",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "smoke",
+"prep": "",
+"syllables": [
+[
+"ㇲモウㇰ",
+2
+]
+]
+},
+{
+"word": "too",
+"prep": "",
+"syllables": [
+[
+"トʰゥー",
+2
+]
+]
+},
+{
+"word": "much",
+"prep": "",
+"syllables": [
+[
+"マᶺチ̯",
+3
+]
+]
+},
+{
+"word": "You",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "have",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃ゥ゙",
+2
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "cut",
+"prep": "",
+"syllables": [
+[
+"カʰᶺㇳ",
+2
+]
+]
+},
+{
+"word": "back",
+"prep": "",
+"syllables": [
+[
+"バ𐞃ㇰ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Why don't you want to swim today?",
+"words": [
+{
+"word": "Why",
+"prep": "",
+"syllables": [
+[
+"ワイ",
+2
+]
+]
+},
+{
+"word": "don't",
+"prep": "",
+"syllables": [
+[
+"ドウンㇳ",
+2
+]
+]
+},
+{
+"word": "you",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "want",
+"prep": "",
+"syllables": [
+[
+"ワᵅーンㇳ",
+2
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "swim",
+"prep": "",
+"syllables": [
+[
+"ㇲウィᶦㇺ",
+2
+]
+]
+},
+{
+"word": "today",
+"prep": "",
+"syllables": [
+[
+"タʰᵊ",
+1
+],
+[
+"デイ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "They became man and wife.",
+"words": [
+{
+"word": "They",
+"prep": "",
+"syllables": [
+[
+"ゼᶞイ",
+1
+]
+]
+},
+{
+"word": "became",
+"prep": "",
+"syllables": [
+[
+"ビᶦ",
+1
+],
+[
+"ケʰイㇺ",
+2
+]
+]
+},
+{
+"word": "man",
+"prep": "",
+"syllables": [
+[
+"マ𐞃ン",
+2
+]
+]
+},
+{
+"word": "and",
+"prep": "",
+"syllables": [
+[
+"アᵊン",
+1
+]
+]
+},
+{
+"word": "wife",
+"prep": "",
+"syllables": [
+[
+"ワイㇷ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "I wouldn't worry about them.",
+"words": [
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "wouldn't",
+"prep": "",
+"syllables": [
+[
+"ウᶷ",
+2
+],
+[
+"ダᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "worry",
+"prep": "",
+"syllables": [
+[
+"ワᵊ˞ー",
+2
+],
+[
+"イ",
+1
+]
+]
+},
+{
+"word": "about",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+],
+[
+"バウㇳ",
+3
+]
+]
+},
+{
+"word": "them",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊㇺ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "He is five feet tall.",
+"words": [
+{
+"word": "He",
+"prep": "",
+"syllables": [
+[
+"ヒ",
+1
+]
+]
+},
+{
+"word": "is",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "five",
+"prep": "",
+"syllables": [
+[
+"ファイゥ゙",
+2
+]
+]
+},
+{
+"word": "feet",
+"prep": "",
+"syllables": [
+[
+"フィーㇳ",
+2
+]
+]
+},
+{
+"word": "tall",
+"prep": "",
+"syllables": [
+[
+"トʰᵓーゥˡ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Algeria is against the annexation of East Jerusalem.",
+"words": [
+{
+"word": "Algeria",
+"prep": "",
+"syllables": [
+[
+"ア𐞃ゥˡ",
+1
+],
+[
+"ジᶦ",
+2
+],
+[
+"リʳ",
+1
+],
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "is",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "against",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+],
+[
+"ゲンㇲㇳ",
+2
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "annexation",
+"prep": "",
+"syllables": [
+[
+"ア𐞃",
+1
+],
+[
+"ネㇰ",
+1
+],
+[
+"セイ",
+2
+],
+[
+"シャᵊン",
+1
+]
+]
+},
+{
+"word": "of",
+"prep": "",
+"syllables": [
+[
+"アᵊゥ゙",
+1
+]
+]
+},
+{
+"word": "East",
+"prep": "",
+"syllables": [
+[
+"イーㇲㇳ",
+2
+]
+]
+},
+{
+"word": "Jerusalem",
+"prep": "",
+"syllables": [
+[
+"ジャᵊ˞",
+1
+],
+[
+"ウー",
+3
+],
+[
+"サᵊ",
+1
+],
+[
+"ラˡᵊㇺ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "I want to work at a hospital.",
+"words": [
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "want",
+"prep": "",
+"syllables": [
+[
+"ワᵅーンㇳ",
+2
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "work",
+"prep": "",
+"syllables": [
+[
+"ワᵊ˞ーㇰ",
+2
+]
+]
+},
+{
+"word": "at",
+"prep": "",
+"syllables": [
+[
+"アᵊㇳ",
+1
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "hospital",
+"prep": "",
+"syllables": [
+[
+"ハᵅー",
+3
+],
+[
+"ㇲピᶦ",
+1
+],
+[
+"ラᵊゥˡ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Tom aced the interview.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "aced",
+"prep": "",
+"syllables": [
+[
+"エイㇲㇳ",
+2
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "interview",
+"prep": "",
+"syllables": [
+[
+"イᶦン",
+3
+],
+[
+"タᵊ˞",
+1
+],
+[
+"ヴィュー",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Can I get my job back?",
+"words": [
+{
+"word": "Can",
+"prep": "",
+"syllables": [
+[
+"カᵊン",
+1
+]
+]
+},
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "get",
+"prep": "",
+"syllables": [
+[
+"ゲㇳ",
+2
+]
+]
+},
+{
+"word": "my",
+"prep": "",
+"syllables": [
+[
+"マイ",
+1
+]
+]
+},
+{
+"word": "job",
+"prep": "",
+"syllables": [
+[
+"ジャᵅーㇷ゙",
+2
+]
+]
+},
+{
+"word": "back",
+"prep": "",
+"syllables": [
+[
+"バ𐞃ㇰ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "I know how difficult this must be for you.",
+"words": [
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "know",
+"prep": "",
+"syllables": [
+[
+"ノウ",
+2
+]
+]
+},
+{
+"word": "how",
+"prep": "",
+"syllables": [
+[
+"ハウ",
+2
+]
+]
+},
+{
+"word": "difficult",
+"prep": "",
+"syllables": [
+[
+"ディᶦ",
+2
+],
+[
+"ファᵊ",
+1
+],
+[
+"カᵊゥˡㇳ",
+1
+]
+]
+},
+{
+"word": "this",
+"prep": "",
+"syllables": [
+[
+"ズᶞィᶦㇲ",
+2
+]
+]
+},
+{
+"word": "must",
+"prep": "",
+"syllables": [
+[
+"マᶺㇲㇳ",
+3
+]
+]
+},
+{
+"word": "be",
+"prep": "",
+"syllables": [
+[
+"ビ",
+1
+]
+]
+},
+{
+"word": "for",
+"prep": "",
+"syllables": [
+[
+"ファᵊ˞",
+1
+]
+]
+},
+{
+"word": "you",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Lucy is a student from the States.",
+"words": [
+{
+"word": "Lucy",
+"prep": "ヌ",
+"syllables": [
+[
+"ルˡー",
+2
+],
+[
+"スィ",
+1
+]
+]
+},
+{
+"word": "is",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "student",
+"prep": "",
+"syllables": [
+[
+"ㇲトゥー",
+2
+],
+[
+"ダᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "from",
+"prep": "",
+"syllables": [
+[
+"ㇷラʳᵊㇺ",
+1
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "States",
+"prep": "",
+"syllables": [
+[
+"ㇲテイツ̯",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Tom wants updates.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "wants",
+"prep": "",
+"syllables": [
+[
+"ワᵅーンツ̯",
+2
+]
+]
+},
+{
+"word": "updates",
+"prep": "",
+"syllables": [
+[
+"アᵊㇷ゚",
+1
+],
+[
+"デイツ̯",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "We here don't like outsiders.",
+"words": [
+{
+"word": "We",
+"prep": "",
+"syllables": [
+[
+"ウィ",
+1
+]
+]
+},
+{
+"word": "here",
+"prep": "",
+"syllables": [
+[
+"ヒ˞ー",
+2
+]
+]
+},
+{
+"word": "don't",
+"prep": "",
+"syllables": [
+[
+"ドウンㇳ",
+2
+]
+]
+},
+{
+"word": "like",
+"prep": "ナ",
+"syllables": [
+[
+"ラˡイㇰ",
+2
+]
+]
+},
+{
+"word": "outsiders",
+"prep": "",
+"syllables": [
+[
+"アウㇳ",
+1
+],
+[
+"サイ",
+3
+],
+[
+"ラᵊ˞ㇲ゙",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Tom slipped while he was crossing the road.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "slipped",
+"prep": "",
+"syllables": [
+[
+"ㇲリˡᶦㇷ゚ㇳ",
+2
+]
+]
+},
+{
+"word": "while",
+"prep": "",
+"syllables": [
+[
+"ワイゥˡ",
+2
+]
+]
+},
+{
+"word": "he",
+"prep": "",
+"syllables": [
+[
+"ヒ",
+1
+]
+]
+},
+{
+"word": "was",
+"prep": "",
+"syllables": [
+[
+"ワᵊㇲ゙",
+1
+]
+]
+},
+{
+"word": "crossing",
+"prep": "",
+"syllables": [
+[
+"ㇰʰロʳᵓー",
+2
+],
+[
+"スィᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "road",
+"prep": "ウ",
+"syllables": [
+[
+"ロʳウㇳ゙",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "He was with his parents.",
+"words": [
+{
+"word": "He",
+"prep": "",
+"syllables": [
+[
+"ヒ",
+1
+]
+]
+},
+{
+"word": "was",
+"prep": "",
+"syllables": [
+[
+"ワᵊㇲ゙",
+1
+]
+]
+},
+{
+"word": "with",
+"prep": "",
+"syllables": [
+[
+"ウィᶦㇲ゙ᶞ",
+1
+]
+]
+},
+{
+"word": "his",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "parents",
+"prep": "",
+"syllables": [
+[
+"ペʰ",
+3
+],
+[
+"ラʳᵊンツ̯",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "She grew money trees.",
+"words": [
+{
+"word": "She",
+"prep": "",
+"syllables": [
+[
+"シ",
+1
+]
+]
+},
+{
+"word": "grew",
+"prep": "",
+"syllables": [
+[
+"ㇰ゙ルʳー",
+2
+]
+]
+},
+{
+"word": "money",
+"prep": "",
+"syllables": [
+[
+"マᶺ",
+2
+],
+[
+"ニ",
+1
+]
+]
+},
+{
+"word": "trees",
+"prep": "",
+"syllables": [
+[
+"ㇳʰリʳーㇲ゙",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "The meek shall inherit the earth.",
+"words": [
+{
+"word": "The",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "meek",
+"prep": "",
+"syllables": [
+[
+"ミーㇰ",
+2
+]
+]
+},
+{
+"word": "shall",
+"prep": "",
+"syllables": [
+[
+"シャ𐞃ゥˡ",
+2
+]
+]
+},
+{
+"word": "inherit",
+"prep": "",
+"syllables": [
+[
+"イᶦン",
+1
+],
+[
+"ヘ",
+2
+],
+[
+"ラʳᵊㇳ",
+1
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "earth",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞ーㇲᶿ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "She faked her own death.",
+"words": [
+{
+"word": "She",
+"prep": "",
+"syllables": [
+[
+"シ",
+1
+]
+]
+},
+{
+"word": "faked",
+"prep": "",
+"syllables": [
+[
+"フェイㇰㇳ",
+2
+]
+]
+},
+{
+"word": "her",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+},
+{
+"word": "own",
+"prep": "",
+"syllables": [
+[
+"オウン",
+2
+]
+]
+},
+{
+"word": "death",
+"prep": "",
+"syllables": [
+[
+"デㇲᶿ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "We should go.",
+"words": [
+{
+"word": "We",
+"prep": "",
+"syllables": [
+[
+"ウィ",
+1
+]
+]
+},
+{
+"word": "should",
+"prep": "",
+"syllables": [
+[
+"シャᵊㇳ゙",
+1
+]
+]
+},
+{
+"word": "go",
+"prep": "",
+"syllables": [
+[
+"ゴウ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "You can always be relied upon.",
+"words": [
+{
+"word": "You",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "can",
+"prep": "",
+"syllables": [
+[
+"カᵊン",
+1
+]
+]
+},
+{
+"word": "always",
+"prep": "",
+"syllables": [
+[
+"オᵓーゥˡ",
+2
+],
+[
+"ウェイㇲ゙",
+1
+]
+]
+},
+{
+"word": "be",
+"prep": "",
+"syllables": [
+[
+"ビ",
+1
+]
+]
+},
+{
+"word": "relied",
+"prep": "ウ",
+"syllables": [
+[
+"リʳᶦ",
+1
+],
+[
+"ラˡイㇳ゙",
+2
+]
+]
+},
+{
+"word": "upon",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+],
+[
+"パʰᵅーン",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "People say Tom is brilliant.",
+"words": [
+{
+"word": "People",
+"prep": "",
+"syllables": [
+[
+"ピʰー",
+2
+],
+[
+"パᵊゥˡ",
+1
+]
+]
+},
+{
+"word": "say",
+"prep": "",
+"syllables": [
+[
+"セイ",
+2
+]
+]
+},
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "is",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "brilliant",
+"prep": "",
+"syllables": [
+[
+"ㇷ゙リʳᶦ",
+3
+],
+[
+"リˡャᵊンㇳ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Tom entered the room with a sheet of paper in his hand.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "entered",
+"prep": "",
+"syllables": [
+[
+"エン",
+2
+],
+[
+"タᵊ˞ㇳ゙",
+1
+]
+]
+},
+{
+"word": "the",
+"prep": "",
+"syllables": [
+[
+"ザᶞᵊ",
+1
+]
+]
+},
+{
+"word": "room",
+"prep": "ウ",
+"syllables": [
+[
+"ルʳーㇺ",
+2
+]
+]
+},
+{
+"word": "with",
+"prep": "",
+"syllables": [
+[
+"ウィᶦㇲ゙ᶞ",
+1
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "sheet",
+"prep": "",
+"syllables": [
+[
+"シーㇳ",
+2
+]
+]
+},
+{
+"word": "of",
+"prep": "",
+"syllables": [
+[
+"アᵊゥ゙",
+1
+]
+]
+},
+{
+"word": "paper",
+"prep": "",
+"syllables": [
+[
+"ペʰイ",
+2
+],
+[
+"パᵊ˞",
+1
+]
+]
+},
+{
+"word": "in",
+"prep": "",
+"syllables": [
+[
+"イᶦン",
+1
+]
+]
+},
+{
+"word": "his",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "hand",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃ンㇳ゙",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Tom is really persuasive, isn't he?",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "is",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "really",
+"prep": "ウ",
+"syllables": [
+[
+"リʳᶦ",
+2
+],
+[
+"リˡ",
+1
+]
+]
+},
+{
+"word": "persuasive",
+"prep": "",
+"syllables": [
+[
+"パʰᵊ˞",
+1
+],
+[
+"ㇲウェイ",
+3
+],
+[
+"スィᶦゥ゙",
+1
+]
+]
+},
+{
+"word": "isn't",
+"prep": "",
+"syllables": [
+[
+"イᶦ",
+3
+],
+[
+"ザᵊンㇳ",
+1
+]
+]
+},
+{
+"word": "he",
+"prep": "",
+"syllables": [
+[
+"ヒ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Tom and Mary both know why I'm here.",
+"words": [
+{
+"word": "Tom",
+"prep": "",
+"syllables": [
+[
+"タʰᵅーㇺ",
+2
+]
+]
+},
+{
+"word": "and",
+"prep": "",
+"syllables": [
+[
+"アᵊン",
+1
+]
+]
+},
+{
+"word": "Mary",
+"prep": "",
+"syllables": [
+[
+"メ",
+2
+],
+[
+"リʳ",
+1
+]
+]
+},
+{
+"word": "both",
+"prep": "",
+"syllables": [
+[
+"ボウㇲᶿ",
+2
+]
+]
+},
+{
+"word": "know",
+"prep": "",
+"syllables": [
+[
+"ノウ",
+2
+]
+]
+},
+{
+"word": "why",
+"prep": "",
+"syllables": [
+[
+"ワイ",
+2
+]
+]
+},
+{
+"word": "I'm",
+"prep": "",
+"syllables": [
+[
+"アイㇺ",
+1
+]
+]
+},
+{
+"word": "here",
+"prep": "",
+"syllables": [
+[
+"ヒ˞ー",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "This is her handbag.",
+"words": [
+{
+"word": "This",
+"prep": "",
+"syllables": [
+[
+"ズᶞィᶦㇲ",
+2
+]
+]
+},
+{
+"word": "is",
+"prep": "",
+"syllables": [
+[
+"イᶦㇲ゙",
+1
+]
+]
+},
+{
+"word": "her",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+},
+{
+"word": "handbag",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃ンㇳ゙",
+3
+],
+[
+"バ𐞃ㇰ゙",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "He said he's looking for her.",
+"words": [
+{
+"word": "He",
+"prep": "",
+"syllables": [
+[
+"ヒ",
+1
+]
+]
+},
+{
+"word": "said",
+"prep": "",
+"syllables": [
+[
+"セㇳ゙",
+2
+]
+]
+},
+{
+"word": "he's",
+"prep": "",
+"syllables": [
+[
+"ヒーㇲ゙",
+2
+]
+]
+},
+{
+"word": "looking",
+"prep": "ヌ",
+"syllables": [
+[
+"ルˡᶷ",
+3
+],
+[
+"キᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "for",
+"prep": "",
+"syllables": [
+[
+"ファᵊ˞",
+1
+]
+]
+},
+{
+"word": "her",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "You started threatening Linda.",
+"words": [
+{
+"word": "You",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "started",
+"prep": "",
+"syllables": [
+[
+"ㇲタᵅ˞ー",
+2
+],
+[
+"リᶦㇳ゙",
+1
+]
+]
+},
+{
+"word": "threatening",
+"prep": "",
+"syllables": [
+[
+"ㇲᶿレʳ",
+2
+],
+[
+"ラᵊ",
+1
+],
+[
+"ニᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "Linda",
+"prep": "ニ",
+"syllables": [
+[
+"リˡᶦン",
+3
+],
+[
+"ダᵊ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "I'm not sure if you are.",
+"words": [
+{
+"word": "I'm",
+"prep": "",
+"syllables": [
+[
+"アイㇺ",
+1
+]
+]
+},
+{
+"word": "not",
+"prep": "",
+"syllables": [
+[
+"ナᵅーㇳ",
+2
+]
+]
+},
+{
+"word": "sure",
+"prep": "",
+"syllables": [
+[
+"シュᶷ˞ー",
+2
+]
+]
+},
+{
+"word": "if",
+"prep": "",
+"syllables": [
+[
+"イᶦㇷ",
+1
+]
+]
+},
+{
+"word": "you",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "are",
+"prep": "",
+"syllables": [
+[
+"アᵅ˞ー",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Yes, I can.",
+"words": [
+{
+"word": "Yes",
+"prep": "",
+"syllables": [
+[
+"イェㇲ",
+3
+]
+]
+},
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "can",
+"prep": "",
+"syllables": [
+[
+"カʰ𐞃ン",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "I can't do it.",
+"words": [
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "can't",
+"prep": "",
+"syllables": [
+[
+"カʰ𐞃ンㇳ",
+3
+]
+]
+},
+{
+"word": "do",
+"prep": "",
+"syllables": [
+[
+"ダᵊ",
+1
+]
+]
+},
+{
+"word": "it",
+"prep": "",
+"syllables": [
+[
+"イᶦㇳ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Do you have time?",
+"words": [
+{
+"word": "Do",
+"prep": "",
+"syllables": [
+[
+"ダᵊ",
+1
+]
+]
+},
+{
+"word": "you",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "have",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃ゥ゙",
+2
+]
+]
+},
+{
+"word": "time",
+"prep": "",
+"syllables": [
+[
+"タʰイㇺ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "I have to go.",
+"words": [
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "have",
+"prep": "",
+"syllables": [
+[
+"ハ𐞃ゥ゙",
+2
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "go",
+"prep": "",
+"syllables": [
+[
+"ゴウ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "What are you looking at?",
+"words": [
+{
+"word": "What",
+"prep": "",
+"syllables": [
+[
+"ワᶺㇳ",
+2
+]
+]
+},
+{
+"word": "are",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+},
+{
+"word": "you",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "looking",
+"prep": "ヌ",
+"syllables": [
+[
+"ルˡᶷ",
+2
+],
+[
+"キᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "at",
+"prep": "",
+"syllables": [
+[
+"ア𐞃ㇳ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Where are you from?",
+"words": [
+{
+"word": "Where",
+"prep": "",
+"syllables": [
+[
+"ウェ˞ー",
+2
+]
+]
+},
+{
+"word": "are",
+"prep": "",
+"syllables": [
+[
+"アᵊ˞",
+1
+]
+]
+},
+{
+"word": "you",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "from",
+"prep": "",
+"syllables": [
+[
+"ㇷラʳᶺㇺ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Thank you for coming.",
+"words": [
+{
+"word": "Thank",
+"prep": "",
+"syllables": [
+[
+"サᶿ𐞃ンᵑㇰ",
+2
+]
+]
+},
+{
+"word": "you",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "for",
+"prep": "",
+"syllables": [
+[
+"ファᵊ˞",
+1
+]
+]
+},
+{
+"word": "coming",
+"prep": "",
+"syllables": [
+[
+"カʰᶺ",
+3
+],
+[
+"ミᶦンᵑ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "It's a piece of cake.",
+"words": [
+{
+"word": "It's",
+"prep": "",
+"syllables": [
+[
+"イᶦツ̯",
+1
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "piece",
+"prep": "",
+"syllables": [
+[
+"ピʰーㇲ",
+2
+]
+]
+},
+{
+"word": "of",
+"prep": "",
+"syllables": [
+[
+"アᵊゥ゙",
+1
+]
+]
+},
+{
+"word": "cake",
+"prep": "",
+"syllables": [
+[
+"ケʰイㇰ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Race you back to my place. Winner gets a comic.",
+"words": [
+{
+"word": "Race",
+"prep": "ウ",
+"syllables": [
+[
+"レʳイㇲ",
+2
+]
+]
+},
+{
+"word": "you",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ",
+1
+]
+]
+},
+{
+"word": "back",
+"prep": "",
+"syllables": [
+[
+"バ𐞃ㇰ",
+2
+]
+]
+},
+{
+"word": "to",
+"prep": "",
+"syllables": [
+[
+"タᵊ",
+1
+]
+]
+},
+{
+"word": "my",
+"prep": "",
+"syllables": [
+[
+"マイ",
+1
+]
+]
+},
+{
+"word": "place",
+"prep": "",
+"syllables": [
+[
+"ㇷ゚ʰレˡイㇲ",
+3
+]
+]
+},
+{
+"word": "Winner",
+"prep": "",
+"syllables": [
+[
+"ウィᶦ",
+2
+],
+[
+"ナᵊ˞",
+1
+]
+]
+},
+{
+"word": "gets",
+"prep": "",
+"syllables": [
+[
+"ゲツ̯",
+2
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "comic",
+"prep": "",
+"syllables": [
+[
+"カʰᵅー",
+3
+],
+[
+"ミᶦㇰ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "I don't know what you're talking about.",
+"words": [
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "don't",
+"prep": "",
+"syllables": [
+[
+"ドウンㇳ",
+2
+]
+]
+},
+{
+"word": "know",
+"prep": "",
+"syllables": [
+[
+"ノウ",
+2
+]
+]
+},
+{
+"word": "what",
+"prep": "",
+"syllables": [
+[
+"ワᶺㇳ",
+2
+]
+]
+},
+{
+"word": "you're",
+"prep": "",
+"syllables": [
+[
+"ヤᵊ˞",
+1
+]
+]
+},
+{
+"word": "talking",
+"prep": "",
+"syllables": [
+[
+"トʰᵓー",
+2
+],
+[
+"キᶦンᵑ",
+1
+]
+]
+},
+{
+"word": "about",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+],
+[
+"バウㇳ",
+3
+]
+]
+}
+]
+},
+{
+"sentence": "Really? I love it.",
+"words": [
+{
+"word": "Really",
+"prep": "ウ",
+"syllables": [
+[
+"リʳᶦ",
+3
+],
+[
+"リˡ",
+1
+]
+]
+},
+{
+"word": "I",
+"prep": "",
+"syllables": [
+[
+"アイ",
+1
+]
+]
+},
+{
+"word": "love",
+"prep": "ナ",
+"syllables": [
+[
+"ラˡᶺゥ゙",
+3
+]
+]
+},
+{
+"word": "it",
+"prep": "",
+"syllables": [
+[
+"イᶦㇳ",
+1
+]
+]
+}
+]
+},
+{
+"sentence": "Look, it's a long road.",
+"words": [
+{
+"word": "Look",
+"prep": "ヌ",
+"syllables": [
+[
+"ルˡᶷㇰ",
+3
+]
+]
+},
+{
+"word": "it's",
+"prep": "",
+"syllables": [
+[
+"イᶦツ̯",
+1
+]
+]
+},
+{
+"word": "a",
+"prep": "",
+"syllables": [
+[
+"アᵊ",
+1
+]
+]
+},
+{
+"word": "long",
+"prep": "ノ",
+"syllables": [
+[
+"ロˡᵓーンᵑ",
+2
+]
+]
+},
+{
+"word": "road",
+"prep": "ウ",
+"syllables": [
+[
+"ロʳウㇳ゙",
+3
+]
+]
+}
+]
+}
+]
+}
