@@ -16,6 +16,10 @@ Contents
     with a stroke, so the text keeps its meaning.
   - U+0323 (dot below): a real zero-advance mark centred under a kana. Hindi retroflex / Arabic emphatic.
   - U+0330 (tilde below): creaky voice, drawn as a wave under the kana (Burmese creaky tone).
+  - English (en-kana): the vowel-quality superscripts ᶦ 𐞃(U+10783) ᶺ ᶷ, kept out of the tone width classes since
+    English carries no tone; ˞ (U+02DE, r-colouring) as a superscript hook; U+032F (inverted breve below, a
+    consonant with no vowel: チ̯ ジ̯ ツ̯ ヅ̯) as an arch under the kana; U+3099 (voiced mark) for a voiced coda on
+    the small kana (ㇳ゙ ㇰ゙ ㇲ゙ ...), ligated onto each redrawn ㇰ..ㇿ like ㇷ゚.
   - Tone: the canonical encoding is 1-3 Chao tone bars (U+02E5..U+02E9, high to low), per docs/tone-notation.md.
     A solo bar is a flat line at that level, no arrowhead; a 2- or 3-bar sequence is a polyline through those levels
     with an arrowhead at the end, against a thin reference stem so height reads. Every 1-3 length combination of the
@@ -62,6 +66,9 @@ SUPERSCRIPTS = {
     0x1DBF: "θ", 0x1D9E: "ð", 0x1D51: "ŋ",
     0x1D53: "ɔ", 0x1D4A: "ə", 0x1D4B: "ɛ", 0x1D45: "ɑ", 0x1DA4: "ɨ",
 }
+# English vowel-quality superscripts (en-kana). Not in SUPERSCRIPTS: those set the tone width classes.
+EN_SUPERSCRIPTS = {0x1DA6: "ɪ", 0x10783: "æ", 0x1DBA: "ʌ", 0x1DB7: "ʊ"}
+RHOTIC_CP, NONSYL_CP, MARK_D = 0x02DE, 0x032F, 0x3099
 HBAR_CP = 0x0127     # ħ, drawn as the superscript for the ʰ + U+0335 ligature
 STROKE_CP, DOT_CP, CREAKY_CP = 0x0335, 0x0323, 0x0330
 TONE_X0, TONE_X1 = -800, -200                          # relative to the cell centre (the mark sits at x=-500)
@@ -238,7 +245,7 @@ def main(jp_path, latin_path, out, keep_names=False):
 
     o = subset.Options(); o.layout_features = []; o.notdef_outline = True; o.name_IDs = ["*"]
     f = subset.load_font(f"{tmp}/jp400.ttf", o); s = subset.Subsetter(o)
-    s.populate(unicodes=[*range(0x30A0, 0x3100), *SMALL, MARK_H]); s.subset(f)
+    s.populate(unicodes=[*range(0x30A0, 0x3100), *SMALL, MARK_H, MARK_D]); s.subset(f)
     f.save(f"{tmp}/base.ttf")
     t = TTFont(f"{tmp}/base.ttf")
     for tag in ("GSUB", "GPOS", "GDEF", "BASE", "vmtx", "vhea", "STAT"):   # OTS rejects vmtx lacking new glyphs
@@ -272,6 +279,17 @@ def main(jp_path, latin_path, out, keep_names=False):
     r2 = DecomposingRecordingPen(gs); gs[cmap0[MARK_H]].draw(r2)
     r2.replay(TransformPen(pen, (hs, 0, 0, hs, 1000 + mx1 - mx1 * hs, small_top[0x31F7] + HANDAKUTEN_GAP - my0 * hs)))
     put("uni31F7_309A", pen.glyph(), 1000)
+    # voiced coda: ゙ shrunk onto the top right of each small kana, the same way
+    bp = BoundsPen(gs); gs[cmap0[MARK_D]].draw(bp); dx0, dy0, dx1, dy1 = bp.bounds
+    dak_ligs = []
+    for cp in SMALL:
+        pen = TTGlyphPen(None)
+        r1 = DecomposingRecordingPen(fgs); fgs[cmap0[cp]].draw(r1); r1.replay(pen)
+        r2 = DecomposingRecordingPen(gs); gs[cmap0[MARK_D]].draw(r2)
+        r2.replay(TransformPen(pen, (hs, 0, 0, hs, 1000 + dx1 - dx1 * hs, small_top[cp] + HANDAKUTEN_GAP - dy0 * hs)))
+        put(f"uni{cp:04X}_3099", pen.glyph(), 1000)
+        dak_ligs.append(f"  sub {cmap0[cp]} {cmap0[MARK_D]} by uni{cp:04X}_3099;")
+    d_name = cmap0[MARK_D]
     fu_name, h_name = cmap0[0x31F7], cmap0[MARK_H]
 
     def sup(letter):
@@ -289,6 +307,14 @@ def main(jp_path, latin_path, out, keep_names=False):
         put(name, g, adv, cp)
         sclass[name] = sclass_of(adv)
         sadv[name] = adv
+    for cp, letter in EN_SUPERSCRIPTS.items():
+        g, adv = sup(letter)
+        put(f"sup_{cp:X}", g, adv, cp)
+    # ˞: Noto's own hook, raised like the superscripts
+    rec = DecomposingRecordingPen(lgs); lgs[lcmap[RHOTIC_CP]].draw(rec)
+    # Noto hangs it left of its origin (it hooks onto the letter before); shift it right so it clears a superscript
+    pen = TTGlyphPen(None); rec.replay(TransformPen(pen, (0.8, 0, 0, 0.8, 120, SUP_RAISE - 50)))
+    put("uni02DE", pen.glyph(), round(lgs[lcmap[RHOTIC_CP]].width * 0.8) + 150, RHOTIC_CP)
     g, adv = sup("ħ")
     put("sup_hbar", g, adv)                         # only reachable through the ʰ + U+0335 ligature
     sclass["sup_hbar"] = sclass_of(adv)
@@ -306,6 +332,12 @@ def main(jp_path, latin_path, out, keep_names=False):
     put("uni0323", dot_glyph(-500, -190, 50), 0, DOT_CP)
     # U+0330: creaky voice (Burmese creaky tone), a tilde under the kana
     put("uni0330", wave_glyph(-500, -190, 170, 45, 42), 0, CREAKY_CP)
+    # U+032F: an arch (inverted breve) under the kana, a consonant with no vowel
+    pen = TTGlyphPen(None)
+    arch = [(-500 - 150 * math.cos(math.pi * i / 12), -220 + 110 * math.sin(math.pi * i / 12)) for i in range(13)]
+    for a, b in zip(arch, arch[1:]):
+        segment(pen, a, b, 44)
+    put("uni032F", pen.glyph(), 0, NONSYL_CP)
 
     # Tone: one contour glyph per distinct level-tuple (155: 5 solo + 25 pairs + 125 triples), shared by the
     # canonical bar sequence and any legacy single-codepoint alias.
@@ -401,7 +433,7 @@ def main(jp_path, latin_path, out, keep_names=False):
         elif rec.nameID in (4, 6): rec.string = "Kana Multi" if rec.nameID == 4 else "KanaMulti-Regular"
 
     hint_glyphs = ["sylB", "hintA", "hintS1", "hintS2", "hintS3"]
-    marks = " ".join([h_name, "uni0335", "uni0323", "uni0330", *hint_glyphs, *shape_glyph.values(), *stretch_names])
+    marks = " ".join([h_name, d_name, "uni0335", "uni0323", "uni0330", "uni032F", *hint_glyphs, *shape_glyph.values(), *stretch_names])
     # UseMarkFilteringSet, not IgnoreMarks: sylB/hintA/hintS*/the tone glyphs (both the unwidened @T members and
     # their widened tone_*_w<W> variants) are themselves GDEF Mark (zero advance), and the marker-path rules need
     # to see them, not skip them -- in particular, a PRECEDING syllable's already-substituted tone_*_w<W> glyph
@@ -427,6 +459,7 @@ table GDEF {{ GlyphClassDef , , [{marks}], ; }} GDEF;
 feature ccmp {{
   sub sup_2B0 uni0335 by sup_hbar;
   sub {fu_name} {h_name} by uni31F7_309A;
+{chr(10).join(dak_ligs)}
 {chr(10).join(tone_ligs)}
 }} ccmp;
 {chr(10).join(stretch_lookups)}
