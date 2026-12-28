@@ -9,6 +9,8 @@ export type Dict = Map<string, string[]>;
 export interface Syllable {
   kana: string;
   lite: string;
+  /** the syllable in IPA (no stress mark: level says it) */
+  ipa: string;
   level: 1 | 2 | 3;
 }
 
@@ -142,9 +144,10 @@ export function annotate(line: string, dict: Dict, opts: AnnotateOpts = {}): Wor
     const items = pre.map((it) => {
       const { text, arpa, strong, prep } = it;
       if (!arpa) return { text, sy: null, strong, prep, link: false };
-      let sy = wordKana(arpa, it.kopts).syllables.map(({ kana, lite, stress }) => ({
+      let sy = wordKana(arpa, it.kopts).syllables.map(({ kana, lite, ipa, stress }) => ({
         kana: strong ? kana.replace(STRESS, "") : kana.replace(STRESS, "").replace("\u02B0", ""),
         lite: lite.replace(STRESS, ""),
+        ipa,
         stress,
       }));
       if (strong && !sy.some((s) => s.stress === 1)) sy = sy.map((s) => ({ ...s, stress: sy.length === 1 ? 1 : s.stress })); // dictionary may give 0
@@ -159,7 +162,7 @@ export function annotate(line: string, dict: Dict, opts: AnnotateOpts = {}): Wor
         prep: it.prep,
         ...(opts.link ? { link: it.link } : {}),
         syllables:
-          it.sy?.map(({ kana, lite, stress }) => ({ kana, lite, level: it.strong && stress === 1 ? (i === focus ? 3 : 2) : 1 })) ?? null,
+          it.sy?.map(({ kana, lite, ipa, stress }) => ({ kana, lite, ipa, level: it.strong && stress === 1 ? (i === focus ? 3 : 2) : 1 })) ?? null,
       }),
     );
   }

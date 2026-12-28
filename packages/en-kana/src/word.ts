@@ -27,6 +27,10 @@ const VOW: Record<string, [string, Row, string, boolean]> = {
   OW: ["o", "o", "ウ", false], UH: ["ʊ", "u", "", false], UW: ["u", "u", "", true], ER: ["ə", "a", "", true],
   AY: ["a", "a", "イ", false], AW: ["a", "a", "ウ", false], OY: ["ɔ", "o", "イ", false],
 };
+// ARPAbet vowel -> IPA (General American, broad, as learners' dictionaries write it)
+const IPA_V: Record<string, string> = {
+  IY: "i", IH: "ɪ", EY: "eɪ", EH: "ɛ", AE: "æ", AH: "ʌ", AA: "ɑ", AO: "ɔ", OW: "oʊ", UH: "ʊ", UW: "u", ER: "ɝ", AY: "aɪ", AW: "aʊ", OY: "ɔɪ",
+};
 const CONS: Record<string, string> = {
   P: "p", B: "b", T: "t", D: "d", K: "k", G: "g", F: "f", V: "v", TH: "θ", DH: "ð", S: "s", Z: "z", SH: "ʃ", ZH: "ʒ",
   CH: "tʃ", JH: "dʒ", HH: "h", M: "m", N: "n", NG: "ŋ", L: "l", R: "r", W: "w", Y: "j",
@@ -98,8 +102,8 @@ function fail(p: string): never {
 export interface WordKana {
   full: string;
   lite: string;
-  /** Kana per syllable, detailed (ˈ included) and lite, with the dictionary stress 0/1/2. */
-  syllables: { kana: string; lite: string; stress: number }[];
+  /** Kana per syllable, detailed (ˈ included) and lite, with the dictionary stress 0/1/2; ipa: the same syllable in IPA, no stress mark. */
+  syllables: { kana: string; lite: string; ipa: string; stress: number }[];
 }
 
 /** The old lite: the detailed kana without vowel quality and aspiration. Kept for callers with only a detailed string. */
@@ -169,7 +173,10 @@ export function wordKana(arpa: string[], opts: LinkOpts = {}): WordKana {
       .replaceAll("ㇳㇲ", "ツ" + NONSYL);
     return s;
     };
-    syllables.push({ kana: make(false), lite: make(true), stress: st });
+    // IPA: unstressed AH / ER reduce (ə ɚ); a flap or moved ng shows as said; aspiration is left out (broad)
+    const v = vowel === "AH" && st === 0 ? "ə" : vowel === "ER" && st === 0 ? "ɚ" : (IPA_V[vowel] ?? fail(vowel));
+    const ipa = onset.join("") + v + (cd[0] === "r" ? "r" : "") + coda.join("");
+    syllables.push({ kana: make(false), lite: make(true), ipa, stress: st });
   });
   const full = syllables.map((x) => x.kana).join("");
   return { full, lite: syllables.map((x) => x.lite).join(""), syllables };
