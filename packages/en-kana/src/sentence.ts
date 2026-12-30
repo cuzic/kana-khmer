@@ -31,6 +31,8 @@ export interface Word {
 export interface AnnotateOpts {
   /** casual American t: twenty ㇳウェニ, button バッン (see casualT in word.ts) */
   casualT?: boolean;
+  /** 'us' General American (default) or 'uk' British (RP): phones, kana, IPA and the casual t all follow it (see uk.ts) */
+  accent?: "us" | "uk";
   /** connected speech across words in a phrase: consonant + vowel, t flap, linking r, y / w glides, t d s z + y */
   link?: boolean;
 }
@@ -150,7 +152,7 @@ export function annotate(line: string, dict: Dict, opts: AnnotateOpts = {}): Wor
     const items = pre.map((it) => {
       const { text, arpa, strong, prep } = it;
       if (!arpa) return { text, sy: null, strong, prep, link: false };
-      let sy = wordKana(arpa, { ...it.kopts, casualT: !!opts.casualT }).syllables.map(({ kana, lite, simple, long, ipa, stress }) => ({
+      let sy = wordKana(arpa, { ...it.kopts, casualT: !!opts.casualT, accent: opts.accent ?? "us", word: text.toLowerCase() }).syllables.map(({ kana, lite, simple, long, ipa, stress }) => ({
         kana: strong ? kana.replace(STRESS, "") : kana.replace(STRESS, "").replace("\u02B0", ""),
         lite: lite.replace(STRESS, ""),
         simple,

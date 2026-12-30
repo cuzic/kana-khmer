@@ -2,3 +2,4 @@ export { wordKana, toLite, LITE_DROP, plainHiragana, PUA_SU, PUA_ZU, PUA_HU, cas
 export { annotate, linkPair, parseCmudict, type AnnotateOpts, type Dict, type Word, type Syllable } from "./sentence.ts";
 export { chooseSense, tokenize } from "./disambiguate.ts";
 export { HOMOGRAPHS, OVERRIDES, type Sense } from "./homographs.ts";
+export { ukPhones, ukCasual, ipaToCodes } from "./uk.ts";

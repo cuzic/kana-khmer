@@ -34,3 +34,14 @@ that and the sound disagree it follows the sound (General American).
 - **Casual t** (`wordKana(arpa, { casualT: true })`, `annotate(line, dict, { casualT: true })`; off by default; it changes the IPA too):
   n + t drops before an unstressed vowel (twenty ㇳウェニ, center セナ〜, internet イナ〜ネㇳ; not before -ted/-ded: wanted keeps its t; tr dr below); t before a syllabic n is a glottal stop ッ (button バッン, written リッン; mountain マウッン loses its n too).
 - tr and dr: tree ㇳリー, dress ㇳ゙レㇲ; with `casualT` they are affricated, the r a small glide after チュ / ヂュ: tree チュィー, true チュー, train チュェイン, dream ヂュィーㇺ, drive ヂュァイゥ゙, street ㇲチュィーㇳ, country カンチュィ (the IPA gets tʃr dʒr).
+
+## British English (`accent: 'uk'`)
+
+`annotate(line, dict, { accent: 'uk' })` (and `wordKana(arpa, { accent: 'uk', word })`) reads the same CMUdict phones as British (RP / SSBE). `src/uk.ts` changes the phones first, then the usual code writes `simple`, `ipa`, the stretch range and the casual t from them.
+
+- No r after a vowel (car カー, here ヒア, hair ヘア); r stays before a vowel (hurry ハリ, sorry ソリ, story ɔːɹ). ɑː ɔː ɜː uː iː always take ー (bird バーㇳ゙, water ウォータ); ɪə ɛə ʊə are イア エア ウア.
+- ɒ is the o row (hot ホㇳ), əʊ is オウ (go ゴウ), t is not flapped (better ベタ, little りタゥ).
+- LOT / CLOTH ɒ, THOUGHT ɔː, yod after t d n θ (tune ティューン, new ニュー), happy i, BATH words ɑː (bath バー＋小す, dance ダーンㇲ; 501 words in `src/uk-data.ts`), and 88 per-word readings (schedule, tomato, what, from ...).
+- Casual (`casualT`): t is ッ after a vowel before a consonant or at the end (hot ホッ, button バッン), tj dj are チュ ジュ (tune チューン), tr dr as in American. No nt-drop, no flap.
+- US stays the default and is unchanged.
+- The BATH list comes from Britfone (MIT) and WikiPron (CC BY-SA 4.0): see `data/uk.LICENSE`. `eval/uk-measure.ts` measures the rules against Britfone and MFA English (UK) (not in the repo): Britfone, weighted by subtitle frequency, 97.2% of words get the right kana (93% the right sound); MFA UK 94.5% (89%); not weighted 81% and 66%.

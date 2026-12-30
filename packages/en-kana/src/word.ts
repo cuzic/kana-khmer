@@ -1,6 +1,7 @@
 // One English word: ARPAbet (CMUdict) -> syllables -> kana: detailed (full), lite, and simple (Sanseido-style, see below).
 // Rules: the "英語カナ表記 設計書（案）" Claude Doc.
 
+import { ukCasual, ukPhones } from "./uk.ts";
 export const STRESS = "\u02C8"; // ˈ
 const RHOTIC = "\u02DE"; // ˞
 const NONSYL = "\u032F"; // ◌̯ no vowel
@@ -43,10 +44,17 @@ const VOW: Record<string, [string, Row, string, boolean]> = {
   AE: ["æ", "a", "", false], AH: ["ʌ", "a", "", false], AA: ["ɑ", "a", "", true], AO: ["ɔ", "o", "", true],
   OW: ["o", "o", "ウ", false], UH: ["ʊ", "u", "", false], UW: ["u", "u", "", true], ER: ["ə", "a", "", true],
   AY: ["a", "a", "イ", false], AW: ["a", "a", "ウ", false], OY: ["ɔ", "o", "イ", false],
+  // British only (uk.ts): ɒ ɪə ɛə ʊə, the happy vowel i
+  OH: ["ɒ", "o", "", false], IA: ["ɪ", "i", "ア", false], EA: ["ɛ", "e", "ア", false], UA: ["ʊ", "u", "ア", false], IX: ["i", "i", "", false],
 };
 // ARPAbet vowel -> IPA (General American, broad, as learners' dictionaries write it)
 const IPA_V: Record<string, string> = {
   IY: "i", IH: "ɪ", EY: "eɪ", EH: "ɛ", AE: "æ", AH: "ʌ", AA: "ɑ", AO: "ɔ", OW: "oʊ", UH: "ʊ", UW: "u", ER: "ɝ", AY: "aɪ", AW: "aʊ", OY: "ɔɪ",
+};
+// British (RP), broad: no post-vocalic r, long vowels marked ː
+const IPA_V_UK: Record<string, string> = {
+  IY: "iː", IH: "ɪ", EY: "eɪ", EH: "ɛ", AE: "æ", AH: "ʌ", AA: "ɑː", AO: "ɔː", OW: "əʊ", UH: "ʊ", UW: "uː", ER: "ɜː", AY: "aɪ", AW: "aʊ", OY: "ɔɪ",
+  OH: "ɒ", IA: "ɪə", EA: "ɛə", UA: "ʊə", IX: "i",
 };
 const CONS: Record<string, string> = {
   P: "p", B: "b", T: "t", D: "d", K: "k", G: "g", F: "f", V: "v", TH: "θ", DH: "ð", S: "s", Z: "z", SH: "ʃ", ZH: "ʒ",
@@ -138,6 +146,12 @@ export interface LinkOpts {
 export interface WordOpts extends LinkOpts {
   /** casual t (see casualT) */
   casualT?: boolean;
+  /** 'us' General American (default) or 'uk' British (RP): the phones are changed first (uk.ts), then written the same way */
+  accent?: "us" | "uk";
+  /** the word's spelling, lower case: some British rules read it (the BATH list, o / a spellings) */
+  word?: string;
+  /** with accent 'uk': the phones are already British codes (see ipaToCodes), change nothing */
+  raw?: boolean;
 }
 
 /**
@@ -145,7 +159,7 @@ export interface WordOpts extends LinkOpts {
  * and before a syllabic n it is a glottal stop (button, written; mountain loses its n too: Q = ʔ). tr dr are affricated too, but
  * that is the notation's business (`simple`: tree チュィー; the IPA gets tʃr dʒr), so it is done in wordKana, not here.
  */
-export function casualT(a: string[]): string[] {
+export function casualT(a: string[], uk = false): string[] {
   const out = [...a];
   const n = out.length;
   if (n >= 3 && out[n - 1] === "N" && out[n - 2] === "AH0" && out[n - 3] === "T") {
@@ -154,6 +168,7 @@ export function casualT(a: string[]): string[] {
     if (before === "N" && n >= 5 && isVowelPhone(out[n - 5] ?? "")) return [...out.slice(0, n - 4), "Q", "N"];
     return out;
   }
+  if (uk) return out; // British keeps its n t
   for (let i = out.length - 2; i >= 1; i--) {
     const v = out[i + 1] ?? "";
     if (out[i] === "T" && out[i - 1] === "N" && /0$/.test(v) && !(["IH0", "AH0"].includes(v) && out[i + 2] === "D")) out.splice(i, 1);
@@ -164,7 +179,12 @@ const isVowelPhone = (p: string) => /\d$/.test(p);
 const VOICED = new Set(["b", "d", "g", "v", "ð", "z", "ʒ", "dʒ"]);
 
 export function wordKana(arpa0: string[], opts: WordOpts = {}): WordKana {
-  const arpa = opts.casualT ? casualT(arpa0) : arpa0;
+  const uk = opts.accent === "uk";
+  let arpa = arpa0;
+  if (uk) {
+    if (!opts.raw) arpa = ukPhones(opts.word ?? "", arpa);
+    if (opts.casualT) arpa = ukCasual(casualT(arpa, true));
+  } else if (opts.casualT) arpa = casualT(arpa0);
   const sylls = syllabify(arpa);
   // ng then a vowel (sing-er) is heard as the nasal ga row: move it to the next syllable
   sylls.forEach((sy, i) => {
@@ -182,11 +202,11 @@ export function wordKana(arpa0: string[], opts: WordOpts = {}): WordKana {
     let coda = cd;
     const [q0, row, second, tense] = VOW[vowel] ?? fail(vowel);
     const q = vowel === "AH" && st === 0 ? "ə" : q0; // unstressed AH is schwa
-    const rhotic = vowel === "ER" || coda[0] === "r"; // post-vocalic r colours the vowel
-    if (coda[0] === "r") coda = coda.slice(1);
+    const rhotic = !uk && (vowel === "ER" || coda[0] === "r"); // post-vocalic r colours the vowel (British: no r, ɜː is a long vowel)
+    if (!uk && coda[0] === "r") coda = coda.slice(1);
     // flap: a lone t/d after a vowel, before an unstressed vowel; not before syllabic n (button)
     const linked = idx === 0 && !!opts.linked; // across words a t / d flaps before any vowel: get up, a lot of
-    const flap = onset.length === 1 && (onset[0] === "t" || onset[0] === "d") && prevOpen && (st === 0 || linked) && !(vowel === "AH" && coda[0] === "n");
+    const flap = !uk && onset.length === 1 && (onset[0] === "t" || onset[0] === "d") && prevOpen && (st === 0 || linked) && !(vowel === "AH" && coda[0] === "n");
     if (flap) onset = ["ɾ"];
     const asp0 = !linked && onset.length > 0 && ["p", "t", "k", "tʃ"].includes(onset[0] ?? "") && (idx === 0 || st === 1);
     prevOpen = coda.length === 0;
@@ -220,7 +240,7 @@ export function wordKana(arpa0: string[], opts: WordOpts = {}): WordKana {
     cv = cmod && chars.length === 2 && "ァィゥェォャュョ".includes(chars[1] ?? "") ? chars[0] + cmod + chars[1] : cv + cmod; // チʰャ
     if (lite) s += cv + (q === "æ" ? "ァ" : "") + (rhotic ? "〜" : "");
     else s += cv + (VMOD[q] ?? "") + (rhotic ? RHOTIC : "");
-    if ((tense || rhotic) && (st === 1 || st === 2) && !second && !(lite && rhotic)) s += "ー";
+    if (uk ? tense && !second : (tense || rhotic) && (st === 1 || st === 2) && !second && !(lite && rhotic)) s += "ー"; // British long vowels are long whatever the stress
     s += second;
     // simple: before a voiced consonant (b d g v ð z ʒ dʒ) in its syllable a stressed vowel is a little longer (about 1.2x): the string stays
     // the same, `long` says which character a renderer may stretch: the last one that stands for the vowel (ー of a long vowel, the イ / ウ of a
@@ -240,7 +260,7 @@ export function wordKana(arpa0: string[], opts: WordOpts = {}): WordKana {
     return s;
     };
     // IPA: unstressed AH / ER reduce (ə ɚ); a flap or moved ng shows as said; aspiration is left out (broad)
-    const v = vowel === "AH" && st === 0 ? "ə" : vowel === "ER" && st === 0 ? "ɚ" : (IPA_V[vowel] ?? fail(vowel));
+    const v = vowel === "AH" && st === 0 ? "ə" : vowel === "ER" && st === 0 && !uk ? "ɚ" : ((uk ? IPA_V_UK : IPA_V)[vowel] ?? fail(vowel));
     const ipaOnset = opts.casualT && onset.at(-1) === "r" && (onset.at(-2) === "t" || onset.at(-2) === "d") ? [...onset.slice(0, -2), onset.at(-2) === "t" ? "tʃ" : "dʒ", "r"] : onset;
     const ipa = ipaOnset.join("") + v + (cd[0] === "r" ? "r" : "") + coda.join("");
     const kana = make("full"), lite = make("lite"), simple = make("simple");

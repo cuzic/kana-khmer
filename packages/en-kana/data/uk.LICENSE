@@ -1,0 +1,39 @@
+British English data (src/uk-data.ts): licences and sources
+
+1. The BATH word list (the words whose CMUdict AE1/AE2 is the long vowel ɑː in British English, with inflections) was built from
+   - Britfone (https://github.com/JoseLlarena/Britfone), MIT licence, copyright (c) 2017 Jose Llarena (text below);
+   - WikiPron, British English (https://github.com/CUNY-CL/wikipron), whose data come from Wiktionary and are licensed CC BY-SA 4.0
+     (https://creativecommons.org/licenses/by-sa/4.0/). The list is changed from that data (only the words, filtered, with
+     suffixes and prefixes added by a rule) and the list is offered under the same licence, CC BY-SA 4.0.
+   Only words are kept: no pronunciation text from either source is in the package.
+
+2. The per-word readings (WORDS in src/uk-data.ts) are written by hand and carry the licence of this repository.
+
+3. The yardsticks of eval/uk-measure.ts - Britfone and MFA English (UK) dictionary (https://mfa-models.readthedocs.io/, CC BY 4.0,
+   https://creativecommons.org/licenses/by/4.0/) - are used to measure only. None of their data is in the package or the extension.
+
+4. The phones that the rules start from are CMUdict's (data/cmudict.LICENSE).
+
+misaki is not used.
+
+----- Britfone: The MIT License (MIT) -----
+The MIT License (MIT)
+
+Copyright (c) by 2017 Jose Llarena
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
