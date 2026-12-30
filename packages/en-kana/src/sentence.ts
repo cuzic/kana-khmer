@@ -9,6 +9,10 @@ export type Dict = Map<string, string[]>;
 export interface Syllable {
   kana: string;
   lite: string;
+  /** Sanseido-style kana (see wordKana); may contain the private-use small hiragana U+E100-E102 */
+  simple: string;
+  /** [from, to) in code points of `simple`: the kana a renderer may stretch ~1.2x (a short stressed vowel before a voiced consonant: bad, bed, his); null if none */
+  long: [number, number] | null;
   /** the syllable in IPA (no stress mark: level says it) */
   ipa: string;
   level: 1 | 2 | 3;
@@ -25,6 +29,8 @@ export interface Word {
 }
 
 export interface AnnotateOpts {
+  /** casual American t: twenty ㇳウェニ, button バッン (see casualT in word.ts) */
+  casualT?: boolean;
   /** connected speech across words in a phrase: consonant + vowel, t flap, linking r, y / w glides, t d s z + y */
   link?: boolean;
 }
@@ -144,9 +150,11 @@ export function annotate(line: string, dict: Dict, opts: AnnotateOpts = {}): Wor
     const items = pre.map((it) => {
       const { text, arpa, strong, prep } = it;
       if (!arpa) return { text, sy: null, strong, prep, link: false };
-      let sy = wordKana(arpa, it.kopts).syllables.map(({ kana, lite, ipa, stress }) => ({
+      let sy = wordKana(arpa, { ...it.kopts, casualT: !!opts.casualT }).syllables.map(({ kana, lite, simple, long, ipa, stress }) => ({
         kana: strong ? kana.replace(STRESS, "") : kana.replace(STRESS, "").replace("\u02B0", ""),
         lite: lite.replace(STRESS, ""),
+        simple,
+        long,
         ipa,
         stress,
       }));
@@ -162,7 +170,7 @@ export function annotate(line: string, dict: Dict, opts: AnnotateOpts = {}): Wor
         prep: it.prep,
         ...(opts.link ? { link: it.link } : {}),
         syllables:
-          it.sy?.map(({ kana, lite, ipa, stress }) => ({ kana, lite, ipa, level: it.strong && stress === 1 ? (i === focus ? 3 : 2) : 1 })) ?? null,
+          it.sy?.map(({ kana, lite, simple, long, ipa, stress }) => ({ kana, lite, simple, long, ipa, level: it.strong && stress === 1 ? (i === focus ? 3 : 2) : 1 })) ?? null,
       }),
     );
   }

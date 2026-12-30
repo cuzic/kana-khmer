@@ -1,4 +1,4 @@
-// One English word: ARPAbet (CMUdict) -> syllables -> kana, detailed and lite.
+// One English word: ARPAbet (CMUdict) -> syllables -> kana: detailed (full), lite, and simple (Sanseido-style, see below).
 // Rules: the "英語カナ表記 設計書（案）" Claude Doc.
 
 export const STRESS = "\u02C8"; // ˈ
@@ -18,6 +18,23 @@ const HANDAK = "\u309A"; // ng: ン゚
 const LITE_CMOD: Record<string, string> = { θ: OVER, ð: OVER, l: VBAR };
 const LITE_SMALL: Record<string, string> = { θ: "ㇲ" + OVER, ð: "ㇲ" + DAK + OVER, ŋ: "ン" + HANDAK, l: "ゥ" + VBAR };
 
+// Simple notation (`simple`): after the kana pronunciations of Sanseido's learners' dictionaries (Crown series), but
+// where that and the sound disagree it follows the sound (General American). l th dh f are hiragana, r is katakana;
+// a consonant with no vowel is a small kana (ㇰ ㇳ ㇷ゚ ㇲ ㇱ ㇺ, voiced with U+3099). th dh f with no vowel have no small
+// hiragana in Unicode: they are private-use glyphs in kana-multi.woff2 (README.md, tools/glyph-check/scripts/add-en-small-hiragana.py).
+export const PUA_SU = "\uE100"; // small す  th (bath)
+export const PUA_ZU = "\uE101"; // small ず  dh (bathe)
+export const PUA_HU = "\uE102"; // small ふ  f (if)
+const PUA_PLAIN: Record<string, string> = { [PUA_SU]: "す", [PUA_ZU]: "ず", [PUA_HU]: "ふ" };
+/** For a font without kana-multi's private-use glyphs: the small hiragana as full-size ordinary hiragana. */
+export const plainHiragana = (s: string) => [...s].map((c) => PUA_PLAIN[c] ?? c).join("");
+const SIMPLE_ONSET: Record<string, string> = {
+  // casual t: tr dr are affricated, the r a small vowel glide after チュ / ヂュ: tree チュィー, train チュェイン, true チュー
+  tr: "チュァ チュィ チュ チュェ チュォ", dr: "ヂュァ ヂュィ ヂュ ヂュェ ヂュォ",
+  l: "ら り る れ ろ", θ: "さ すィ す せ そ", ð: "ざ ずィ ず ぜ ぞ", f: "ふァ ふィ ふ ふェ ふォ",
+};
+const SIMPLE_SMALL: Record<string, string> = { θ: PUA_SU, ð: PUA_ZU, f: PUA_HU, l: "ゥ", ʔ: "ッ" }; // dark l (coda, syllabic) is heard as ウ
+
 type Row = "a" | "i" | "u" | "e" | "o";
 const ROWS = "aiueo";
 // ARPAbet vowel -> quality, kana row, second half of a diphthong, tense (long when stressed)
@@ -33,7 +50,7 @@ const IPA_V: Record<string, string> = {
 };
 const CONS: Record<string, string> = {
   P: "p", B: "b", T: "t", D: "d", K: "k", G: "g", F: "f", V: "v", TH: "θ", DH: "ð", S: "s", Z: "z", SH: "ʃ", ZH: "ʒ",
-  CH: "tʃ", JH: "dʒ", HH: "h", M: "m", N: "n", NG: "ŋ", L: "l", R: "r", W: "w", Y: "j",
+  CH: "tʃ", JH: "dʒ", Q: "ʔ", HH: "h", M: "m", N: "n", NG: "ŋ", L: "l", R: "r", W: "w", Y: "j",
 };
 const ONSET: Record<string, string[]> = Object.fromEntries(
   Object.entries({
@@ -53,6 +70,7 @@ const SMALL: Record<string, string> = {
   θ: "ㇲ" + CMOD.θ, ð: "ㇲ" + DAK + CMOD.ð, s: "ㇲ", z: "ㇲ" + DAK, ʃ: "ㇱ", ʒ: "ㇱ" + DAK,
   tʃ: "チ" + NONSYL, dʒ: "ジ" + NONSYL, h: "ㇹ", m: "ㇺ", n: "ン", ŋ: "ン" + NG,
   l: "ゥ" + CMOD.l, // coda l is dark l, heard as ウ
+  ʔ: "ッ", // glottal stop (casual t: button バッン)
 };
 const LEGAL_ONSETS = new Set(
   `p|b|t|d|k|g|f|v|θ|ð|s|z|ʃ|ʒ|tʃ|dʒ|h|m|n|l|r|w|j|p l|b l|k l|g l|f l|s l|p r|b r|t r|d r|k r|g r|f r|θ r|ʃ r|t w|d w|k w|g w|s w|θ w|h w|s p|s t|s k|s m|s n|s f|s p l|s p r|s t r|s k r|s k w|s k l|p j|b j|t j|d j|k j|g j|f j|v j|m j|n j|h j|l j|s k j|s p j`.split("|"),
@@ -102,8 +120,10 @@ function fail(p: string): never {
 export interface WordKana {
   full: string;
   lite: string;
-  /** Kana per syllable, detailed (ˈ included) and lite, with the dictionary stress 0/1/2; ipa: the same syllable in IPA, no stress mark. */
-  syllables: { kana: string; lite: string; ipa: string; stress: number }[];
+  /** Sanseido-style kana (hiragana l th dh f, katakana r), may contain the private-use small hiragana U+E100-E102. No stress mark. */
+  simple: string;
+  /** Kana per syllable, detailed (ˈ included), lite and simple, with the dictionary stress 0/1/2; ipa: the same syllable in IPA, no stress mark. */
+  syllables: { kana: string; lite: string; simple: string; long: [number, number] | null; ipa: string; stress: number }[];
 }
 
 /** The old lite: the detailed kana without vowel quality and aspiration. Kept for callers with only a detailed string. */
@@ -115,7 +135,36 @@ export interface LinkOpts {
   open?: boolean;
 }
 
-export function wordKana(arpa: string[], opts: LinkOpts = {}): WordKana {
+export interface WordOpts extends LinkOpts {
+  /** casual t (see casualT) */
+  casualT?: boolean;
+}
+
+/**
+ * Casual American t: after n it drops before an unstressed vowel (twenty, center, internet; not -nted: wanted keeps its t),
+ * and before a syllabic n it is a glottal stop (button, written; mountain loses its n too: Q = ʔ). tr dr are affricated too, but
+ * that is the notation's business (`simple`: tree チュィー; the IPA gets tʃr dʒr), so it is done in wordKana, not here.
+ */
+export function casualT(a: string[]): string[] {
+  const out = [...a];
+  const n = out.length;
+  if (n >= 3 && out[n - 1] === "N" && out[n - 2] === "AH0" && out[n - 3] === "T") {
+    const before = out[n - 4];
+    if (before && isVowelPhone(before)) return [...out.slice(0, n - 3), "Q", "N"];
+    if (before === "N" && n >= 5 && isVowelPhone(out[n - 5] ?? "")) return [...out.slice(0, n - 4), "Q", "N"];
+    return out;
+  }
+  for (let i = out.length - 2; i >= 1; i--) {
+    const v = out[i + 1] ?? "";
+    if (out[i] === "T" && out[i - 1] === "N" && /0$/.test(v) && !(["IH0", "AH0"].includes(v) && out[i + 2] === "D")) out.splice(i, 1);
+  }
+  return out;
+}
+const isVowelPhone = (p: string) => /\d$/.test(p);
+const VOICED = new Set(["b", "d", "g", "v", "ð", "z", "ʒ", "dʒ"]);
+
+export function wordKana(arpa0: string[], opts: WordOpts = {}): WordKana {
+  const arpa = opts.casualT ? casualT(arpa0) : arpa0;
   const sylls = syllabify(arpa);
   // ng then a vowel (sing-er) is heard as the nasal ga row: move it to the next syllable
   sylls.forEach((sy, i) => {
@@ -141,14 +190,21 @@ export function wordKana(arpa: string[], opts: LinkOpts = {}): WordKana {
     if (flap) onset = ["ɾ"];
     const asp0 = !linked && onset.length > 0 && ["p", "t", "k", "tʃ"].includes(onset[0] ?? "") && (idx === 0 || st === 1);
     prevOpen = coda.length === 0;
+    // simple: ng is plain ン when a g or k sounds right after it (finger, think), else ン゚ (sing)
+    const nx = sylls[idx + 1];
+    const ngPlain = ["k", "g"].includes(coda[coda.indexOf("ŋ") + 1] ?? (coda.at(-1) === "ŋ" ? nx?.onset[0] : undefined) ?? "");
     // lite: th / l marked on the kana, r and vowel quality unmarked except æ (ケァ) and r-colour (〜), no aspiration
-    const make = (lite: boolean) => {
+    let lg: [number, number] | null = null;
+    const make = (mode: "full" | "lite" | "simple") => {
+    const lite = mode !== "full";
+    const simple = mode === "simple";
     let asp = asp0 && !lite;
-    const small = (c: string) => (lite ? LITE_SMALL[c] : undefined) ?? SMALL[c] ?? fail(c);
+    const small = (c: string) => (simple ? (c === "ŋ" ? "ン" + (ngPlain ? "" : HANDAK) : SIMPLE_SMALL[c]) : lite ? LITE_SMALL[c] : undefined) ?? SMALL[c] ?? fail(c);
     const r = lite && q === "æ" ? "e" : row;
-    let s = multi && st === 1 ? STRESS : "";
-    let main = onset.at(-1) ?? "";
-    let pre = onset.slice(0, -1);
+    let s = multi && st === 1 && !simple ? STRESS : "";
+    const aff = simple && !!opts.casualT && onset.length >= 2 && onset.at(-1) === "r" && (onset.at(-2) === "t" || onset.at(-2) === "d");
+    let main = aff ? onset.at(-2) + "r" : (onset.at(-1) ?? "");
+    let pre = onset.slice(0, aff ? -2 : -1);
     let yoon = false;
     if (main === "j" && pre.length) {
       main = pre.at(-1) ?? "";
@@ -157,13 +213,22 @@ export function wordKana(arpa: string[], opts: LinkOpts = {}): WordKana {
     }
     s += pre.map((c, i) => small(c) + (asp && i === 0 ? ASP : "")).join("");
     if (pre.length) asp = false;
-    const kana = ONSET[main] ?? fail(main);
+    const kana = (simple ? SIMPLE_ONSET[main]?.split(" ") : undefined) ?? ONSET[main] ?? fail(main);
     let cv = yoon ? (kana[1] ?? "") + YOON[r] : kana[ROWS.indexOf(r)] ?? "";
-    const cmod = ((lite ? LITE_CMOD[main] : CMOD[main]) ?? "") + (asp ? ASP : "");
+    const cmod = simple ? "" : ((lite ? LITE_CMOD[main] : CMOD[main]) ?? "") + (asp ? ASP : "");
     const chars = [...cv];
     cv = cmod && chars.length === 2 && "ァィゥェォャュョ".includes(chars[1] ?? "") ? chars[0] + cmod + chars[1] : cv + cmod; // チʰャ
     if (lite) s += cv + (q === "æ" ? "ァ" : "") + (rhotic ? "〜" : "");
     else s += cv + (VMOD[q] ?? "") + (rhotic ? RHOTIC : "");
+    // simple: a short stressed vowel before a voiced consonant in its syllable is a little longer (about 1.2x): the string stays the
+    // same, `long` says which kana (the last one with the vowel; a ゛゜ after it goes with it) a renderer may stretch
+    lg = null;
+    if (simple && !tense && !rhotic && !second && (st === 1 || st === 2) && VOICED.has(coda[0] ?? "")) {
+      const cs = [...s];
+      let b = cs.length - 1;
+      while (b > 0 && /[\u3099\u309A]/.test(cs[b] ?? "")) b--;
+      lg = [b, cs.length];
+    }
     if ((tense || rhotic) && (st === 1 || st === 2) && !second && !(lite && rhotic)) s += "ー";
     s += second;
     s += coda
@@ -175,11 +240,13 @@ export function wordKana(arpa: string[], opts: LinkOpts = {}): WordKana {
     };
     // IPA: unstressed AH / ER reduce (ə ɚ); a flap or moved ng shows as said; aspiration is left out (broad)
     const v = vowel === "AH" && st === 0 ? "ə" : vowel === "ER" && st === 0 ? "ɚ" : (IPA_V[vowel] ?? fail(vowel));
-    const ipa = onset.join("") + v + (cd[0] === "r" ? "r" : "") + coda.join("");
-    syllables.push({ kana: make(false), lite: make(true), ipa, stress: st });
+    const ipaOnset = opts.casualT && onset.at(-1) === "r" && (onset.at(-2) === "t" || onset.at(-2) === "d") ? [...onset.slice(0, -2), onset.at(-2) === "t" ? "tʃ" : "dʒ", "r"] : onset;
+    const ipa = ipaOnset.join("") + v + (cd[0] === "r" ? "r" : "") + coda.join("");
+    const kana = make("full"), lite = make("lite"), simple = make("simple");
+    syllables.push({ kana, lite, simple, long: lg, ipa, stress: st });
   });
   const full = syllables.map((x) => x.kana).join("");
-  return { full, lite: syllables.map((x) => x.lite).join(""), syllables };
+  return { full, lite: syllables.map((x) => x.lite).join(""), simple: syllables.map((x) => x.simple).join(""), syllables };
 }
 
 /** Row (a i u e o) of the first vowel: used for the silent ナ-row cue before l. */

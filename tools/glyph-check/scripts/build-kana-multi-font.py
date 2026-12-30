@@ -45,6 +45,9 @@ Contents
     assuming one fixed width -- see build_sclasses() and the JSON manifest this script writes alongside the font.
     The line's length is capped at SPAN_MAX so it doesn't go flat on long syllables.
 
+After this build, run add-en-small-hiragana.py on the result: it adds the private-use small hiragana (U+E100-E102: small す ず ふ,
+th dh f with no vowel) that en-kana's `simple` notation uses.
+
 usage: uv run scripts/build-kana-multi-font.py NotoSansJP-VF.ttf NotoSans-Regular.ttf [out.woff2]
 Both source fonts are OFL-licensed; keep the license notice when shipping.
 """
