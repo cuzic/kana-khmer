@@ -11,8 +11,9 @@ version of the hiragana, which Unicode does not have. They are drawn here as pri
     U+E100  small す   th, voiceless (bath)
     U+E101  small ず   dh, voiced (bathe)
     U+E102  small ふ   f (if, leaf)
-    U+E100-U+E1FF is reserved for the en-kana small hiragana. There is no small る: l with no vowel is the dark l,
-    written ゥ, so a bare light l never occurs.
+    U+E103  small る   clear l with no vowel (Indian English, accent 'in': feel ふィーる; elsewhere a coda l is the dark l, ゥ)
+    U+E100-U+E1FF is reserved for the en-kana small hiragana. A code point the font already has is left as it is, so the
+    script can be run again on a font that has the earlier ones.
 
 Each is the hiragana from Noto Sans JP (OFL) scaled to the ink size of the font's own small kana (ㇲ ㇷ ...) and set on
 the same baseline, then emboldened so the stroke is as thick as theirs (a scaled-down hiragana would be thinner).
@@ -31,7 +32,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.tables._c_m_a_p import cmap_format_12
 
-GLYPHS = {0xE100: "す", 0xE101: "ず", 0xE102: "ふ"}
+GLYPHS = {0xE100: "す", 0xE101: "ず", 0xE102: "ふ", 0xE103: "る"}
 REF = [0x31F0, 0x31F2, 0x31F7, 0x31F3, 0x31FA]   # ㇰ ㇲ ㇷ ㇳ ㇺ: the small kana whose size and stroke the new ones follow
 BODY = 0.58                                       # hiragana -> the small kana's size (す: 846 tall -> about ㇲ's 488)
 
@@ -53,6 +54,8 @@ def main(font_path, jp_path, out):
     order = list(t.getGlyphOrder())
     new_cmap = {}
     for cp, ch in GLYPHS.items():
+        if cp in cmap:
+            continue
         name = jcmap[ord(ch)]
         pp = PerimeterPen(jgs); jgs[name].draw(pp)
         rec = DecomposingRecordingPen(jgs); jgs[name].draw(rec)

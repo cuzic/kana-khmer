@@ -4,6 +4,9 @@
 // and no post-vocalic r. Prototype and its measurements: research_notes (accent-research/proto/uk.py).
 import { BATH, WORDS } from "./uk-data.ts";
 
+// Australian (au.ts): the BATH words keep æ before a nasal (dance, plant, sample) except these, which are ɐː as in Britain
+export const AU_NASAL_BATH = new Set(["can't", "aunt", "aunts", "auntie", "shan't"]);
+
 const VOWELS = new Set(["AA", "AE", "AH", "AO", "AW", "AY", "EH", "ER", "EY", "IH", "IY", "OW", "OY", "UH", "UW"]);
 const isV = (p: string | undefined) => p !== undefined && VOWELS.has(p);
 const has = (word: string, re: string) => new RegExp(re).test(word);
@@ -43,11 +46,13 @@ export function ipaToCodes(tokens: string[], stresses?: number[]): string[] {
  * GOAT əʊ; yod after t d n θ (tune, new); happy i; weak IY0 ɪ; BATH words ɑː; word table for the rest.
  * `word` is the lower-case spelling (several rules read it).
  */
-export function ukPhones(word: string, arpa: string[]): string[] {
+export function ukPhones(word: string, arpa: string[], au = false): string[] {
   const tab = WORDS[word];
   if (tab) {
     const st = arpa.flatMap((p) => (/\d$/.test(p) ? [Number(p.slice(-1))] : []));
-    return ipaToCodes(tab.split(" "), st);
+    let t = tab.split(" ");
+    if (au && !AU_NASAL_BATH.has(word)) t = t.map((x, i) => (x === "ɑː" && /^[nm]$/.test(t[i + 1] ?? "") && arpa.some((p) => p.startsWith("AE")) ? "æ" : x)); // dance
+    return ipaToCodes(t, st);
   }
   const toks = arpa.map((p) => {
     const m = /^([A-Z]+)(\d)?$/.exec(p);
@@ -94,7 +99,7 @@ export function ukPhones(word: string, arpa: string[]): string[] {
         else e("AO", s);
         break;
       case "AE":
-        e(BATH.has(word) && (s === 1 || s === 2) ? "AA" : "AE", s);
+        e(BATH.has(word) && (s === 1 || s === 2) && !(au && (nxt === "N" || nxt === "M") && !AU_NASAL_BATH.has(word)) ? "AA" : "AE", s);
         break;
       case "EH":
         if (rAfter) {
@@ -148,9 +153,9 @@ export function ukPhones(word: string, arpa: string[]): string[] {
 
 /**
  * Casual British speech on the phones above: t is a glottal stop (Q) after a vowel before a consonant or at the end of a word (hot ホッ),
- * tj dj before uː are tʃ dʒ (tune チューン). (t before a syllabic n is done in casualT.)
+ * tj dj before uː are tʃ dʒ (tune チューン). (t before a syllabic n is done in casualT.) glottal false: only the yod (Australian, au.ts).
  */
-export function ukCasual(a: string[]): string[] {
+export function ukCasual(a: string[], glottal = true): string[] {
   const out: string[] = [];
   for (let i = 0; i < a.length; i++) {
     const c = a[i] as string;
@@ -160,7 +165,7 @@ export function ukCasual(a: string[]): string[] {
       i++;
       continue;
     }
-    if (c === "T" && /\d$/.test(out[out.length - 1] ?? "") && !/\d$/.test(nx ?? "") && nx !== "Y" && nx !== "R") {
+    if (glottal && c === "T" && /\d$/.test(out[out.length - 1] ?? "") && !/\d$/.test(nx ?? "") && nx !== "Y" && nx !== "R") {
       out.push("Q");
       continue;
     }
