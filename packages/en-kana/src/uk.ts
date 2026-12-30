@@ -52,7 +52,14 @@ export function ukPhones(word: string, arpa: string[], au = false): string[] {
     const st = arpa.flatMap((p) => (/\d$/.test(p) ? [Number(p.slice(-1))] : []));
     let t = tab.split(" ");
     if (au && !AU_NASAL_BATH.has(word)) t = t.map((x, i) => (x === "ɑː" && /^[nm]$/.test(t[i + 1] ?? "") && arpa.some((p) => p.startsWith("AE")) ? "æ" : x)); // dance
-    return ipaToCodes(t, st);
+    // liaison (sentence.ts) may have moved the word's last consonants to the next word, or given it the previous word's: keep that
+    const vw = (p: string) => /\d$/.test(p), res = ipaToCodes(t, st), lead = (x: string[]) => x.findIndex(vw), trail = (x: string[]) => { let n = 0; while (n < x.length && !vw(x[x.length - 1 - n]!)) n++; return n; };
+    if (lead(arpa) >= 0 && lead(res) >= 0) {
+      if (trail(arpa) === 0) res.splice(res.length - trail(res)); // what about: the t went over
+      if (lead(res) === 0) res.unshift(...arpa.slice(0, lead(arpa))); // the word took the previous word's consonant
+      if (res[0] === "Y" && /^(CH|JH|SH|ZH)$/.test(arpa[0] ?? "")) res[0] = arpa[0]!; // got you: the y became ch
+    }
+    return res;
   }
   const toks = arpa.map((p) => {
     const m = /^([A-Z]+)(\d)?$/.exec(p);
@@ -153,9 +160,10 @@ export function ukPhones(word: string, arpa: string[], au = false): string[] {
 
 /**
  * Casual British speech on the phones above: t is a glottal stop (Q) after a vowel before a consonant or at the end of a word (hot ホッ),
- * tj dj before uː are tʃ dʒ (tune チューン). (t before a syllabic n is done in casualT.) glottal false: only the yod (Australian, au.ts).
+ * tj dj before uː are tʃ dʒ (tune チューン). (t before a syllabic n is done in casualT.) glottal "final": only a word-final t is a glottal
+ * stop (Australian, au.ts: got ガッ; water keeps its flap).
  */
-export function ukCasual(a: string[], glottal = true): string[] {
+export function ukCasual(a: string[], glottal: boolean | "final" = true): string[] {
   const out: string[] = [];
   for (let i = 0; i < a.length; i++) {
     const c = a[i] as string;
@@ -165,7 +173,7 @@ export function ukCasual(a: string[], glottal = true): string[] {
       i++;
       continue;
     }
-    if (glottal && c === "T" && /\d$/.test(out[out.length - 1] ?? "") && !/\d$/.test(nx ?? "") && nx !== "Y" && nx !== "R") {
+    if (glottal && c === "T" && /\d$/.test(out[out.length - 1] ?? "") && (glottal === "final" ? nx === undefined : !/\d$/.test(nx ?? "") && nx !== "Y" && nx !== "R")) {
       out.push("Q");
       continue;
     }

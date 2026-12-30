@@ -67,7 +67,7 @@ Both start from the British phones (`src/uk.ts`: no r after a vowel, LOT, CLOTH,
   before f θ s they are ɐː (bath バー＋小す, laugh, ask, after, half).
 - A weak ɪ after the stressed syllable is ə (wanted -təd, boxes), except before k g ŋ (-ing). Before the stress (re-, de-, be-) and in weak
   function words it stays ɪ (see the measurements: Wiktionary keeps it there).
-- Casual (`casualT`): the American flap and n + t (better ベラ, water ウォーラ, twenty), and yod coalescence (tune チューン). No glottal stop.
+- Casual (`casualT`): the American flap and n + t (better ベラ, water ウォーラ, twenty), yod coalescence (tune チューン), and a word-final t is a glottal stop ッ (got ゴッ, wet ウェッ; not inside a word: water, Batman). Before a vowel the liaison takes it over as the flap (get it ゲ リッ).
 
 **Indian (General Indian English, northern, non-rhotic, `src/in.ts`).**
 

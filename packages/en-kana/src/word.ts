@@ -217,7 +217,7 @@ export function wordKana(arpa0: string[], opts: WordOpts = {}): WordKana {
   const cmap = (c: string) => (india ? (IN_C[c] ?? c) : c);
   let arpa = arpa0;
   if (uk && !opts.raw) arpa = (acc === "au" ? auPhones : acc === "in" ? inPhones : ukPhones)(opts.word ?? "", arpa);
-  if (casual) arpa = acc === "uk" ? ukCasual(casualT(arpa, true)) : acc === "au" ? ukCasual(casualT(arpa), false) : casualT(arpa); // AU: n + t and the flap as American, tj as British
+  if (casual) arpa = acc === "uk" ? ukCasual(casualT(arpa, true)) : acc === "au" ? ukCasual(casualT(arpa), "final") : casualT(arpa); // AU: n + t and the flap as American, tj as British, a word-final t glottal
   const sylls = syllabify(arpa);
   // ng then a vowel (sing-er) is heard as the nasal ga row: move it to the next syllable
   sylls.forEach((sy, i) => {

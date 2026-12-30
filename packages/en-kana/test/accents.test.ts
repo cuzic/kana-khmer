@@ -3,6 +3,8 @@ import { describe, expect, it } from "vitest";
 import { annotate, auPhones, inPhones, parseCmudict, phoneIpa, plainHiragana } from "../src/index.ts";
 
 const D = parseCmudict(`
+what W AH1 T
+about AH0 B AW1 T
 day D EY1
 go G OW1
 now N AW1
@@ -29,8 +31,8 @@ village V IH1 L AH0 JH
 lemon L EH1 M AH0 N
 the DH AH0
 `);
-type O = { casualT?: boolean };
-const say = (acc: "au" | "in", line: string, o: O = {}) => annotate(line, D, { accent: acc, ...o });
+type O = { casualT?: boolean; link?: boolean };
+const say = (acc: "au" | "in" | "uk", line: string, o: O = {}) => annotate(line, D, { accent: acc, ...o });
 const kana = (acc: "au" | "in", w: string, o: O = {}) => plainHiragana(say(acc, w, o)[0]?.syllables?.map((s) => s.simple).join("") ?? "");
 const ipa = (acc: "au" | "in", w: string, o: O = {}) => say(acc, w, o)[0]?.syllables?.map((s) => s.ipa).join(".");
 
@@ -47,12 +49,17 @@ describe("Australian", () => {
     expect(auPhones("wanted", ["W", "AO1", "N", "T", "IH0", "D"]).join(" ")).toMatch(/T AH0 D$/);
     expect(auPhones("going", ["G", "OW1", "IH0", "NG"]).join(" ")).toBe("G OW1 IH0 NG");
   });
-  it("casual: the American flap and yod coalescence, no glottal stop", () => {
+  it("casual: the American flap, yod coalescence, a word-final t glottal", () => {
     expect(kana("au", "water", { casualT: true })).toBe("ウォーラ");
     expect(kana("au", "better", { casualT: true })).toBe("ベラ");
     expect(ipa("au", "better", { casualT: true })).toBe("be.ɾə");
     expect(kana("au", "tune", { casualT: true })).toBe("チューン");
-    expect(kana("au", "wet", { casualT: true })).toBe("ウェㇳ");
+    expect(kana("au", "wet", { casualT: true })).toBe("ウェッ");
+    expect(kana("au", "wet")).toBe("ウェㇳ");
+    const line = (l: string, acc: "au" | "uk") => say(acc, l, { casualT: true, link: true }).map((w) => plainHiragana(w.syllables?.map((s) => s.simple).join("") ?? "")).join(" ");
+    expect(line("wet it", "au")).toBe("ウェ リッ"); // before a vowel the t goes over as the flap
+    expect(line("what about", "au")).toBe("ウォ ラバオッ"); // a word of the British table keeps the liaison
+    expect(line("what about", "uk")).toBe("ウォ タバウッ");
   });
 });
 
