@@ -75,7 +75,8 @@ it("tr and dr are not affricated: tree ㇳリー, dress ㇳ゙レㇲ", () => {
   expect(simple("D R EH1 S")).toBe("ㇳ゙レㇲ");
 });
 
-// `long`: [from, to) in code points of the syllable's `simple`: the vowel kana a renderer may stretch ~1.2x.
+// `long`: [from, to) in code points of the syllable's `simple`: the last character that stands for the vowel (the ー of a long vowel, the
+// イ / ウ of a diphthong, the 〜 of an r-coloured vowel, else the vowel kana), when a voiced consonant (b d g v ð z ʒ dʒ) follows in the syllable.
 const longOf = (arpa: string) => wordKana(arpa.split(" ")).syllables.map((s) => { const c = [...s.simple]; return s.long ? c.slice(s.long[0], s.long[1]).join("") : null; });
 it.each([
   ["B AE1 D", "ァ"], // bad ベ[ァ]ㇳ゙
@@ -86,13 +87,26 @@ it.each([
   ["HH IH1 S", null], // hiss
   ["L AH1 V", "ら"], // love
   ["B AE1 G", "ァ"], // bag
-  ["D AO1 G", null], // dog: ɔ is already ー
+  ["D AO1 G", "ー"], // dog ド[ー]ㇰ゙
   ["D AA1 K", null], // dock
-  ["L IY1 V", null], // leave: already ー
-  ["B EY1 D", null], // bade: a diphthong
+  ["L IY1 V", "ー"], // leave り[ー]ゥ゙
+  ["L IY1 F", null], // leaf
+  ["S IY1 D", "ー"], // seed
+  ["S IY1 T", null], // seat
+  ["R AY1 D", "イ"], // ride ラ[イ]ㇳ゙
+  ["R AY1 T", null], // write
+  ["M EY1 D", "イ"], // made
+  ["M EY1 T", null], // mate
+  ["L AW1 D", "ウ"], // loud
+  ["L AW1 T", null], // lout
+  ["K AA1 R D", "〜"], // card カ[〜]ㇳ゙
+  ["K AA1 R T", null], // cart
+  ["B ER1 D", "〜"], // bird
+  ["F UW1 D", "ー"], // food
   ["B IH1 N", null], // bin: m n ng l do not lengthen (ン ゥ are kana of their own)
   ["B IH1 L", null], // bill
-  ["K AH1 T ER0", null], // unstressed / no coda
+  ["K AH1 T ER0", null], // no voiced coda
+  ["AH0 B AW1 T", null], // unstressed
 ])("long: %s -> %s", (arpa, want) => expect(longOf(arpa)[0]).toBe(want));
 
 it("the string is the same with or without a stretch (text-only users just see no mark)", () => {

@@ -24,11 +24,13 @@ that and the sound disagree it follows the sound (General American).
 - ng: **ン゚ when no g is heard** (sing スィン゚; singer スィカ゚〜, the nasal カ゚ row before a vowel); **plain ン when g or k follows**
   (finger ふィンガ〜, think すィンㇰ).
 - No aspiration mark, no stress mark (the level says it).
-- **A short stressed vowel before a voiced consonant** (b d g v ð z ʒ dʒ) in its syllable is about 1.2 times longer (bad, bed, big, his, love).
-  The string does not change; `syllable.long = [from, to)` (code points of `simple`) names the kana to stretch (the last one with the
-  vowel: ベ**ァ**ㇳ゙, **ベ**ㇳ゙; a ゛゜ after it goes with it), and `null` if none. A renderer may stretch that kana about 1.25 times
-  horizontally (Ruby Captions: CSS `scaleX`). Text-only users get the plain string, with no mark: that is the fallback. Tense vowels (already ー),
-  diphthongs and r-coloured vowels get none; m n ŋ l do not lengthen (ン and ゥ are kana of their own).
+- **Before a voiced consonant** (b d g v ð z ʒ dʒ, in the same syllable) a stressed vowel is about 1.2 times longer (bad, bed, dog, leave, ride, card).
+  The string does not change; `syllable.long = [from, to)` (code points of `simple`) names the one character to stretch: the last that stands for the
+  vowel. That is the ー of a long vowel (dog ド**ー**ㇰ゙, leave り**ー**ゥ゙, seed, food), the イ / ウ of a diphthong (ride ラ**イ**ㇳ゙, loud ら**ウ**ㇳ゙),
+  the 〜 of an r-coloured vowel (card カ**〜**ㇳ゙, bird バ**〜**ㇳ゙), else the vowel kana itself (bad ベ**ァ**ㇳ゙, bed **ベ**ㇳ゙); a ゛゜ after it goes
+  with it. `null` if none (bat, seat, ride's twin write). A renderer may stretch that character about 1.5 times horizontally (Ruby Captions: CSS
+  `scaleX`). ー stays in the string: it tells ɑ from ʌ. m n ŋ l do not lengthen (ン and ゥ are kana of their own). Text-only users get the plain
+  string, with no mark: that is the fallback.
 - **Casual t** (`wordKana(arpa, { casualT: true })`, `annotate(line, dict, { casualT: true })`; off by default; it changes the IPA too):
   n + t drops before an unstressed vowel (twenty ㇳウェニ, center セナ〜, internet イナ〜ネㇳ; not before -ted/-ded: wanted keeps its t; tr dr below); t before a syllabic n is a glottal stop ッ (button バッン, written リッン; mountain マウッン loses its n too).
 - tr and dr: tree ㇳリー, dress ㇳ゙レㇲ; with `casualT` they are affricated, the r a small glide after チュ / ヂュ: tree チュィー, true チュー, train チュェイン, dream ヂュィーㇺ, drive ヂュァイゥ゙, street ㇲチュィーㇳ, country カンチュィ (the IPA gets tʃr dʒr).

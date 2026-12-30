@@ -220,17 +220,18 @@ export function wordKana(arpa0: string[], opts: WordOpts = {}): WordKana {
     cv = cmod && chars.length === 2 && "ァィゥェォャュョ".includes(chars[1] ?? "") ? chars[0] + cmod + chars[1] : cv + cmod; // チʰャ
     if (lite) s += cv + (q === "æ" ? "ァ" : "") + (rhotic ? "〜" : "");
     else s += cv + (VMOD[q] ?? "") + (rhotic ? RHOTIC : "");
-    // simple: a short stressed vowel before a voiced consonant in its syllable is a little longer (about 1.2x): the string stays the
-    // same, `long` says which kana (the last one with the vowel; a ゛゜ after it goes with it) a renderer may stretch
+    if ((tense || rhotic) && (st === 1 || st === 2) && !second && !(lite && rhotic)) s += "ー";
+    s += second;
+    // simple: before a voiced consonant (b d g v ð z ʒ dʒ) in its syllable a stressed vowel is a little longer (about 1.2x): the string stays
+    // the same, `long` says which character a renderer may stretch: the last one that stands for the vowel (ー of a long vowel, the イ / ウ of a
+    // diphthong, 〜 of an r-coloured vowel, else the vowel kana itself; a ゛゜ after it goes with it)
     lg = null;
-    if (simple && !tense && !rhotic && !second && (st === 1 || st === 2) && VOICED.has(coda[0] ?? "")) {
+    if (simple && (st === 1 || st === 2) && VOICED.has(coda[0] ?? "")) {
       const cs = [...s];
       let b = cs.length - 1;
       while (b > 0 && /[\u3099\u309A]/.test(cs[b] ?? "")) b--;
       lg = [b, cs.length];
     }
-    if ((tense || rhotic) && (st === 1 || st === 2) && !second && !(lite && rhotic)) s += "ー";
-    s += second;
     s += coda
       .map(small)
       .join("")
